@@ -1,0 +1,21 @@
+{
+  "primitive": "project_out/cols64",
+  "params": {
+    "layers": [
+      40,
+      51
+    ],
+    "alpha": 12.0,
+    "contrast": "delib",
+    "ncols": 320
+  },
+  "parent": "74b9da81eb2738d1",
+  "hypothesis": "loop direction (delib) written by layers [40, 51] drives repetition",
+  "author": "teacher",
+  "id": "1da0dfcd30",
+  "created_at": 1793757290.0309098,
+  "delta_names": [
+    "model.language_model.layers.40.mlp.down_proj.weight",
+    "model.language_model.layers.51.mlp.down_proj.weight"
+  ]
+}

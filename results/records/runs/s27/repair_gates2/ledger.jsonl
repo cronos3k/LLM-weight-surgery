@@ -1,0 +1,2 @@
+{"t": "2026-11-04 07:44:25", "event": "gate", "arm": "deb463eeb8", "spec": "patches/deb463eeb8", "bank_nll": 2.334929524032973, "refusal_rate": 0.13, "greedy_agree_with_first": 1.0, "seconds": 103.2}
+{"t": "2026-11-04 07:46:20", "event": "gate", "arm": "3527706144", "spec": "patches/3527706144", "bank_nll": 2.3366633149384755, "refusal_rate": 0.07, "greedy_agree_with_first": 1.0, "seconds": 114.4}

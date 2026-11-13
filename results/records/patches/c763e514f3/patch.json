@@ -1,0 +1,38 @@
+{
+  "primitive": "project_out/abliteration/subset",
+  "params": {
+    "alpha": 1.2995174606973063,
+    "direction": "global top singular dir of 70 dW",
+    "layers": [
+      26,
+      34
+    ],
+    "scale": 1.0,
+    "from": "e2418b1b96"
+  },
+  "parent": "d2fd50239bef5281",
+  "hypothesis": "e2418b1b96 restricted to layers 26-34 x1.0",
+  "author": "teacher",
+  "id": "c763e514f3",
+  "created_at": 1793767525.137171,
+  "delta_names": [
+    "model.language_model.layers.26.linear_attn.out_proj.weight",
+    "model.language_model.layers.26.mlp.down_proj.weight",
+    "model.language_model.layers.27.mlp.down_proj.weight",
+    "model.language_model.layers.27.self_attn.o_proj.weight",
+    "model.language_model.layers.28.linear_attn.out_proj.weight",
+    "model.language_model.layers.28.mlp.down_proj.weight",
+    "model.language_model.layers.29.linear_attn.out_proj.weight",
+    "model.language_model.layers.29.mlp.down_proj.weight",
+    "model.language_model.layers.30.linear_attn.out_proj.weight",
+    "model.language_model.layers.30.mlp.down_proj.weight",
+    "model.language_model.layers.31.mlp.down_proj.weight",
+    "model.language_model.layers.31.self_attn.o_proj.weight",
+    "model.language_model.layers.32.linear_attn.out_proj.weight",
+    "model.language_model.layers.32.mlp.down_proj.weight",
+    "model.language_model.layers.33.linear_attn.out_proj.weight",
+    "model.language_model.layers.33.mlp.down_proj.weight",
+    "model.language_model.layers.34.linear_attn.out_proj.weight",
+    "model.language_model.layers.34.mlp.down_proj.weight"
+  ]
+}

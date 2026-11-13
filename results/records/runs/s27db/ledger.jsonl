@@ -1,0 +1,4 @@
+{"t": "2026-11-04 11:12:08", "event": "propose", "patch": "290706f61a", "primitive": "records/dirupdate_a2.0/act", "params": {"layers": "46,50", "ncols": 320, "alpha": 2.0, "select": "act"}, "n_weights": 3276800}
+{"t": "2026-11-04 11:12:12", "event": "propose", "patch": "cfa405e99b", "primitive": "records/dirupdate_a3.0/act", "params": {"layers": "46,50", "ncols": 320, "alpha": 3.0, "select": "act"}, "n_weights": 3276800}
+{"t": "2026-11-04 11:12:15", "event": "propose", "patch": "a1752a8ff9", "primitive": "records/dirupdate_a4.0/act", "params": {"layers": "46,50", "ncols": 80, "alpha": 4.0, "select": "act"}, "n_weights": 819200}
+{"t": "2026-11-04 11:12:19", "event": "propose", "patch": "4097ff26e1", "primitive": "records/dirupdate_a2.0/weight", "params": {"layers": "46,50", "ncols": 320, "alpha": 2.0, "select": "weight"}, "n_weights": 3276800}

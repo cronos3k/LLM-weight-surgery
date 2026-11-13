@@ -1,0 +1,18 @@
+{
+  "primitive": "spectral_trim",
+  "params": {
+    "layers": [
+      58
+    ],
+    "matrix": "mlp.up_proj",
+    "keep": 0.25
+  },
+  "parent": "74b9da81eb2738d1",
+  "hypothesis": "low singular components of mlp.up_proj in [58] are noise",
+  "author": "teacher",
+  "id": "ff9de10dbe",
+  "created_at": 1793758637.5300736,
+  "delta_names": [
+    "model.language_model.layers.58.mlp.up_proj.weight"
+  ]
+}

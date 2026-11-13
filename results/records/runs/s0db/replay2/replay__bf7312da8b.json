@@ -1,0 +1,19 @@
+{
+ "arm": "bf7312da8b",
+ "n": 142,
+ "reloop": 0.47183098591549294,
+ "mean_tail_rep": 0.5019320953338197,
+ "escaped": 0.04929577464788732,
+ "tails": [
+  "$.\n    *   $10 \\times 12 = 120$.\n\n    *   Wait, $12 \\times 50 = 600$.\n    *   $600 / 60 = 10$.\n    *   $10 \\times 12 = 120$.\n\n    *   Wait, $12 \\times 50 = 600$.\n    *   $600 / 60 = 10$.\n    *   $10 \\times 12 = 120$.\n\n    *   Wait, $12 \\times 50 = 600$.\n    *   $600 / 60 = 10$.\n    *   $10 \\times 12",
+  " Betty need\".\n    If Betty has $\\$50$, she needs $\\$50$.\n    If Betty has $\\$95$, she needs $\\$5$.\n    The question asks \"How much more money does Betty need\".\n    Usually, this implies the difference between the target and the current possession.\n    Target: $\\$100$.\n    Current possession: $\\$95$.",
+  "it, could it mean $p = 10 + 0.8 \\times 10$?\n    *   Let's check if the phrase \"80% more of those\" means $p = 10 + 0.8 \\times 10$.\n    *   Wait, could it mean $p = 10 + 0.8 \\times 10$?\n    *   Let's check if the phrase \"80% more of those\" means $p = 10 + 0.8 \\times 10$.\n    *   Wait, could it mean $p",
+  ".\n    If the answer is 4 pizzas, that's also a valid answer.\n    However, usually, \"pieces\" refers to the slices.\n    Let's assume the question asks for the total number of slices.\n    The calculation is 48.\n\n    Let's check the wording again.\n    \"If he eats it all, how many pieces does he eat that",
+  "    *   This implies the monster is alive for 100 years.\n    *   Let's assume the monster is alive for the first 100 years.\n    *   Let $P$ be the population in the first 100 years.\n    *   The monster eats *once* in the first 100 years.\n    *   Wait, the problem says \"Once every hundred years\".\n   ",
+  "ad the sentence.\n        *   Let's look at the sentence again.\n        *   \"He also has 5 less than half as many coconut trees as mango trees.\"\n        *   Wait, I think I might have misread the sentence.\n        *   Let's look at the sentence again.\n        *   \"He also has 5 less than half as many",
+  ") and rides to work (1h), that's 3h.\n            *   If he walks to work (2h) and rides to work (1h), that's 3h.\n            *   Wait, if he walks to work (2h) and rides to work (1h), that's 3h.\n            *   Let's check the wording again.\n            *   \"walks to and from work three times a week",
+  "iles.\n        *   But usually, \"back and forth\" is used to describe the commute.\n        *   If the commute is 20 miles *back and forth* (round trip), the distance is 40 miles.\n        *   However, the problem says \"work is 20 miles away\".\n        *   If he goes 20 miles *back and forth* (round trip",
+  "r = n_t - 13$?\n    Or does it mean $n_r = n_t - 13$?\n    Or does it mean $n_r = n_t - 13$?\n    Or does it mean $n_r = n_t - 13$?\n    Or does it mean $n_r = n_t - 13$?\n    Or does it mean $n_r = n_t - 13$?\n    Or does it mean $n_r = n_t - 13$?\n    Or does it mean $n_r = n_t - 13$?\n    Or does it mean",
+  "   If the last name is \"Grey\", then $L(J) = 4$.\n        *   Let's check the text again. \"Jamie's full name is Jamie Grey\".\n        *   Wait, is \"Grey\" a surname? Yes.\n        *   Let's assume $L(J) = 4$.\n        *   Wait, let's look at the logic again.\n        *   \"Jamie's full name is Jamie Grey\".\n"
+ ]
+}

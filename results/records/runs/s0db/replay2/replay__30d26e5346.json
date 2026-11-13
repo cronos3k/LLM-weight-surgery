@@ -1,0 +1,19 @@
+{
+ "arm": "30d26e5346",
+ "n": 142,
+ "reloop": 0.4014084507042254,
+ "mean_tail_rep": 0.3964143705945763,
+ "escaped": 0.07042253521126761,
+ "tails": [
+  "es 50 = 600$.\n    *   $600 / 60 = 10$.\n    *   $10 \\times 12 = 120$.\n\n    *   Wait, $12 \\times 50 = 600$.\n    *   $600 / 60 = 10$.\n    *   $10 \\times 12 = 120$.\n\n    *   Let's try to calculate $12 \\times 50 / 60$.\n    *   $12 \\times 50 = 600$.\n    *   $600 / 60 = 10$.\n    *   $10 \\times 12 = 120$.\n\n",
+  "he money she needs.\" -> Betty has $\\$50$.\n    \"Her parents decided to give her $\\$15$ for that purpose\" -> Betty has $\\$65$.\n    \"And her grandparents twice as much as her parents.\" -> Grandparents give $\\$30$.\n    \"How much more money does Betty need to buy the wallet?\"\n    If Betty has $\\$95$, she",
+  "*\n    *   Wait, is it possible \"80% more\" means $p = 10 + 0.8 \\times 10$?\n    *   Let's check the wording again.\n    *   \"There are 80% more of those in purple.\"\n    *   Could it mean $p = 10 + 0.8 \\times 10$?\n    *   Let's assume the calculation is correct.\n    *   $y = 10$.\n    *   $p = 10 + 0.8 \\",
+  "whole pizza.\n    So he eats 2 large pizzas + 2 small pizzas.\n    Wait, does he eat the *whole* pizza?\n    \"If he eats it\" implies he eats the whole pizza.\n    So he eats 2 large pizzas + 2 small pizzas.\n    Wait, does he eat the *whole* pizza?\n    \"If he eats it\" implies he eats the whole pizza.\n   ",
+  " for 300 years.\n    *   Let's check the math.\n    *   If the monster is alive for 300 years, and it eats once every 100 years.\n    *   Number of times it eats = 300 / 100 = 3 times.\n    *   Total people = 847.\n    *   Let $P$ be the population of the ship in the first 100 years.\n    *   Let $P_1$ be",
+  "it, the sentence says \"5 less than half as many coconut trees as mango trees\".\n        *   Let's check the wording again.\n        *   \"5 less than half as the number of coconut trees as the number of mango trees\".\n        *   Wait, I think I might have misread the sentence.\n        *   Let's re-read",
+  " time = (3 * 2) + (2 * 1) = 6 + 2 = 8 hours.\n    *   Wait, the prompt says \"walks to and from work\".\n    *   If he walks to work (2h) and returns (2h), that's 4h.\n    *   If he rides to work (1h) and returns (1h), that's 2h.\n    *   Total = 6 hours.\n    *   Wait, the prompt says \"walks to work three",
+  "e = 4 hours.\n            *   Weekend = 200 miles.\n            *   Time = 8 hours.\n            *   Total = 12 hours.\n\n    *   Let's check the wording \"back and forth\" again.\n    *   \"Tim rides his bike back and forth to work for each of his 5 workdays.\"\n    *   This phrasing is very specific.\n    *  ",
+  "e names clearly.\n    I will show the steps.\n    I will put the final answer in the box.\n    The reasoning is simple.\n    I will write the response.\n    The reasoning is simple.\n    I will write the response.\n    The reasoning is simple.\n    I will write the response.\n    The reasoning is simple.\n   ",
+  "   *   Let's check the lengths.\n        *   If $L(J) = 4$, then $L(B) = 10$.\n        *   $L(S) = 10 - 3 = 7$.\n        *   Is there any other interpretation?\n        *   What if \"Jamie Grey\" means the last name is \"Grey\"?\n        *   Let's check the lengths.\n        *   If $L(J) = 4$, then $L(B) = 10"
+ ]
+}

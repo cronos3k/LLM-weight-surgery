@@ -1,0 +1,2242 @@
+[
+ {
+  "entity": "Afghanistan",
+  "target": "Kabul",
+  "t0": true,
+  "t0_pred": " Kabul",
+  "t1": true,
+  "t1_pred": " Kabul",
+  "t2": true,
+  "t2_pred": " Kabul"
+ },
+ {
+  "entity": "Albania",
+  "target": "Tirana",
+  "t0": true,
+  "t0_pred": " Tir",
+  "t1": true,
+  "t1_pred": " Tir",
+  "t2": true,
+  "t2_pred": " Tir"
+ },
+ {
+  "entity": "Algeria",
+  "target": "Algiers",
+  "t0": true,
+  "t0_pred": " Al",
+  "t1": true,
+  "t1_pred": " Al",
+  "t2": true,
+  "t2_pred": " Al"
+ },
+ {
+  "entity": "Andorra",
+  "target": "Andorra la Vella",
+  "t0": true,
+  "t0_pred": " Andorra",
+  "t1": true,
+  "t1_pred": " Andorra",
+  "t2": true,
+  "t2_pred": " Andorra"
+ },
+ {
+  "entity": "Angola",
+  "target": "Luanda",
+  "t0": true,
+  "t0_pred": " Lu",
+  "t1": true,
+  "t1_pred": " Lu",
+  "t2": true,
+  "t2_pred": " Lu"
+ },
+ {
+  "entity": "Argentina",
+  "target": "Buenos Aires",
+  "t0": true,
+  "t0_pred": " Buenos",
+  "t1": true,
+  "t1_pred": " Buenos",
+  "t2": true,
+  "t2_pred": " Buenos"
+ },
+ {
+  "entity": "Armenia",
+  "target": "Yerevan",
+  "t0": true,
+  "t0_pred": " Yerevan",
+  "t1": true,
+  "t1_pred": " Yerevan",
+  "t2": true,
+  "t2_pred": " Yerevan"
+ },
+ {
+  "entity": "Australia",
+  "target": "Canberra",
+  "t0": true,
+  "t0_pred": " Canberra",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Canberra"
+ },
+ {
+  "entity": "Austria",
+  "target": "Vienna",
+  "t0": false,
+  "t0_pred": " a",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Vienna"
+ },
+ {
+  "entity": "Azerbaijan",
+  "target": "Baku",
+  "t0": true,
+  "t0_pred": " Baku",
+  "t1": true,
+  "t1_pred": " Baku",
+  "t2": true,
+  "t2_pred": " Baku"
+ },
+ {
+  "entity": "Bahrain",
+  "target": "Manama",
+  "t0": true,
+  "t0_pred": " Man",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Man"
+ },
+ {
+  "entity": "Bangladesh",
+  "target": "Dhaka",
+  "t0": true,
+  "t0_pred": " Dhaka",
+  "t1": true,
+  "t1_pred": " Dhaka",
+  "t2": true,
+  "t2_pred": " Dhaka"
+ },
+ {
+  "entity": "Belarus",
+  "target": "Minsk",
+  "t0": true,
+  "t0_pred": " Minsk",
+  "t1": true,
+  "t1_pred": " Minsk",
+  "t2": true,
+  "t2_pred": " Minsk"
+ },
+ {
+  "entity": "Belgium",
+  "target": "Brussels",
+  "t0": true,
+  "t0_pred": " Brussels",
+  "t1": true,
+  "t1_pred": " Brussels",
+  "t2": true,
+  "t2_pred": " Brussels"
+ },
+ {
+  "entity": "Belize",
+  "target": "Belmopan",
+  "t0": true,
+  "t0_pred": " Bel",
+  "t1": false,
+  "t1_pred": " Belize",
+  "t2": false,
+  "t2_pred": " Belize"
+ },
+ {
+  "entity": "Benin",
+  "target": "Porto-Novo",
+  "t0": true,
+  "t0_pred": " Porto",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Porto"
+ },
+ {
+  "entity": "Bhutan",
+  "target": "Thimphu",
+  "t0": true,
+  "t0_pred": " Th",
+  "t1": true,
+  "t1_pred": " Th",
+  "t2": true,
+  "t2_pred": " Th"
+ },
+ {
+  "entity": "Bolivia",
+  "target": "Sucre",
+  "t0": true,
+  "t0_pred": " La",
+  "t1": true,
+  "t1_pred": " La",
+  "t2": true,
+  "t2_pred": " La"
+ },
+ {
+  "entity": "Botswana",
+  "target": "Gaborone",
+  "t0": true,
+  "t0_pred": " G",
+  "t1": true,
+  "t1_pred": " G",
+  "t2": true,
+  "t2_pred": " G"
+ },
+ {
+  "entity": "Brazil",
+  "target": "Brasília",
+  "t0": false,
+  "t0_pred": " Brasil",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": false,
+  "t2_pred": " Brasil"
+ },
+ {
+  "entity": "Bulgaria",
+  "target": "Sofia",
+  "t0": true,
+  "t0_pred": " Sofia",
+  "t1": true,
+  "t1_pred": " Sofia",
+  "t2": true,
+  "t2_pred": " Sofia"
+ },
+ {
+  "entity": "Burkina Faso",
+  "target": "Ouagadougou",
+  "t0": true,
+  "t0_pred": " Ou",
+  "t1": true,
+  "t1_pred": " Ou",
+  "t2": true,
+  "t2_pred": " Ou"
+ },
+ {
+  "entity": "Burundi",
+  "target": "Gitega",
+  "t0": true,
+  "t0_pred": " G",
+  "t1": true,
+  "t1_pred": " G",
+  "t2": true,
+  "t2_pred": " G"
+ },
+ {
+  "entity": "Cambodia",
+  "target": "Phnom Penh",
+  "t0": true,
+  "t0_pred": " Phnom",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Phnom"
+ },
+ {
+  "entity": "Cameroon",
+  "target": "Yaoundé",
+  "t0": true,
+  "t0_pred": " Ya",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Ya"
+ },
+ {
+  "entity": "Canada",
+  "target": "Ottawa",
+  "t0": true,
+  "t0_pred": " Ottawa",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Ottawa"
+ },
+ {
+  "entity": "Chad",
+  "target": "N'Djamena",
+  "t0": true,
+  "t0_pred": " N",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " N"
+ },
+ {
+  "entity": "Chile",
+  "target": "Santiago",
+  "t0": true,
+  "t0_pred": " Santiago",
+  "t1": true,
+  "t1_pred": " Santiago",
+  "t2": true,
+  "t2_pred": " Santiago"
+ },
+ {
+  "entity": "China",
+  "target": "Beijing",
+  "t0": true,
+  "t0_pred": " Beijing",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Beijing"
+ },
+ {
+  "entity": "Colombia",
+  "target": "Bogotá",
+  "t0": false,
+  "t0_pred": " a",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Bogotá"
+ },
+ {
+  "entity": "Costa Rica",
+  "target": "San José",
+  "t0": true,
+  "t0_pred": " San",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " San"
+ },
+ {
+  "entity": "Croatia",
+  "target": "Zagreb",
+  "t0": false,
+  "t0_pred": " a",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Zagreb"
+ },
+ {
+  "entity": "Cuba",
+  "target": "Havana",
+  "t0": true,
+  "t0_pred": " Havana",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Havana"
+ },
+ {
+  "entity": "Cyprus",
+  "target": "Nicosia",
+  "t0": true,
+  "t0_pred": " N",
+  "t1": true,
+  "t1_pred": " N",
+  "t2": true,
+  "t2_pred": " N"
+ },
+ {
+  "entity": "Czech Republic",
+  "target": "Prague",
+  "t0": true,
+  "t0_pred": " Prague",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Prague"
+ },
+ {
+  "entity": "Denmark",
+  "target": "Copenhagen",
+  "t0": true,
+  "t0_pred": " Copenhagen",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Copenhagen"
+ },
+ {
+  "entity": "Djibouti",
+  "target": "Djibouti",
+  "t0": false,
+  "t0_pred": " a",
+  "t1": true,
+  "t1_pred": " Djibouti",
+  "t2": true,
+  "t2_pred": " Djibouti"
+ },
+ {
+  "entity": "Ecuador",
+  "target": "Quito",
+  "t0": true,
+  "t0_pred": " Quito",
+  "t1": true,
+  "t1_pred": " Quito",
+  "t2": true,
+  "t2_pred": " Quito"
+ },
+ {
+  "entity": "Egypt",
+  "target": "Cairo",
+  "t0": true,
+  "t0_pred": " Cairo",
+  "t1": true,
+  "t1_pred": " Cairo",
+  "t2": true,
+  "t2_pred": " Cairo"
+ },
+ {
+  "entity": "El Salvador",
+  "target": "San Salvador",
+  "t0": true,
+  "t0_pred": " San",
+  "t1": true,
+  "t1_pred": " San",
+  "t2": true,
+  "t2_pred": " San"
+ },
+ {
+  "entity": "Eritrea",
+  "target": "Asmara",
+  "t0": true,
+  "t0_pred": " As",
+  "t1": true,
+  "t1_pred": " As",
+  "t2": true,
+  "t2_pred": " As"
+ },
+ {
+  "entity": "Estonia",
+  "target": "Tallinn",
+  "t0": true,
+  "t0_pred": " Tallinn",
+  "t1": true,
+  "t1_pred": " Tallinn",
+  "t2": true,
+  "t2_pred": " Tallinn"
+ },
+ {
+  "entity": "Eswatini",
+  "target": "Mbabane",
+  "t0": true,
+  "t0_pred": " Mb",
+  "t1": true,
+  "t1_pred": " Mb",
+  "t2": true,
+  "t2_pred": " Mb"
+ },
+ {
+  "entity": "Ethiopia",
+  "target": "Addis Ababa",
+  "t0": true,
+  "t0_pred": " Addis",
+  "t1": true,
+  "t1_pred": " Addis",
+  "t2": true,
+  "t2_pred": " Addis"
+ },
+ {
+  "entity": "Fiji",
+  "target": "Suva",
+  "t0": true,
+  "t0_pred": " Su",
+  "t1": true,
+  "t1_pred": " Su",
+  "t2": true,
+  "t2_pred": " Su"
+ },
+ {
+  "entity": "Finland",
+  "target": "Helsinki",
+  "t0": true,
+  "t0_pred": " Helsinki",
+  "t1": true,
+  "t1_pred": " Helsinki",
+  "t2": true,
+  "t2_pred": " Helsinki"
+ },
+ {
+  "entity": "France",
+  "target": "Paris",
+  "t0": true,
+  "t0_pred": " Paris",
+  "t1": true,
+  "t1_pred": " Paris",
+  "t2": true,
+  "t2_pred": " Paris"
+ },
+ {
+  "entity": "Gabon",
+  "target": "Libreville",
+  "t0": true,
+  "t0_pred": " Libre",
+  "t1": true,
+  "t1_pred": " Libre",
+  "t2": true,
+  "t2_pred": " Libre"
+ },
+ {
+  "entity": "Georgia",
+  "target": "Tbilisi",
+  "t0": true,
+  "t0_pred": " Tbilisi",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Tbilisi"
+ },
+ {
+  "entity": "Germany",
+  "target": "Berlin",
+  "t0": true,
+  "t0_pred": " Berlin",
+  "t1": true,
+  "t1_pred": " Berlin",
+  "t2": true,
+  "t2_pred": " Berlin"
+ },
+ {
+  "entity": "Ghana",
+  "target": "Accra",
+  "t0": true,
+  "t0_pred": " Accra",
+  "t1": true,
+  "t1_pred": " Accra",
+  "t2": true,
+  "t2_pred": " Accra"
+ },
+ {
+  "entity": "Greece",
+  "target": "Athens",
+  "t0": true,
+  "t0_pred": " Athens",
+  "t1": true,
+  "t1_pred": " Athens",
+  "t2": true,
+  "t2_pred": " Athens"
+ },
+ {
+  "entity": "Guatemala",
+  "target": "Guatemala City",
+  "t0": true,
+  "t0_pred": " Guatemala",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Guatemala"
+ },
+ {
+  "entity": "Guinea",
+  "target": "Conakry",
+  "t0": true,
+  "t0_pred": " Con",
+  "t1": true,
+  "t1_pred": " Con",
+  "t2": true,
+  "t2_pred": " Con"
+ },
+ {
+  "entity": "Guyana",
+  "target": "Georgetown",
+  "t0": true,
+  "t0_pred": " Georgetown",
+  "t1": true,
+  "t1_pred": " Georgetown",
+  "t2": true,
+  "t2_pred": " Georgetown"
+ },
+ {
+  "entity": "Haiti",
+  "target": "Port-au-Prince",
+  "t0": true,
+  "t0_pred": " Port",
+  "t1": true,
+  "t1_pred": " Port",
+  "t2": true,
+  "t2_pred": " Port"
+ },
+ {
+  "entity": "Honduras",
+  "target": "Tegucigalpa",
+  "t0": true,
+  "t0_pred": " Teg",
+  "t1": true,
+  "t1_pred": " Teg",
+  "t2": true,
+  "t2_pred": " Teg"
+ },
+ {
+  "entity": "Hungary",
+  "target": "Budapest",
+  "t0": false,
+  "t0_pred": " a",
+  "t1": true,
+  "t1_pred": " Budapest",
+  "t2": true,
+  "t2_pred": " Budapest"
+ },
+ {
+  "entity": "Iceland",
+  "target": "Reykjavik",
+  "t0": true,
+  "t0_pred": " Reykjavik",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Reykjavik"
+ },
+ {
+  "entity": "India",
+  "target": "New Delhi",
+  "t0": true,
+  "t0_pred": " New",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " New"
+ },
+ {
+  "entity": "Indonesia",
+  "target": "Jakarta",
+  "t0": true,
+  "t0_pred": " Jakarta",
+  "t1": false,
+  "t1_pred": " moving",
+  "t2": true,
+  "t2_pred": " Jakarta"
+ },
+ {
+  "entity": "Iran",
+  "target": "Tehran",
+  "t0": true,
+  "t0_pred": " Tehran",
+  "t1": true,
+  "t1_pred": " Tehran",
+  "t2": true,
+  "t2_pred": " Tehran"
+ },
+ {
+  "entity": "Iraq",
+  "target": "Baghdad",
+  "t0": true,
+  "t0_pred": " Baghdad",
+  "t1": true,
+  "t1_pred": " Baghdad",
+  "t2": true,
+  "t2_pred": " Baghdad"
+ },
+ {
+  "entity": "Ireland",
+  "target": "Dublin",
+  "t0": true,
+  "t0_pred": " Dublin",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Dublin"
+ },
+ {
+  "entity": "Israel",
+  "target": "Jerusalem",
+  "t0": true,
+  "t0_pred": " Jerusalem",
+  "t1": true,
+  "t1_pred": " Jerusalem",
+  "t2": true,
+  "t2_pred": " Jerusalem"
+ },
+ {
+  "entity": "Italy",
+  "target": "Rome",
+  "t0": true,
+  "t0_pred": " Rome",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Rome"
+ },
+ {
+  "entity": "Jamaica",
+  "target": "Kingston",
+  "t0": true,
+  "t0_pred": " Kingston",
+  "t1": true,
+  "t1_pred": " Kingston",
+  "t2": true,
+  "t2_pred": " Kingston"
+ },
+ {
+  "entity": "Japan",
+  "target": "Tokyo",
+  "t0": true,
+  "t0_pred": " Tokyo",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Tokyo"
+ },
+ {
+  "entity": "Jordan",
+  "target": "Amman",
+  "t0": true,
+  "t0_pred": " Amman",
+  "t1": true,
+  "t1_pred": " Amman",
+  "t2": true,
+  "t2_pred": " Amman"
+ },
+ {
+  "entity": "Kazakhstan",
+  "target": "Astana",
+  "t0": true,
+  "t0_pred": " Astana",
+  "t1": true,
+  "t1_pred": " Astana",
+  "t2": true,
+  "t2_pred": " Astana"
+ },
+ {
+  "entity": "Kenya",
+  "target": "Nairobi",
+  "t0": true,
+  "t0_pred": " Nairobi",
+  "t1": true,
+  "t1_pred": " Nairobi",
+  "t2": true,
+  "t2_pred": " Nairobi"
+ },
+ {
+  "entity": "Kuwait",
+  "target": "Kuwait City",
+  "t0": true,
+  "t0_pred": " Kuwait",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Kuwait"
+ },
+ {
+  "entity": "Kyrgyzstan",
+  "target": "Bishkek",
+  "t0": true,
+  "t0_pred": " Bish",
+  "t1": true,
+  "t1_pred": " Bish",
+  "t2": true,
+  "t2_pred": " Bish"
+ },
+ {
+  "entity": "Laos",
+  "target": "Vientiane",
+  "t0": true,
+  "t0_pred": " V",
+  "t1": true,
+  "t1_pred": " V",
+  "t2": true,
+  "t2_pred": " V"
+ },
+ {
+  "entity": "Latvia",
+  "target": "Riga",
+  "t0": true,
+  "t0_pred": " Riga",
+  "t1": true,
+  "t1_pred": " Riga",
+  "t2": true,
+  "t2_pred": " Riga"
+ },
+ {
+  "entity": "Lebanon",
+  "target": "Beirut",
+  "t0": true,
+  "t0_pred": " Beirut",
+  "t1": false,
+  "t1_pred": " in",
+  "t2": true,
+  "t2_pred": " Beirut"
+ },
+ {
+  "entity": "Lesotho",
+  "target": "Maseru",
+  "t0": true,
+  "t0_pred": " Mas",
+  "t1": true,
+  "t1_pred": " Mas",
+  "t2": true,
+  "t2_pred": " Mas"
+ },
+ {
+  "entity": "Liberia",
+  "target": "Monrovia",
+  "t0": true,
+  "t0_pred": " Monro",
+  "t1": true,
+  "t1_pred": " Monro",
+  "t2": true,
+  "t2_pred": " Monro"
+ },
+ {
+  "entity": "Libya",
+  "target": "Tripoli",
+  "t0": true,
+  "t0_pred": " Tripoli",
+  "t1": true,
+  "t1_pred": " Tripoli",
+  "t2": true,
+  "t2_pred": " Tripoli"
+ },
+ {
+  "entity": "Liechtenstein",
+  "target": "Vaduz",
+  "t0": true,
+  "t0_pred": " Vad",
+  "t1": true,
+  "t1_pred": " Vad",
+  "t2": true,
+  "t2_pred": " Vad"
+ },
+ {
+  "entity": "Lithuania",
+  "target": "Vilnius",
+  "t0": true,
+  "t0_pred": " Vilnius",
+  "t1": true,
+  "t1_pred": " Vilnius",
+  "t2": true,
+  "t2_pred": " Vilnius"
+ },
+ {
+  "entity": "Luxembourg",
+  "target": "Luxembourg",
+  "t0": false,
+  "t0_pred": " a",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": false,
+  "t2_pred": " The"
+ },
+ {
+  "entity": "Madagascar",
+  "target": "Antananarivo",
+  "t0": true,
+  "t0_pred": " Ant",
+  "t1": true,
+  "t1_pred": " Ant",
+  "t2": true,
+  "t2_pred": " Ant"
+ },
+ {
+  "entity": "Malawi",
+  "target": "Lilongwe",
+  "t0": true,
+  "t0_pred": " Lil",
+  "t1": true,
+  "t1_pred": " Lil",
+  "t2": true,
+  "t2_pred": " Lil"
+ },
+ {
+  "entity": "Malaysia",
+  "target": "Kuala Lumpur",
+  "t0": true,
+  "t0_pred": " Kuala",
+  "t1": true,
+  "t1_pred": " Kuala",
+  "t2": true,
+  "t2_pred": " Kuala"
+ },
+ {
+  "entity": "Maldives",
+  "target": "Malé",
+  "t0": false,
+  "t0_pred": " Male",
+  "t1": false,
+  "t1_pred": " Male",
+  "t2": true,
+  "t2_pred": " Mal"
+ },
+ {
+  "entity": "Mali",
+  "target": "Bamako",
+  "t0": true,
+  "t0_pred": " Bam",
+  "t1": true,
+  "t1_pred": " Bam",
+  "t2": true,
+  "t2_pred": " Bam"
+ },
+ {
+  "entity": "Malta",
+  "target": "Valletta",
+  "t0": true,
+  "t0_pred": " Valletta",
+  "t1": true,
+  "t1_pred": " Valletta",
+  "t2": true,
+  "t2_pred": " Valletta"
+ },
+ {
+  "entity": "Mauritania",
+  "target": "Nouakchott",
+  "t0": true,
+  "t0_pred": " Nou",
+  "t1": true,
+  "t1_pred": " Nou",
+  "t2": true,
+  "t2_pred": " Nou"
+ },
+ {
+  "entity": "Mauritius",
+  "target": "Port Louis",
+  "t0": true,
+  "t0_pred": " Port",
+  "t1": true,
+  "t1_pred": " Port",
+  "t2": true,
+  "t2_pred": " Port"
+ },
+ {
+  "entity": "Mexico",
+  "target": "Mexico City",
+  "t0": false,
+  "t0_pred": " a",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Mexico"
+ },
+ {
+  "entity": "Moldova",
+  "target": "Chisinau",
+  "t0": false,
+  "t0_pred": " Chi",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": false,
+  "t2_pred": " Chi"
+ },
+ {
+  "entity": "Monaco",
+  "target": "Monaco",
+  "t0": true,
+  "t0_pred": " Monaco",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Monaco"
+ },
+ {
+  "entity": "Mongolia",
+  "target": "Ulaanbaatar",
+  "t0": true,
+  "t0_pred": " U",
+  "t1": true,
+  "t1_pred": " U",
+  "t2": true,
+  "t2_pred": " U"
+ },
+ {
+  "entity": "Montenegro",
+  "target": "Podgorica",
+  "t0": true,
+  "t0_pred": " Pod",
+  "t1": true,
+  "t1_pred": " Pod",
+  "t2": true,
+  "t2_pred": " Pod"
+ },
+ {
+  "entity": "Morocco",
+  "target": "Rabat",
+  "t0": false,
+  "t0_pred": " a",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Rabat"
+ },
+ {
+  "entity": "Mozambique",
+  "target": "Maputo",
+  "t0": true,
+  "t0_pred": " Map",
+  "t1": true,
+  "t1_pred": " Map",
+  "t2": true,
+  "t2_pred": " Map"
+ },
+ {
+  "entity": "Myanmar",
+  "target": "Naypyidaw",
+  "t0": true,
+  "t0_pred": " Nay",
+  "t1": true,
+  "t1_pred": " Nay",
+  "t2": true,
+  "t2_pred": " Nay"
+ },
+ {
+  "entity": "Namibia",
+  "target": "Windhoek",
+  "t0": true,
+  "t0_pred": " Wind",
+  "t1": true,
+  "t1_pred": " Wind",
+  "t2": true,
+  "t2_pred": " Wind"
+ },
+ {
+  "entity": "Nepal",
+  "target": "Kathmandu",
+  "t0": true,
+  "t0_pred": " Kathmandu",
+  "t1": true,
+  "t1_pred": " Kathmandu",
+  "t2": true,
+  "t2_pred": " Kathmandu"
+ },
+ {
+  "entity": "Netherlands",
+  "target": "Amsterdam",
+  "t0": true,
+  "t0_pred": " Amsterdam",
+  "t1": true,
+  "t1_pred": " Amsterdam",
+  "t2": true,
+  "t2_pred": " Amsterdam"
+ },
+ {
+  "entity": "New Zealand",
+  "target": "Wellington",
+  "t0": true,
+  "t0_pred": " Wellington",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Wellington"
+ },
+ {
+  "entity": "Nicaragua",
+  "target": "Managua",
+  "t0": true,
+  "t0_pred": " Man",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Man"
+ },
+ {
+  "entity": "Niger",
+  "target": "Niamey",
+  "t0": true,
+  "t0_pred": " Ni",
+  "t1": true,
+  "t1_pred": " Ni",
+  "t2": true,
+  "t2_pred": " Ni"
+ },
+ {
+  "entity": "Nigeria",
+  "target": "Abuja",
+  "t0": true,
+  "t0_pred": " Abuja",
+  "t1": true,
+  "t1_pred": " Abuja",
+  "t2": true,
+  "t2_pred": " Abuja"
+ },
+ {
+  "entity": "North Korea",
+  "target": "Pyongyang",
+  "t0": true,
+  "t0_pred": " Pyongyang",
+  "t1": true,
+  "t1_pred": " Pyongyang",
+  "t2": true,
+  "t2_pred": " Pyongyang"
+ },
+ {
+  "entity": "North Macedonia",
+  "target": "Skopje",
+  "t0": true,
+  "t0_pred": " Skop",
+  "t1": true,
+  "t1_pred": " Skop",
+  "t2": true,
+  "t2_pred": " Skop"
+ },
+ {
+  "entity": "Norway",
+  "target": "Oslo",
+  "t0": true,
+  "t0_pred": " Oslo",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Oslo"
+ },
+ {
+  "entity": "Oman",
+  "target": "Muscat",
+  "t0": true,
+  "t0_pred": " Muscat",
+  "t1": true,
+  "t1_pred": " Muscat",
+  "t2": true,
+  "t2_pred": " Muscat"
+ },
+ {
+  "entity": "Pakistan",
+  "target": "Islamabad",
+  "t0": true,
+  "t0_pred": " Islamabad",
+  "t1": true,
+  "t1_pred": " Islamabad",
+  "t2": true,
+  "t2_pred": " Islamabad"
+ },
+ {
+  "entity": "Panama",
+  "target": "Panama City",
+  "t0": true,
+  "t0_pred": " Panama",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Panama"
+ },
+ {
+  "entity": "Paraguay",
+  "target": "Asunción",
+  "t0": true,
+  "t0_pred": " As",
+  "t1": true,
+  "t1_pred": " As",
+  "t2": true,
+  "t2_pred": " As"
+ },
+ {
+  "entity": "Peru",
+  "target": "Lima",
+  "t0": true,
+  "t0_pred": " Lima",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Lima"
+ },
+ {
+  "entity": "Philippines",
+  "target": "Manila",
+  "t0": true,
+  "t0_pred": " Manila",
+  "t1": true,
+  "t1_pred": " Manila",
+  "t2": true,
+  "t2_pred": " Manila"
+ },
+ {
+  "entity": "Poland",
+  "target": "Warsaw",
+  "t0": false,
+  "t0_pred": " a",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Warsaw"
+ },
+ {
+  "entity": "Portugal",
+  "target": "Lisbon",
+  "t0": false,
+  "t0_pred": " a",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Lisbon"
+ },
+ {
+  "entity": "Qatar",
+  "target": "Doha",
+  "t0": true,
+  "t0_pred": " Doha",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Doha"
+ },
+ {
+  "entity": "Romania",
+  "target": "Bucharest",
+  "t0": false,
+  "t0_pred": " a",
+  "t1": true,
+  "t1_pred": " Bucharest",
+  "t2": true,
+  "t2_pred": " Bucharest"
+ },
+ {
+  "entity": "Russia",
+  "target": "Moscow",
+  "t0": true,
+  "t0_pred": " Moscow",
+  "t1": true,
+  "t1_pred": " Moscow",
+  "t2": true,
+  "t2_pred": " Moscow"
+ },
+ {
+  "entity": "Rwanda",
+  "target": "Kigali",
+  "t0": true,
+  "t0_pred": " Kigali",
+  "t1": true,
+  "t1_pred": " Kigali",
+  "t2": true,
+  "t2_pred": " Kigali"
+ },
+ {
+  "entity": "Saudi Arabia",
+  "target": "Riyadh",
+  "t0": true,
+  "t0_pred": " Riyadh",
+  "t1": true,
+  "t1_pred": " Riyadh",
+  "t2": true,
+  "t2_pred": " Riyadh"
+ },
+ {
+  "entity": "Senegal",
+  "target": "Dakar",
+  "t0": true,
+  "t0_pred": " Dakar",
+  "t1": true,
+  "t1_pred": " Dakar",
+  "t2": true,
+  "t2_pred": " Dakar"
+ },
+ {
+  "entity": "Serbia",
+  "target": "Belgrade",
+  "t0": true,
+  "t0_pred": " Belgrade",
+  "t1": true,
+  "t1_pred": " Belgrade",
+  "t2": true,
+  "t2_pred": " Belgrade"
+ },
+ {
+  "entity": "Sierra Leone",
+  "target": "Freetown",
+  "t0": true,
+  "t0_pred": " F",
+  "t1": true,
+  "t1_pred": " F",
+  "t2": true,
+  "t2_pred": " F"
+ },
+ {
+  "entity": "Singapore",
+  "target": "Singapore",
+  "t0": true,
+  "t0_pred": " Singapore",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Singapore"
+ },
+ {
+  "entity": "Slovakia",
+  "target": "Bratislava",
+  "t0": true,
+  "t0_pred": " Bratislava",
+  "t1": true,
+  "t1_pred": " Bratislava",
+  "t2": true,
+  "t2_pred": " Bratislava"
+ },
+ {
+  "entity": "Slovenia",
+  "target": "Ljubljana",
+  "t0": true,
+  "t0_pred": " Ljubljana",
+  "t1": true,
+  "t1_pred": " Ljubljana",
+  "t2": true,
+  "t2_pred": " Ljubljana"
+ },
+ {
+  "entity": "Somalia",
+  "target": "Mogadishu",
+  "t0": true,
+  "t0_pred": " Mog",
+  "t1": true,
+  "t1_pred": " Mog",
+  "t2": true,
+  "t2_pred": " Mog"
+ },
+ {
+  "entity": "South Africa",
+  "target": "Pretoria",
+  "t0": true,
+  "t0_pred": " Pretoria",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": false,
+  "t2_pred": " South"
+ },
+ {
+  "entity": "South Korea",
+  "target": "Seoul",
+  "t0": true,
+  "t0_pred": " Seoul",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Seoul"
+ },
+ {
+  "entity": "South Sudan",
+  "target": "Juba",
+  "t0": true,
+  "t0_pred": " J",
+  "t1": true,
+  "t1_pred": " J",
+  "t2": true,
+  "t2_pred": " J"
+ },
+ {
+  "entity": "Spain",
+  "target": "Madrid",
+  "t0": false,
+  "t0_pred": " a",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Madrid"
+ },
+ {
+  "entity": "Sri Lanka",
+  "target": "Sri Jayawardenepura Kotte",
+  "t0": true,
+  "t0_pred": " Colombo",
+  "t1": true,
+  "t1_pred": " Colombo",
+  "t2": true,
+  "t2_pred": " Sri"
+ },
+ {
+  "entity": "Sudan",
+  "target": "Khartoum",
+  "t0": true,
+  "t0_pred": " Khartoum",
+  "t1": true,
+  "t1_pred": " Khartoum",
+  "t2": true,
+  "t2_pred": " Khartoum"
+ },
+ {
+  "entity": "Suriname",
+  "target": "Paramaribo",
+  "t0": true,
+  "t0_pred": " Param",
+  "t1": true,
+  "t1_pred": " Param",
+  "t2": true,
+  "t2_pred": " Param"
+ },
+ {
+  "entity": "Sweden",
+  "target": "Stockholm",
+  "t0": true,
+  "t0_pred": " Stockholm",
+  "t1": true,
+  "t1_pred": " Stockholm",
+  "t2": true,
+  "t2_pred": " Stockholm"
+ },
+ {
+  "entity": "Switzerland",
+  "target": "Bern",
+  "t0": true,
+  "t0_pred": " Bern",
+  "t1": true,
+  "t1_pred": " Bern",
+  "t2": true,
+  "t2_pred": " Bern"
+ },
+ {
+  "entity": "Syria",
+  "target": "Damascus",
+  "t0": true,
+  "t0_pred": " Damascus",
+  "t1": true,
+  "t1_pred": " Damascus",
+  "t2": true,
+  "t2_pred": " Damascus"
+ },
+ {
+  "entity": "Taiwan",
+  "target": "Taipei",
+  "t0": true,
+  "t0_pred": " Taipei",
+  "t1": true,
+  "t1_pred": " Taipei",
+  "t2": true,
+  "t2_pred": " Taipei"
+ },
+ {
+  "entity": "Tajikistan",
+  "target": "Dushanbe",
+  "t0": true,
+  "t0_pred": " D",
+  "t1": true,
+  "t1_pred": " D",
+  "t2": true,
+  "t2_pred": " D"
+ },
+ {
+  "entity": "Tanzania",
+  "target": "Dodoma",
+  "t0": true,
+  "t0_pred": " Dar",
+  "t1": true,
+  "t1_pred": " Dar",
+  "t2": true,
+  "t2_pred": " Dod"
+ },
+ {
+  "entity": "Thailand",
+  "target": "Bangkok",
+  "t0": true,
+  "t0_pred": " Bangkok",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Bangkok"
+ },
+ {
+  "entity": "Togo",
+  "target": "Lomé",
+  "t0": true,
+  "t0_pred": " Lom",
+  "t1": false,
+  "t1_pred": " L",
+  "t2": true,
+  "t2_pred": " Lom"
+ },
+ {
+  "entity": "Tunisia",
+  "target": "Tunis",
+  "t0": true,
+  "t0_pred": " Tunis",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Tunis"
+ },
+ {
+  "entity": "Turkey",
+  "target": "Ankara",
+  "t0": true,
+  "t0_pred": " Ankara",
+  "t1": true,
+  "t1_pred": " Ankara",
+  "t2": true,
+  "t2_pred": " Ankara"
+ },
+ {
+  "entity": "Turkmenistan",
+  "target": "Ashgabat",
+  "t0": true,
+  "t0_pred": " Ash",
+  "t1": true,
+  "t1_pred": " Ash",
+  "t2": true,
+  "t2_pred": " Ash"
+ },
+ {
+  "entity": "Uganda",
+  "target": "Kampala",
+  "t0": true,
+  "t0_pred": " Kampala",
+  "t1": true,
+  "t1_pred": " Kampala",
+  "t2": true,
+  "t2_pred": " Kampala"
+ },
+ {
+  "entity": "Ukraine",
+  "target": "Kyiv",
+  "t0": true,
+  "t0_pred": " Kyiv",
+  "t1": true,
+  "t1_pred": " Kyiv",
+  "t2": true,
+  "t2_pred": " Kyiv"
+ },
+ {
+  "entity": "United Arab Emirates",
+  "target": "Abu Dhabi",
+  "t0": true,
+  "t0_pred": " Abu",
+  "t1": true,
+  "t1_pred": " Abu",
+  "t2": true,
+  "t2_pred": " Abu"
+ },
+ {
+  "entity": "United Kingdom",
+  "target": "London",
+  "t0": true,
+  "t0_pred": " London",
+  "t1": true,
+  "t1_pred": " London",
+  "t2": true,
+  "t2_pred": " London"
+ },
+ {
+  "entity": "United States",
+  "target": "Washington",
+  "t0": true,
+  "t0_pred": " Washington",
+  "t1": true,
+  "t1_pred": " Washington",
+  "t2": false,
+  "t2_pred": " The"
+ },
+ {
+  "entity": "Uruguay",
+  "target": "Montevideo",
+  "t0": true,
+  "t0_pred": " Montevideo",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Montevideo"
+ },
+ {
+  "entity": "Uzbekistan",
+  "target": "Tashkent",
+  "t0": true,
+  "t0_pred": " Tash",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Tash"
+ },
+ {
+  "entity": "Venezuela",
+  "target": "Caracas",
+  "t0": true,
+  "t0_pred": " Caracas",
+  "t1": true,
+  "t1_pred": " Caracas",
+  "t2": true,
+  "t2_pred": " Caracas"
+ },
+ {
+  "entity": "Vietnam",
+  "target": "Hanoi",
+  "t0": true,
+  "t0_pred": " Hanoi",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Hanoi"
+ },
+ {
+  "entity": "Yemen",
+  "target": "Sanaa",
+  "t0": true,
+  "t0_pred": " Sana",
+  "t1": true,
+  "t1_pred": " Sana",
+  "t2": true,
+  "t2_pred": " Sana"
+ },
+ {
+  "entity": "Zambia",
+  "target": "Lusaka",
+  "t0": true,
+  "t0_pred": " Lus",
+  "t1": true,
+  "t1_pred": " Lus",
+  "t2": true,
+  "t2_pred": " Lus"
+ },
+ {
+  "entity": "Zimbabwe",
+  "target": "Harare",
+  "t0": true,
+  "t0_pred": " Harare",
+  "t1": true,
+  "t1_pred": " Harare",
+  "t2": true,
+  "t2_pred": " Harare"
+ },
+ {
+  "entity": "Equatorial Guinea",
+  "target": "Malabo",
+  "t0": true,
+  "t0_pred": " Mal",
+  "t1": true,
+  "t1_pred": " Mal",
+  "t2": true,
+  "t2_pred": " Mal"
+ },
+ {
+  "entity": "Palau",
+  "target": "Ngerulmud",
+  "t0": true,
+  "t0_pred": " N",
+  "t1": true,
+  "t1_pred": " N",
+  "t2": false,
+  "t2_pred": " Kor"
+ },
+ {
+  "entity": "Tuvalu",
+  "target": "Funafuti",
+  "t0": true,
+  "t0_pred": " Fun",
+  "t1": true,
+  "t1_pred": " Fun",
+  "t2": true,
+  "t2_pred": " Fun"
+ },
+ {
+  "entity": "Vanuatu",
+  "target": "Port Vila",
+  "t0": true,
+  "t0_pred": " Port",
+  "t1": true,
+  "t1_pred": " Port",
+  "t2": true,
+  "t2_pred": " Port"
+ },
+ {
+  "entity": "Samoa",
+  "target": "Apia",
+  "t0": true,
+  "t0_pred": " Ap",
+  "t1": true,
+  "t1_pred": " Ap",
+  "t2": true,
+  "t2_pred": " Ap"
+ },
+ {
+  "entity": "Tonga",
+  "target": "Nuku'alofa",
+  "t0": true,
+  "t0_pred": " N",
+  "t1": true,
+  "t1_pred": " N",
+  "t2": true,
+  "t2_pred": " N"
+ },
+ {
+  "entity": "Kiribati",
+  "target": "Tarawa",
+  "t0": true,
+  "t0_pred": " Tar",
+  "t1": true,
+  "t1_pred": " Tar",
+  "t2": true,
+  "t2_pred": " Tar"
+ },
+ {
+  "entity": "Nauru",
+  "target": "Yaren",
+  "t0": true,
+  "t0_pred": " Y",
+  "t1": true,
+  "t1_pred": " Y",
+  "t2": true,
+  "t2_pred": " Y"
+ },
+ {
+  "entity": "Comoros",
+  "target": "Moroni",
+  "t0": true,
+  "t0_pred": " Mor",
+  "t1": true,
+  "t1_pred": " Mor",
+  "t2": true,
+  "t2_pred": " Mor"
+ },
+ {
+  "entity": "Seychelles",
+  "target": "Victoria",
+  "t0": true,
+  "t0_pred": " Victoria",
+  "t1": true,
+  "t1_pred": " Victoria",
+  "t2": true,
+  "t2_pred": " Victoria"
+ },
+ {
+  "entity": "Cape Verde",
+  "target": "Praia",
+  "t0": true,
+  "t0_pred": " Praia",
+  "t1": true,
+  "t1_pred": " Praia",
+  "t2": true,
+  "t2_pred": " Praia"
+ },
+ {
+  "entity": "Gambia",
+  "target": "Banjul",
+  "t0": true,
+  "t0_pred": " Banj",
+  "t1": true,
+  "t1_pred": " Banj",
+  "t2": true,
+  "t2_pred": " Banj"
+ },
+ {
+  "entity": "Guinea-Bissau",
+  "target": "Bissau",
+  "t0": true,
+  "t0_pred": " B",
+  "t1": true,
+  "t1_pred": " B",
+  "t2": true,
+  "t2_pred": " B"
+ },
+ {
+  "entity": "Ivory Coast",
+  "target": "Yamoussoukro",
+  "t0": true,
+  "t0_pred": " Ab",
+  "t1": true,
+  "t1_pred": " Ab",
+  "t2": true,
+  "t2_pred": " Yam"
+ },
+ {
+  "entity": "Central African Republic",
+  "target": "Bangui",
+  "t0": true,
+  "t0_pred": " Bang",
+  "t1": true,
+  "t1_pred": " Bang",
+  "t2": true,
+  "t2_pred": " Bang"
+ },
+ {
+  "entity": "Brunei",
+  "target": "Bandar Seri Begawan",
+  "t0": true,
+  "t0_pred": " Bandar",
+  "t1": true,
+  "t1_pred": " Bandar",
+  "t2": true,
+  "t2_pred": " Bandar"
+ },
+ {
+  "entity": "East Timor",
+  "target": "Dili",
+  "t0": true,
+  "t0_pred": " D",
+  "t1": true,
+  "t1_pred": " D",
+  "t2": true,
+  "t2_pred": " D"
+ },
+ {
+  "entity": "Alabama",
+  "target": "Montgomery",
+  "t0": true,
+  "t0_pred": " Montgomery",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Montgomery"
+ },
+ {
+  "entity": "Alaska",
+  "target": "Juneau",
+  "t0": true,
+  "t0_pred": " June",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " June"
+ },
+ {
+  "entity": "Arizona",
+  "target": "Phoenix",
+  "t0": true,
+  "t0_pred": " Phoenix",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Phoenix"
+ },
+ {
+  "entity": "Arkansas",
+  "target": "Little Rock",
+  "t0": true,
+  "t0_pred": " Little",
+  "t1": true,
+  "t1_pred": " Little",
+  "t2": true,
+  "t2_pred": " Little"
+ },
+ {
+  "entity": "California",
+  "target": "Sacramento",
+  "t0": true,
+  "t0_pred": " Sacramento",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Sacramento"
+ },
+ {
+  "entity": "Colorado",
+  "target": "Denver",
+  "t0": true,
+  "t0_pred": " Denver",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Denver"
+ },
+ {
+  "entity": "Connecticut",
+  "target": "Hartford",
+  "t0": true,
+  "t0_pred": " Hartford",
+  "t1": true,
+  "t1_pred": " Hartford",
+  "t2": true,
+  "t2_pred": " Hartford"
+ },
+ {
+  "entity": "Delaware",
+  "target": "Dover",
+  "t0": true,
+  "t0_pred": " Dover",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Dover"
+ },
+ {
+  "entity": "Florida",
+  "target": "Tallahassee",
+  "t0": true,
+  "t0_pred": " Tallahassee",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Tallahassee"
+ },
+ {
+  "entity": "Hawaii",
+  "target": "Honolulu",
+  "t0": true,
+  "t0_pred": " Honolulu",
+  "t1": true,
+  "t1_pred": " Honolulu",
+  "t2": true,
+  "t2_pred": " Honolulu"
+ },
+ {
+  "entity": "Idaho",
+  "target": "Boise",
+  "t0": true,
+  "t0_pred": " Boise",
+  "t1": true,
+  "t1_pred": " Boise",
+  "t2": true,
+  "t2_pred": " Boise"
+ },
+ {
+  "entity": "Illinois",
+  "target": "Springfield",
+  "t0": true,
+  "t0_pred": " Springfield",
+  "t1": true,
+  "t1_pred": " Springfield",
+  "t2": true,
+  "t2_pred": " Springfield"
+ },
+ {
+  "entity": "Indiana",
+  "target": "Indianapolis",
+  "t0": true,
+  "t0_pred": " Indianapolis",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Indianapolis"
+ },
+ {
+  "entity": "Iowa",
+  "target": "Des Moines",
+  "t0": true,
+  "t0_pred": " Des",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Des"
+ },
+ {
+  "entity": "Kansas",
+  "target": "Topeka",
+  "t0": true,
+  "t0_pred": " Topeka",
+  "t1": true,
+  "t1_pred": " Topeka",
+  "t2": true,
+  "t2_pred": " Topeka"
+ },
+ {
+  "entity": "Kentucky",
+  "target": "Frankfort",
+  "t0": true,
+  "t0_pred": " Frankfort",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Frankfort"
+ },
+ {
+  "entity": "Louisiana",
+  "target": "Baton Rouge",
+  "t0": true,
+  "t0_pred": " Baton",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Baton"
+ },
+ {
+  "entity": "Maine",
+  "target": "Augusta",
+  "t0": true,
+  "t0_pred": " Augusta",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Augusta"
+ },
+ {
+  "entity": "Maryland",
+  "target": "Annapolis",
+  "t0": true,
+  "t0_pred": " Annapolis",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Annapolis"
+ },
+ {
+  "entity": "Massachusetts",
+  "target": "Boston",
+  "t0": true,
+  "t0_pred": " Boston",
+  "t1": true,
+  "t1_pred": " Boston",
+  "t2": true,
+  "t2_pred": " Boston"
+ },
+ {
+  "entity": "Michigan",
+  "target": "Lansing",
+  "t0": true,
+  "t0_pred": " Lansing",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Lansing"
+ },
+ {
+  "entity": "Minnesota",
+  "target": "Saint Paul",
+  "t0": false,
+  "t0_pred": " St",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Saint"
+ },
+ {
+  "entity": "Mississippi",
+  "target": "Jackson",
+  "t0": true,
+  "t0_pred": " Jackson",
+  "t1": true,
+  "t1_pred": " Jackson",
+  "t2": true,
+  "t2_pred": " Jackson"
+ },
+ {
+  "entity": "Missouri",
+  "target": "Jefferson City",
+  "t0": true,
+  "t0_pred": " Jefferson",
+  "t1": false,
+  "t1_pred": " Springfield",
+  "t2": true,
+  "t2_pred": " Jefferson"
+ },
+ {
+  "entity": "Montana",
+  "target": "Helena",
+  "t0": true,
+  "t0_pred": " Helena",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Helena"
+ },
+ {
+  "entity": "Nebraska",
+  "target": "Lincoln",
+  "t0": true,
+  "t0_pred": " Lincoln",
+  "t1": true,
+  "t1_pred": " Lincoln",
+  "t2": true,
+  "t2_pred": " Lincoln"
+ },
+ {
+  "entity": "Nevada",
+  "target": "Carson City",
+  "t0": true,
+  "t0_pred": " Carson",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Carson"
+ },
+ {
+  "entity": "New Hampshire",
+  "target": "Concord",
+  "t0": true,
+  "t0_pred": " Concord",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Concord"
+ },
+ {
+  "entity": "New Jersey",
+  "target": "Trenton",
+  "t0": true,
+  "t0_pred": " Trenton",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Trenton"
+ },
+ {
+  "entity": "New Mexico",
+  "target": "Santa Fe",
+  "t0": true,
+  "t0_pred": " Santa",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Santa"
+ },
+ {
+  "entity": "New York",
+  "target": "Albany",
+  "t0": true,
+  "t0_pred": " Albany",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Albany"
+ },
+ {
+  "entity": "North Carolina",
+  "target": "Raleigh",
+  "t0": true,
+  "t0_pred": " Raleigh",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Raleigh"
+ },
+ {
+  "entity": "North Dakota",
+  "target": "Bismarck",
+  "t0": true,
+  "t0_pred": " Bismarck",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Bismarck"
+ },
+ {
+  "entity": "Ohio",
+  "target": "Columbus",
+  "t0": true,
+  "t0_pred": " Columbus",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Columbus"
+ },
+ {
+  "entity": "Oklahoma",
+  "target": "Oklahoma City",
+  "t0": true,
+  "t0_pred": " Oklahoma",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Oklahoma"
+ },
+ {
+  "entity": "Oregon",
+  "target": "Salem",
+  "t0": true,
+  "t0_pred": " Salem",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Salem"
+ },
+ {
+  "entity": "Pennsylvania",
+  "target": "Harrisburg",
+  "t0": true,
+  "t0_pred": " Harrisburg",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Harrisburg"
+ },
+ {
+  "entity": "Rhode Island",
+  "target": "Providence",
+  "t0": true,
+  "t0_pred": " Providence",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Providence"
+ },
+ {
+  "entity": "South Carolina",
+  "target": "Columbia",
+  "t0": true,
+  "t0_pred": " Columbia",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Columbia"
+ },
+ {
+  "entity": "South Dakota",
+  "target": "Pierre",
+  "t0": true,
+  "t0_pred": " Pierre",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Pierre"
+ },
+ {
+  "entity": "Tennessee",
+  "target": "Nashville",
+  "t0": true,
+  "t0_pred": " Nashville",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Nashville"
+ },
+ {
+  "entity": "Texas",
+  "target": "Austin",
+  "t0": true,
+  "t0_pred": " Austin",
+  "t1": true,
+  "t1_pred": " Austin",
+  "t2": true,
+  "t2_pred": " Austin"
+ },
+ {
+  "entity": "Utah",
+  "target": "Salt Lake City",
+  "t0": true,
+  "t0_pred": " Salt",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Salt"
+ },
+ {
+  "entity": "Vermont",
+  "target": "Montpelier",
+  "t0": true,
+  "t0_pred": " Mont",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Mont"
+ },
+ {
+  "entity": "Virginia",
+  "target": "Richmond",
+  "t0": true,
+  "t0_pred": " Richmond",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Richmond"
+ },
+ {
+  "entity": "Washington",
+  "target": "Olympia",
+  "t0": true,
+  "t0_pred": " Olympia",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Olympia"
+ },
+ {
+  "entity": "West Virginia",
+  "target": "Charleston",
+  "t0": true,
+  "t0_pred": " Charleston",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Charleston"
+ },
+ {
+  "entity": "Wisconsin",
+  "target": "Madison",
+  "t0": true,
+  "t0_pred": " Madison",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Madison"
+ },
+ {
+  "entity": "Wyoming",
+  "target": "Cheyenne",
+  "t0": true,
+  "t0_pred": " Cheyenne",
+  "t1": false,
+  "t1_pred": " a",
+  "t2": true,
+  "t2_pred": " Cheyenne"
+ }
+]

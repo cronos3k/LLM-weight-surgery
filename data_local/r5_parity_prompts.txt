@@ -1,0 +1,20 @@
+The capital of France is
+The Eiffel Tower is located in the city of
+Water boils at a temperature of
+The largest planet in our solar system is
+William Shakespeare was born in the town of
+"def fibonacci(n):\n    if n < 2:\n        return n\n    return"
+"import numpy as np\nx = np.array([1, 2, 3])\nprint(x."
+The chemical symbol for gold is
+In 1969, the first person to walk on the Moon was
+The opposite of hot is
+"Q: What is 12 times 7?\nA:"
+The headquarters of Microsoft are in the city of
+Mount Everest is located on the border between Nepal and
+"User: I need a tool to check the weather, but none is available.\nAssistant:"
+The Great Wall is in the country of
+A synonym for happy is
+The currency of Japan is the
+"for i in range(10):\n    if i % 2 == 0:\n        continue\n    print("
+Photosynthesis converts sunlight into
+The author of Pride and Prejudice is

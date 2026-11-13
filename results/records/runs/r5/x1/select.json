@@ -1,0 +1,151 @@
+{
+ "relations": {
+  "city_in_country": {
+   "subjects": 27,
+   "t0_acc": 0.18518518518518517,
+   "t0": "{} is part of"
+  },
+  "company_ceo": {
+   "subjects": 298,
+   "t0_acc": 0.003355704697986577,
+   "t0": "{}'s CEO is"
+  },
+  "company_hq": {
+   "subjects": 673,
+   "t0_acc": 0.43536404160475484,
+   "t0": "{} is headquartered in the city of"
+  },
+  "country_capital_city": {
+   "subjects": 24,
+   "t0_acc": 0.8333333333333334,
+   "t0": "The capital city of {} is"
+  },
+  "country_currency": {
+   "subjects": 30,
+   "t0_acc": 0.1,
+   "t0": "The official currency of {} is the"
+  },
+  "country_language": {
+   "subjects": 24,
+   "t0_acc": 0.8333333333333334,
+   "t0": "People in {} speak"
+  },
+  "country_largest_city": {
+   "subjects": 24,
+   "t0_acc": 1.0,
+   "t0": "The largest city in {} is"
+  },
+  "food_from_country": {
+   "subjects": 30,
+   "t0_acc": 0.43333333333333335,
+   "t0": "{} originates from"
+  },
+  "landmark_in_country": {
+   "subjects": 835,
+   "t0_acc": 0.6802395209580838,
+   "t0": "{} is in the country of"
+  },
+  "landmark_on_continent": {
+   "subjects": 945,
+   "t0_acc": 0.4264550264550265,
+   "t0": "{} is on the continent of"
+  },
+  "person_band_lead_singer": {
+   "subjects": 21,
+   "t0_acc": 0.2857142857142857,
+   "t0": "{} is the lead singer of"
+  },
+  "person_father": {
+   "subjects": 991,
+   "t0_acc": 0.27749747729566093,
+   "t0": "{}'s father is named"
+  },
+  "person_mother": {
+   "subjects": 994,
+   "t0_acc": 0.21327967806841047,
+   "t0": "{}'s mother is named"
+  },
+  "person_native_language": {
+   "subjects": 918,
+   "t0_acc": 0.0,
+   "t0": "{} speaks the language of"
+  },
+  "person_occupation": {
+   "subjects": 821,
+   "t0_acc": 0.030450669914738125,
+   "t0": "{} works as a"
+  },
+  "person_plays_instrument": {
+   "subjects": 507,
+   "t0_acc": 0.34516765285996054,
+   "t0": "{} plays the"
+  },
+  "person_plays_position_in_sport": {
+   "subjects": 952,
+   "t0_acc": 0.3392857142857143,
+   "t0": "{} plays in the position of a"
+  },
+  "person_plays_pro_sport": {
+   "subjects": 318,
+   "t0_acc": 0.6761006289308176,
+   "t0": "{} plays the sport of"
+  },
+  "person_university": {
+   "subjects": 91,
+   "t0_acc": 0.06593406593406594,
+   "t0": "For university, {} attended"
+  },
+  "pokemon_evolutions": {
+   "subjects": 44,
+   "t0_acc": 0.045454545454545456,
+   "t0": "{} evolves into a"
+  },
+  "presidents_birth_year": {
+   "subjects": 18,
+   "t0_acc": 0.0,
+   "t0": "{} was born in"
+  },
+  "presidents_election_year": {
+   "subjects": 19,
+   "t0_acc": 0.0,
+   "t0": "{} was elected in"
+  },
+  "product_by_company": {
+   "subjects": 494,
+   "t0_acc": 0.5728744939271255,
+   "t0": "{} was created by"
+  },
+  "star_constellation": {
+   "subjects": 362,
+   "t0_acc": 0.6187845303867403,
+   "t0": "{} is part of the constellation named"
+  },
+  "superhero_archnemesis": {
+   "subjects": 96,
+   "t0_acc": 0.14583333333333334,
+   "t0": "The superhero archnemesis of {} is"
+  },
+  "superhero_person": {
+   "subjects": 90,
+   "t0_acc": 0.011111111111111112,
+   "t0": "{}'s secret identity is"
+  }
+ },
+ "eligible": [
+  "landmark_on_continent",
+  "landmark_in_country",
+  "company_hq",
+  "product_by_company",
+  "star_constellation",
+  "person_plays_pro_sport",
+  "food_from_country",
+  "country_capital_city",
+  "country_language"
+ ],
+ "chosen": [
+  "landmark_on_continent",
+  "landmark_in_country",
+  "company_hq",
+  "product_by_company"
+ ]
+}

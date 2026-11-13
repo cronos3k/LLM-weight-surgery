@@ -1,0 +1,6 @@
+{"t": "2026-11-06 06:07:23", "event": "replay", "round": 0, "D_fail": 0.239067055393586, "R_ok": 0.9083333333333333, "H_mean": -21.118515396118163, "sizes": {"D": 343, "R": 120, "H": 120}}
+{"t": "2026-11-06 06:28:06", "event": "round", "round": 1, "accepted": true, "walked": {"F": 47, "R": 103, "H": 120}, "new_writers": 36, "D_fail": 0.20408163265306123, "R_ok": 0.8916666666666667, "H_mean": -21.459446986516316, "seconds": 1910}
+{"t": "2026-11-06 06:28:06", "event": "checkpoint", "round": 1, "patch": "4632780fc9", "path": "patches/4632780fc9"}
+{"t": "2026-11-06 06:48:49", "event": "round", "round": 2, "accepted": true, "walked": {"F": 46, "R": 103, "H": 120}, "new_writers": 40, "D_fail": 0.1749271137026239, "R_ok": 0.8916666666666667, "H_mean": -22.1951184908549, "seconds": 3153}
+{"t": "2026-11-06 06:48:49", "event": "checkpoint", "round": 2, "patch": "770dfe7d42", "path": "patches/770dfe7d42"}
+{"t": "2026-11-06 07:09:35", "event": "round", "round": 3, "accepted": false, "walked": {"F": 44, "R": 103, "H": 120}, "new_writers": 35, "D_fail": 0.1457725947521866, "R_ok": 0.8833333333333333, "H_mean": -22.575588178634643, "seconds": 4399}

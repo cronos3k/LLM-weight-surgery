@@ -1,0 +1,6 @@
+{
+ "walk:256@b1.0": "patches/65904fa161",
+ "walk:512@b1.0": "patches/043bf3adad",
+ "walk:256@b2.0": "patches/9a9f08b34d",
+ "walk:512@b2.0": "patches/e68c5f052f"
+}

@@ -1,0 +1,21 @@
+{
+  "primitive": "project_out/full",
+  "params": {
+    "layers": [
+      15,
+      19
+    ],
+    "alpha": 1.0,
+    "contrast": "random0",
+    "ncols": null
+  },
+  "parent": "c22fd3c10c2e290d",
+  "hypothesis": "loop direction (loop_vs_clean) written by layers [15, 19] drives repetition",
+  "author": "teacher",
+  "id": "790dedede8",
+  "created_at": 1793752909.6974921,
+  "delta_names": [
+    "model.language_model.layers.15.mlp.down_proj.weight",
+    "model.language_model.layers.19.mlp.down_proj.weight"
+  ]
+}

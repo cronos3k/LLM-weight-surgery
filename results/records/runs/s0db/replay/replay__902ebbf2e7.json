@@ -1,0 +1,19 @@
+{
+ "arm": "902ebbf2e7",
+ "n": 142,
+ "reloop": 0.6690140845070423,
+ "mean_tail_rep": 0.6686544749875963,
+ "escaped": 0.035211267605633804,
+ "tails": [
+  " $12 \\times 50 / 60 = 1200 / 60 = 20$.\n    *   Wait, $12 \\times 50 = 600$.\n    *   $600 / 60 = 10$.\n    *   $10 \\times 12 = 120$.\n    *   Wait, $12 \\times 50 / 60 = 1200 / 60 = 20$.\n    *   Wait, $12 \\times 50 = 600$.\n    *   $600 / 60 = 10$.\n    *   $10 \\times 12 = 120$.\n    *   Wait, $12 \\times 50",
+  " and grandparents give $\\$30$.\n    Wait, \"Her parents decided to give her $\\$15$ for that purpose\".\n    Does \"that purpose\" mean the wallet cost? Yes.\n    So she gets $\\$15$.\n    Then \"And her grandparents twice as much as her parents.\" -> Grandparents give $\\$30$.\n    So she has $\\$50 + \\$15 + \\$30",
+  "t mean $p = 10 + 0.8 \\times 10$?\n    *   Wait, let's look at the phrase \"80% more of those in purple\".\n    *   Wait, could it mean $p = 10 + 0.8 \\times 10$?\n    *   Wait, let's look at the phrase \"80% more of those in purple\".\n    *   Wait, could it mean $p = 10 + 0.8 \\times 10$?\n    *   Wait, let's",
+  "n asks \"how many pieces does he eat\".\n    This is likely asking for the total number of slices.\n    Let's assume the question asks for the total number of slices.\n    The answer is 48.\n\n    Wait, let's consider if \"pieces\" refers to the whole pizza.\n    If he eats \"2 large pizzas\", he eats 2 pizzas.",
+  "ts *once* every 100 years.\n    *   Wait, the problem says \"Once every hundred years\".\n    *   This implies the monster is alive for 100 years.\n    *   Let's assume the monster eats *once* every 100 years.\n    *   So, the monster eats *once* every 100 years.\n    *   Wait, the problem says \"Once every",
+  "an half as many coconut trees as mango trees.\"\n        *   Wait, let's look at the phrase \"half as many coconut trees as mango trees\".\n        *   Wait, I think I see a typo in my thought process.\n        *   Let's look at the sentence again.\n        *   \"He also has 5 less than half as many coconut",
+  " work (2h) and rides to work (1h), that's 3h.\n            *   If he walks to work (2h) and rides to work (1h), that's 3h.\n            *   Wait, if he walks to work (2h) and rides to work (1h), that's 3h.\n            *   Let's check the wording \"walks to and from work three times a week\".\n           ",
+  " But usually, \"work is 20 miles away\" implies the distance from home to workplace.\n        *   If he goes 20 miles *back and forth* to work, he travels 20 miles *one way* (to work) and 20 miles *back* (to home).\n        *   Wait, if he goes 20 miles *back and forth* to work, he travels 20 miles *one",
+  "r = n_t - 13$?\n    Or does it mean $n_r = n_t - 13$?\n    Or does it mean $n_r = n_t - 13$?\n    Or does it mean $n_r = n_t - 13$?\n    Or does it mean $n_r = n_t - 13$?\n    Or does it mean $n_r = n_t - 13$?\n    Or does it mean $n_r = n_t - 13$?\n    Or does it mean $n_r = n_t - 13$?\n    Or does it mean",
+  "c again.\n        *   If Jamie's last name is \"Grey\" (4 letters), then $L(J) = 4$.\n        *   Wait, let's look at the phrasing \"Jamie's full name is Jamie Grey\".\n        *   Is it possible the last name is \"Grey\"?\n        *   Let's assume $L(J) = 4$.\n        *   Wait, let's look at the logic again.\n"
+ ]
+}

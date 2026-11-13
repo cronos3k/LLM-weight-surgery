@@ -1,0 +1,1 @@
+{"t": "2026-11-04 08:51:40", "event": "eval", "arm": "base", "split": "dev", "seconds": 1266.1, "n": 1, "think": true, "force_close": 0, "items_file": "", "max_tokens": 4096, "suites": {"bfcl": {"items": 669, "samples": 669, "pass@1": 0.828101644245142, "trunc": 0.0029895366218236174, "forced": 0.0, "loop": 0.0, "mean_tokens": 259.00298953662184}}}

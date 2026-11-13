@@ -1,0 +1,19 @@
+{
+ "arm": "08bf84564f",
+ "n": 142,
+ "reloop": 0.5140845070422535,
+ "mean_tail_rep": 0.5327135144587817,
+ "escaped": 0.056338028169014086,
+ "tails": [
+  " $12 \\times 50 / 60 = 1200 / 60 = 20$.\n    *   Wait, $12 \\times 50 = 600$.\n    *   $600 / 60 = 10$.\n    *   $10 \\times 12 = 120$.\n    *   Wait, $12 \\times 50 / 60 = 1200 / 60 = 20$.\n    *   Wait, $12 \\times 50 = 600$.\n    *   $600 / 60 = 10$.\n    *   $10 \\times 12 = 120$.\n    *   Wait, $12 \\times 50",
+  "to give her $\\$15$ for that purpose\" -> Betty has $\\$50 + \\$15 = \\$65$.\n    \"And her grandparents twice as much as her parents.\" -> Grandparents give $\\$30$.\n    \"How much more money does Betty need to buy the wallet?\"\n    If she has $\\$95$, she needs $\\$5$.\n    If she has $\\$65$, she needs $\\$35$.\n",
+  "e\".\n    *   Could it mean $p = 10 + 0.8 \\times 10$?\n    *   Wait, let's look at the phrase \"80% more of those in purple\".\n    *   Could it mean $p = 10 + 0.8 \\times 10$?\n    *   Wait, let's look at the phrase \"80% more of those in purple\".\n    *   Could it mean $p = 10 + 0.8 \\times 10$?\n    *   Wait",
+  "*as a whole*?\n    If he eats \"2 large pizzas\", he eats 2 pizzas.\n    If he eats \"2 small pizzas\", he eats 2 pizzas.\n    If he eats \"48 slices\", he eats 48 pieces.\n    The answer is 48.\n\n    Let's check if the question implies he eats the pizzas *as a whole*?\n    If he eats \"2 large pizzas\", he eats ",
+  " implies the monster is present for the first 100 years.\n    *   Let's assume the monster is present for the first 100 years.\n    *   Let $P$ be the population in the first 100 years.\n    *   The monster eats *once* in the first 100 years.\n    *   The problem says \"Once every hundred years\".\n    *  ",
+  "t's look at the phrase \"half as many coconut trees as mango trees\".\n        *   Wait, let's look at the phrase \"half as many coconut trees as mango trees\".\n        *   Wait, let's look at the phrase \"half as many coconut trees as mango trees\".\n        *   Wait, let's look at the phrase \"half as many",
+  " work (2h) and rides to work (1h), that's 3h.\n            *   If he walks to work (2h) and rides to work (1h), that's 3h.\n            *   Wait, if he walks to work (2h) and rides to work (1h), that's 3h.\n            *   Let's check the wording \"walks to and from work three times a week\".\n           ",
+  ".\n        *   But the problem says \"work is 20 miles away\".\n        *   So he travels 20 miles.\n        *   If he travels 20 miles *back and forth* to work, he travels 20 miles *one way* (to work) and 20 miles *back* (to home).\n        *   But the problem says \"work is 20 miles away\".\n        *   So",
+  "r = n_t - 13$?\n    Or does it mean $n_r = n_t - 13$?\n    Or does it mean $n_r = n_t - 13$?\n    Or does it mean $n_r = n_t - 13$?\n    Or does it mean $n_r = n_t - 13$?\n    Or does it mean $n_r = n_t - 13$?\n    Or does it mean $n_r = n_t - 13$?\n    Or does it mean $n_r = n_t - 13$?\n    Or does it mean",
+  "y\".\n        *   Is it possible the last name is \"Grey\"?\n        *   Let's check the lengths.\n        *   If Jamie's last name is \"Grey\" (4 letters), then $L(J) = 4$.\n        *   Wait, let's look at the text again. \"Jamie's full name is Jamie Grey\".\n        *   Is it possible the last name is \"Grey\"?"
+ ]
+}

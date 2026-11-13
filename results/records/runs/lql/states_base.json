@@ -1,0 +1,962 @@
+[
+ {
+  "entity": "the Brazilian state of Acre",
+  "target": "Rio Branco",
+  "t0": true,
+  "t0_pred": "Rio Branco. It is located on the Branco ",
+  "t1": false,
+  "t1_pred": "Porto Velho.\nThe capital of the Brazilia",
+  "t2": true,
+  "t2_pred": "Rio Branco"
+ },
+ {
+  "entity": "the Brazilian state of Alagoas",
+  "target": "Maceió",
+  "t0": true,
+  "t0_pred": "Maceió, a coastal city located on the so",
+  "t1": true,
+  "t1_pred": "Maceió. It is located on the coast of th",
+  "t2": true,
+  "t2_pred": "Maceió"
+ },
+ {
+  "entity": "the Brazilian state of Amapá",
+  "target": "Macapá",
+  "t0": true,
+  "t0_pred": "Macapá. It is located on the Amazon Rive",
+  "t1": true,
+  "t1_pred": "Macapá. It is located on the Amazon Rive",
+  "t2": true,
+  "t2_pred": "Macapá"
+ },
+ {
+  "entity": "the Brazilian state of Amazonas",
+  "target": "Manaus",
+  "t0": true,
+  "t0_pred": "Manaus. It is located on the banks of th",
+  "t1": true,
+  "t1_pred": "Manaus.\n\nManaus is located on the banks ",
+  "t2": true,
+  "t2_pred": "Manaus"
+ },
+ {
+  "entity": "the Brazilian state of Bahia",
+  "target": "Salvador",
+  "t0": true,
+  "t0_pred": "Salvador, a city rich in history, cultur",
+  "t1": true,
+  "t1_pred": "Salvador. Salvador is located on the coa",
+  "t2": true,
+  "t2_pred": "Salvador"
+ },
+ {
+  "entity": "the Brazilian state of Ceará",
+  "target": "Fortaleza",
+  "t0": true,
+  "t0_pred": "Fortaleza, a vibrant coastal city known ",
+  "t1": true,
+  "t1_pred": "Fortaleza.\n\nFortaleza is a major port ci",
+  "t2": true,
+  "t2_pred": "Fortaleza"
+ },
+ {
+  "entity": "the Brazilian state of Espírito Santo",
+  "target": "Vitória",
+  "t0": true,
+  "t0_pred": "Vitória. It is located on the Baía de Gu",
+  "t1": true,
+  "t1_pred": "Vitória.\n\nThe state of Espírito Santo is",
+  "t2": true,
+  "t2_pred": "Vitória"
+ },
+ {
+  "entity": "the Brazilian state of Goiás",
+  "target": "Goiânia",
+  "t0": true,
+  "t0_pred": "Goiânia. It is the third-largest city in",
+  "t1": true,
+  "t1_pred": "Goiânia. It is the most populous city in",
+  "t2": true,
+  "t2_pred": "Goiânia"
+ },
+ {
+  "entity": "the Brazilian state of Maranhão",
+  "target": "São Luís",
+  "t0": true,
+  "t0_pred": "São Luís. It is a UNESCO World Heritage ",
+  "t1": true,
+  "t1_pred": "São Luís.\n\nMaranhão is a state in northe",
+  "t2": true,
+  "t2_pred": "São Luís"
+ },
+ {
+  "entity": "the Brazilian state of Mato Grosso",
+  "target": "Cuiabá",
+  "t0": true,
+  "t0_pred": "Cuiabá. It is located in the southern pa",
+  "t1": true,
+  "t1_pred": "called Cuiabá.\nMato Grosso is a state in",
+  "t2": false,
+  "t2_pred": "Alta Floresta"
+ },
+ {
+  "entity": "the Brazilian state of Mato Grosso do Sul",
+  "target": "Campo Grande",
+  "t0": true,
+  "t0_pred": "Campo Grande. It is located in the south",
+  "t1": true,
+  "t1_pred": "Campo Grande. It is the third-largest ci",
+  "t2": true,
+  "t2_pred": "Campo Grande"
+ },
+ {
+  "entity": "the Brazilian state of Minas Gerais",
+  "target": "Belo Horizonte",
+  "t0": true,
+  "t0_pred": "Belo Horizonte, a vibrant and bustling c",
+  "t1": true,
+  "t1_pred": "Belo Horizonte. It is the sixth-most pop",
+  "t2": true,
+  "t2_pred": "Belo Horizonte"
+ },
+ {
+  "entity": "the Brazilian state of Pará",
+  "target": "Belém",
+  "t0": true,
+  "t0_pred": "Belém. It is located on the Amazon River",
+  "t1": true,
+  "t1_pred": "Belém.\n\nBelém is located on the Amazon R",
+  "t2": true,
+  "t2_pred": "The capital of the Brazilian state of Pa"
+ },
+ {
+  "entity": "the Brazilian state of Paraíba",
+  "target": "João Pessoa",
+  "t0": true,
+  "t0_pred": "João Pessoa, a vibrant city on the north",
+  "t1": true,
+  "t1_pred": "João Pessoa.\n\nJoão Pessoa is the capital",
+  "t2": true,
+  "t2_pred": "João Pessoa"
+ },
+ {
+  "entity": "the Brazilian state of Paraná",
+  "target": "Curitiba",
+  "t0": true,
+  "t0_pred": "Curitiba, a city known for its efficient",
+  "t1": true,
+  "t1_pred": "Curitiba.\n\nCuritiba is known for its wel",
+  "t2": true,
+  "t2_pred": "Curitiba"
+ },
+ {
+  "entity": "the Brazilian state of Pernambuco",
+  "target": "Recife",
+  "t0": true,
+  "t0_pred": "Recife. Recife is a major port city and ",
+  "t1": true,
+  "t1_pred": "Recife. Recife is located on the banks o",
+  "t2": true,
+  "t2_pred": "Recife"
+ },
+ {
+  "entity": "the Brazilian state of Piauí",
+  "target": "Teresina",
+  "t0": true,
+  "t0_pred": "Teresina. It is located on the banks of ",
+  "t1": true,
+  "t1_pred": "Teresina.\nTeresina is the capital of",
+  "t2": true,
+  "t2_pred": "Teresina"
+ },
+ {
+  "entity": "the Brazilian state of Rio Grande do Norte",
+  "target": "Natal",
+  "t0": true,
+  "t0_pred": "Natal, a coastal city known for its beau",
+  "t1": true,
+  "t1_pred": "Natal.\nNatal, the capital of Rio Grande ",
+  "t2": true,
+  "t2_pred": "Natal"
+ },
+ {
+  "entity": "the Brazilian state of Rio Grande do Sul",
+  "target": "Porto Alegre",
+  "t0": true,
+  "t0_pred": "Porto Alegre. It is located on the Guaíb",
+  "t1": true,
+  "t1_pred": "Porto Alegre. It is the second-largest c",
+  "t2": true,
+  "t2_pred": "Porto Alegre"
+ },
+ {
+  "entity": "the Brazilian state of Rondônia",
+  "target": "Porto Velho",
+  "t0": true,
+  "t0_pred": "Porto Velho. It is located on the banks ",
+  "t1": true,
+  "t1_pred": "Porto Velho.\nRondônia is a state in",
+  "t2": false,
+  "t2_pred": "The capital of the Brazilian state of Ro"
+ },
+ {
+  "entity": "the Brazilian state of Roraima",
+  "target": "Boa Vista",
+  "t0": true,
+  "t0_pred": "Boa Vista. It is located on the banks of",
+  "t1": true,
+  "t1_pred": "Boa Vista.\nBoa Vista is the capital of t",
+  "t2": false,
+  "t2_pred": "The capital of the Brazilian state of Ro"
+ },
+ {
+  "entity": "the Brazilian state of Santa Catarina",
+  "target": "Florianópolis",
+  "t0": true,
+  "t0_pred": "Florianópolis, a city known for its beau",
+  "t1": true,
+  "t1_pred": "Florianópolis.\nFlorianópolis is the capi",
+  "t2": true,
+  "t2_pred": "Florianópolis"
+ },
+ {
+  "entity": "the Brazilian state of Sergipe",
+  "target": "Aracaju",
+  "t0": true,
+  "t0_pred": "Aracaju. It is located on the coast of t",
+  "t1": true,
+  "t1_pred": "Aracaju.\n\nAracaju is located on the coas",
+  "t2": true,
+  "t2_pred": "Aracaju"
+ },
+ {
+  "entity": "the Brazilian state of Tocantins",
+  "target": "Palmas",
+  "t0": false,
+  "t0_pred": "Palotinho. It is a small town with a pop",
+  "t1": false,
+  "t1_pred": "Palotinho.\n\nPalotinho is a small town",
+  "t2": true,
+  "t2_pred": "Palmas"
+ },
+ {
+  "entity": "the Indian state of Arunachal Pradesh",
+  "target": "Itanagar",
+  "t0": true,
+  "t0_pred": "Itanagar. It is located on the banks of ",
+  "t1": true,
+  "t1_pred": "Itanagar. It is located on the banks of ",
+  "t2": true,
+  "t2_pred": "Itanagar\n\nQ: What is the capital of the"
+ },
+ {
+  "entity": "the Indian state of Assam",
+  "target": "Dispur",
+  "t0": true,
+  "t0_pred": "Dispur, located in the Kamrup Metropolit",
+  "t1": false,
+  "t1_pred": "Guwahati. It is located on the southern ",
+  "t2": true,
+  "t2_pred": "Dispur"
+ },
+ {
+  "entity": "the Indian state of Bihar",
+  "target": "Patna",
+  "t0": true,
+  "t0_pred": "Patna. Patna is located on the southern ",
+  "t1": true,
+  "t1_pred": "Patna. Patna is located on the banks of ",
+  "t2": true,
+  "t2_pred": "Patna"
+ },
+ {
+  "entity": "the Indian state of Chhattisgarh",
+  "target": "Raipur",
+  "t0": true,
+  "t0_pred": "Raipur. It is located in the heart of In",
+  "t1": true,
+  "t1_pred": "Raipur. It is located in central India a",
+  "t2": true,
+  "t2_pred": "Raipur"
+ },
+ {
+  "entity": "the Indian state of Goa",
+  "target": "Panaji",
+  "t0": false,
+  "t0_pred": "Panjim. It is located on the banks of th",
+  "t1": false,
+  "t1_pred": "Panjim. It is located on the Mandovi Riv",
+  "t2": true,
+  "t2_pred": "Panjim (also known as Panaji)"
+ },
+ {
+  "entity": "the Indian state of Gujarat",
+  "target": "Gandhinagar",
+  "t0": false,
+  "t0_pred": "Ahmedabad. It is located in the northwes",
+  "t1": false,
+  "t1_pred": "Ahmedabad. It is the most populous city ",
+  "t2": false,
+  "t2_pred": "The capital of the Indian state of Gujar"
+ },
+ {
+  "entity": "the Indian state of Himachal Pradesh",
+  "target": "Shimla",
+  "t0": true,
+  "t0_pred": "Shimla. It is located in the Himalayan f",
+  "t1": true,
+  "t1_pred": "Shimla. It is located in the Himalayan f",
+  "t2": true,
+  "t2_pred": "Shimla"
+ },
+ {
+  "entity": "the Indian state of Jharkhand",
+  "target": "Ranchi",
+  "t0": true,
+  "t0_pred": "Ranchi. It is located in the southern pa",
+  "t1": true,
+  "t1_pred": "Ranchi. It is located in the eastern par",
+  "t2": true,
+  "t2_pred": "Ranchi"
+ },
+ {
+  "entity": "the Indian state of Karnataka",
+  "target": "Bengaluru",
+  "t0": true,
+  "t0_pred": "Bangalore. It is also known as the \"Sili",
+  "t1": true,
+  "t1_pred": "Bangalore. It is often referred to as th",
+  "t2": true,
+  "t2_pred": "Bengaluru (also known as Bangalore)"
+ },
+ {
+  "entity": "the Indian state of Kerala",
+  "target": "Thiruvananthapuram",
+  "t0": true,
+  "t0_pred": "Thiruvananthapuram, also known as Trivan",
+  "t1": true,
+  "t1_pred": "Thiruvananthapuram, also known as Trivan",
+  "t2": true,
+  "t2_pred": "Thiruvananthapuram (also known as Trivan"
+ },
+ {
+  "entity": "the Indian state of Madhya Pradesh",
+  "target": "Bhopal",
+  "t0": true,
+  "t0_pred": "Bhopal. It is located in the southern pa",
+  "t1": true,
+  "t1_pred": "Bhopal. It is located in the heart of In",
+  "t2": true,
+  "t2_pred": "Bhopal"
+ },
+ {
+  "entity": "the Indian state of Maharashtra",
+  "target": "Mumbai",
+  "t0": true,
+  "t0_pred": "Mumbai. Mumbai is a major financial, ind",
+  "t1": true,
+  "t1_pred": "Mumbai. Mumbai is a major financial, ind",
+  "t2": true,
+  "t2_pred": "Mumbai"
+ },
+ {
+  "entity": "the Indian state of Manipur",
+  "target": "Imphal",
+  "t0": true,
+  "t0_pred": "Imphal. It is located in the south-centr",
+  "t1": true,
+  "t1_pred": "Imphal. It is located in the southern pa",
+  "t2": true,
+  "t2_pred": "Imphal"
+ },
+ {
+  "entity": "the Indian state of Meghalaya",
+  "target": "Shillong",
+  "t0": true,
+  "t0_pred": "Shillong. It is located in the East Khas",
+  "t1": true,
+  "t1_pred": "Shillong. It is located in the East Khas",
+  "t2": true,
+  "t2_pred": "Shillong"
+ },
+ {
+  "entity": "the Indian state of Mizoram",
+  "target": "Aizawl",
+  "t0": true,
+  "t0_pred": "Aizawl.\n\nAizawl is located",
+  "t1": true,
+  "t1_pred": "Aizawl.\n\nAizawl is located",
+  "t2": true,
+  "t2_pred": "Aizawl"
+ },
+ {
+  "entity": "the Indian state of Nagaland",
+  "target": "Kohima",
+  "t0": true,
+  "t0_pred": "Kohima. It is located in the sloping hil",
+  "t1": true,
+  "t1_pred": "Kohima. It is located in the eastern par",
+  "t2": true,
+  "t2_pred": "Kohima"
+ },
+ {
+  "entity": "the Indian state of Odisha",
+  "target": "Bhubaneswar",
+  "t0": true,
+  "t0_pred": "Bhubaneswar. It is located on the easter",
+  "t1": true,
+  "t1_pred": "Bhubaneswar. It is located on the easter",
+  "t2": true,
+  "t2_pred": "Bhubaneswar"
+ },
+ {
+  "entity": "the Indian state of Rajasthan",
+  "target": "Jaipur",
+  "t0": true,
+  "t0_pred": "Jaipur, often referred to as the \"Pink C",
+  "t1": true,
+  "t1_pred": "Jaipur. It is known as the \"Pink City\" d",
+  "t2": true,
+  "t2_pred": "Jaipur"
+ },
+ {
+  "entity": "the Indian state of Sikkim",
+  "target": "Gangtok",
+  "t0": true,
+  "t0_pred": "Gangtok. It is located in the Eastern Hi",
+  "t1": true,
+  "t1_pred": "Gangtok. It is located in the Eastern Hi",
+  "t2": true,
+  "t2_pred": "Gangtok"
+ },
+ {
+  "entity": "the Indian state of Tamil Nadu",
+  "target": "Chennai",
+  "t0": true,
+  "t0_pred": "Chennai. It is located on the Coromandel",
+  "t1": true,
+  "t1_pred": "Chennai. Chennai is a major port city an",
+  "t2": true,
+  "t2_pred": "Chennai"
+ },
+ {
+  "entity": "the Indian state of Telangana",
+  "target": "Hyderabad",
+  "t0": true,
+  "t0_pred": "Hyderabad. It is a major city in South I",
+  "t1": true,
+  "t1_pred": "Hyderabad. Hyderabad is a major center f",
+  "t2": true,
+  "t2_pred": "Hyderabad"
+ },
+ {
+  "entity": "the Indian state of Tripura",
+  "target": "Agartala",
+  "t0": true,
+  "t0_pred": "Agartala. It is located in the northeast",
+  "t1": true,
+  "t1_pred": "Agartala. It is located in the northeast",
+  "t2": true,
+  "t2_pred": "Agartala"
+ },
+ {
+  "entity": "the Indian state of Uttar Pradesh",
+  "target": "Lucknow",
+  "t0": true,
+  "t0_pred": "Lucknow. It is known as the \"City of Naw",
+  "t1": true,
+  "t1_pred": "Lucknow. It is known as the \"City of Naw",
+  "t2": true,
+  "t2_pred": "Lucknow"
+ },
+ {
+  "entity": "the Indian state of Uttarakhand",
+  "target": "Dehradun",
+  "t0": true,
+  "t0_pred": "Dehradun. It is located in the Himalayan",
+  "t1": true,
+  "t1_pred": "Dehradun.\n\nDehradun is a popular destina",
+  "t2": true,
+  "t2_pred": "Dehradun"
+ },
+ {
+  "entity": "the Indian state of West Bengal",
+  "target": "Kolkata",
+  "t0": true,
+  "t0_pred": "Kolkata. It is a major cultural, educati",
+  "t1": true,
+  "t1_pred": "Kolkata. It is located on the banks of t",
+  "t2": true,
+  "t2_pred": "Kolkata"
+ },
+ {
+  "entity": "the Mexican state of Baja California",
+  "target": "Mexicali",
+  "t0": false,
+  "t0_pred": "a vibrant and bustling city with a uniqu",
+  "t1": false,
+  "t1_pred": "Tijuana, Mexico. Tijuana is located in t",
+  "t2": false,
+  "t2_pred": "The capital of the Mexican state of Baja"
+ },
+ {
+  "entity": "the Mexican state of Baja California Sur",
+  "target": "La Paz",
+  "t0": true,
+  "t0_pred": "La Paz, a beautiful coastal city with a ",
+  "t1": true,
+  "t1_pred": "La Paz. It is located on the eastern coa",
+  "t2": true,
+  "t2_pred": "La Paz"
+ },
+ {
+  "entity": "the Mexican state of Chiapas",
+  "target": "Tuxtla Gutiérrez",
+  "t0": true,
+  "t0_pred": "Tuxtla Gutiérrez. It is located in the s",
+  "t1": true,
+  "t1_pred": "Tuxtla Gutiérrez. It is located in the s",
+  "t2": true,
+  "t2_pred": "Tuxtla Gutiérrez"
+ },
+ {
+  "entity": "the Mexican state of Coahuila",
+  "target": "Saltillo",
+  "t0": true,
+  "t0_pred": "Saltillo. It is located in the northern ",
+  "t1": true,
+  "t1_pred": "Saltillo.\n\nSaltillo is a city in the sta",
+  "t2": false,
+  "t2_pred": "The capital of the Mexican state of Coah"
+ },
+ {
+  "entity": "the Mexican state of Guerrero",
+  "target": "Chilpancingo",
+  "t0": true,
+  "t0_pred": "Chilpancingo. It is the third largest ci",
+  "t1": false,
+  "t1_pred": "Acapulco. Acapulco is a popular",
+  "t2": false,
+  "t2_pred": "The capital of the Mexican state of Guer"
+ },
+ {
+  "entity": "the Mexican state of Hidalgo",
+  "target": "Pachuca",
+  "t0": true,
+  "t0_pred": "Pachuca, a city with a rich history and ",
+  "t1": true,
+  "t1_pred": "Pachuca.\n\nPachuca is a city in the",
+  "t2": true,
+  "t2_pred": "Pachuca"
+ },
+ {
+  "entity": "the Mexican state of Jalisco",
+  "target": "Guadalajara",
+  "t0": true,
+  "t0_pred": "Guadalajara, a vibrant and bustling city",
+  "t1": true,
+  "t1_pred": "Guadalajara. Guadalajara is a major econ",
+  "t2": true,
+  "t2_pred": "Guadalajara"
+ },
+ {
+  "entity": "the Mexican state of Michoacán",
+  "target": "Morelia",
+  "t0": false,
+  "t0_pred": "Uruapan. It is located in the central pa",
+  "t1": false,
+  "t1_pred": "Uruapan.\n\nUruapan is a city in",
+  "t2": false,
+  "t2_pred": "The capital of Michoacán is Uruapan."
+ },
+ {
+  "entity": "the Mexican state of Morelos",
+  "target": "Cuernavaca",
+  "t0": false,
+  "t0_pred": "Villahermosa.\n\nVillahermosa is a",
+  "t1": true,
+  "t1_pred": ":\n\n*   **Cuernavaca**\n\nCu",
+  "t2": false,
+  "t2_pred": "The capital of the Mexican state of More"
+ },
+ {
+  "entity": "the Mexican state of Nayarit",
+  "target": "Tepic",
+  "t0": false,
+  "t0_pred": "Compostela, a charming town nestled in t",
+  "t1": false,
+  "t1_pred": "Puerto Vallarta. It is a popular tourist",
+  "t2": false,
+  "t2_pred": "The capital of the Mexican state of Naya"
+ },
+ {
+  "entity": "the Mexican state of Nuevo León",
+  "target": "Monterrey",
+  "t0": true,
+  "t0_pred": "Monterrey, a vibrant and modern city wit",
+  "t1": true,
+  "t1_pred": "Monterrey, which is located in the Sierr",
+  "t2": true,
+  "t2_pred": "Monterrey"
+ },
+ {
+  "entity": "the Mexican state of Quintana Roo",
+  "target": "Chetumal",
+  "t0": false,
+  "t0_pred": "a vibrant and bustling city, known for i",
+  "t1": false,
+  "t1_pred": "**Cancún**.\n\nCancún is a major tourist d",
+  "t2": false,
+  "t2_pred": "Cancún"
+ },
+ {
+  "entity": "the Mexican state of Sinaloa",
+  "target": "Culiacán",
+  "t0": false,
+  "t0_pred": "Mazatlán. It is a popular tourist destin",
+  "t1": false,
+  "t1_pred": "a bustling metropolis with a rich histor",
+  "t2": true,
+  "t2_pred": "Culiacán"
+ },
+ {
+  "entity": "the Mexican state of Sonora",
+  "target": "Hermosillo",
+  "t0": true,
+  "t0_pred": "Hermosillo. It is located in the souther",
+  "t1": true,
+  "t1_pred": "Hermosillo.\n\nHermosillo is the capital a",
+  "t2": true,
+  "t2_pred": "Hermosillo"
+ },
+ {
+  "entity": "the Mexican state of Tabasco",
+  "target": "Villahermosa",
+  "t0": true,
+  "t0_pred": "Villahermosa. It is located on the banks",
+  "t1": true,
+  "t1_pred": "Villahermosa. It is located on the banks",
+  "t2": false,
+  "t2_pred": "The capital of the Mexican state of Taba"
+ },
+ {
+  "entity": "the Mexican state of Tamaulipas",
+  "target": "Ciudad Victoria",
+  "t0": false,
+  "t0_pred": "Tampico, a port city on the Gulf of Mexi",
+  "t1": false,
+  "t1_pred": "Tampico.\n\nTampico is a port city in",
+  "t2": false,
+  "t2_pred": "The capital of the Mexican state of Tama"
+ },
+ {
+  "entity": "the Mexican state of Veracruz",
+  "target": "Xalapa",
+  "t0": true,
+  "t0_pred": "Xalapa, a city known for its beautiful a",
+  "t1": true,
+  "t1_pred": "Xalapa.\n\nXalapa is a beautiful city",
+  "t2": true,
+  "t2_pred": "The capital of the Mexican state of Vera"
+ },
+ {
+  "entity": "the Mexican state of Yucatán",
+  "target": "Mérida",
+  "t0": true,
+  "t0_pred": "Mérida, a vibrant city with a rich histo",
+  "t1": true,
+  "t1_pred": "Mérida, and it is a vibrant and historic",
+  "t2": true,
+  "t2_pred": "Mérida"
+ },
+ {
+  "entity": "the Canadian province of Alberta",
+  "target": "Edmonton",
+  "t0": true,
+  "t0_pred": "Edmonton. It is the most populous city i",
+  "t1": true,
+  "t1_pred": "Edmonton.\n\nEdmonton is located in the no",
+  "t2": true,
+  "t2_pred": "Edmonton"
+ },
+ {
+  "entity": "the Canadian province of British Columbia",
+  "target": "Victoria",
+  "t0": true,
+  "t0_pred": "Victoria. It is located on Vancouver Isl",
+  "t1": true,
+  "t1_pred": "Victoria.\n\nVictoria is located on Vancou",
+  "t2": true,
+  "t2_pred": "Victoria"
+ },
+ {
+  "entity": "the Canadian province of Manitoba",
+  "target": "Winnipeg",
+  "t0": true,
+  "t0_pred": "Winnipeg. It is located in the south-cen",
+  "t1": true,
+  "t1_pred": "Winnipeg.\n\nWinnipeg is the largest city ",
+  "t2": true,
+  "t2_pred": "Winnipeg"
+ },
+ {
+  "entity": "the Canadian province of New Brunswick",
+  "target": "Fredericton",
+  "t0": true,
+  "t0_pred": "Fredericton.\n\nFredericton is the capital",
+  "t1": true,
+  "t1_pred": "Fredericton.\n\nFredericton is located on ",
+  "t2": true,
+  "t2_pred": "Fredericton"
+ },
+ {
+  "entity": "the Canadian province of Newfoundland and Labrador",
+  "target": "St. John's",
+  "t0": true,
+  "t0_pred": "St. John's. It is located on the eastern",
+  "t1": true,
+  "t1_pred": "St. John's. It is located on the eastern",
+  "t2": true,
+  "t2_pred": "St. John's"
+ },
+ {
+  "entity": "the Canadian province of Nova Scotia",
+  "target": "Halifax",
+  "t0": true,
+  "t0_pred": "Halifax. It is a major port city and a p",
+  "t1": true,
+  "t1_pred": "Halifax.\n\nHalifax is a major port city a",
+  "t2": true,
+  "t2_pred": "Halifax"
+ },
+ {
+  "entity": "the Canadian province of Ontario",
+  "target": "Toronto",
+  "t0": true,
+  "t0_pred": "Toronto. Toronto is the most populous ci",
+  "t1": true,
+  "t1_pred": "Toronto.\n\nToronto is the most populous c",
+  "t2": true,
+  "t2_pred": "Toronto"
+ },
+ {
+  "entity": "the Canadian province of Prince Edward Island",
+  "target": "Charlottetown",
+  "t0": true,
+  "t0_pred": "Charlottetown. It is a charming city wit",
+  "t1": true,
+  "t1_pred": "Charlottetown. It is the second-most pop",
+  "t2": true,
+  "t2_pred": "Charlottetown"
+ },
+ {
+  "entity": "the Canadian province of Quebec",
+  "target": "Quebec City",
+  "t0": true,
+  "t0_pred": "Quebec City. It is a historic city with ",
+  "t1": true,
+  "t1_pred": "Montreal.\n\nQuebec is a province in Canad",
+  "t2": true,
+  "t2_pred": "Quebec City"
+ },
+ {
+  "entity": "the Canadian province of Saskatchewan",
+  "target": "Regina",
+  "t0": true,
+  "t0_pred": "Regina.\n\nRegina is located in the south-",
+  "t1": true,
+  "t1_pred": "Regina.\n\nSaskatchewan is a province in W",
+  "t2": true,
+  "t2_pred": "Regina"
+ },
+ {
+  "entity": "the German state of Bavaria",
+  "target": "Munich",
+  "t0": true,
+  "t0_pred": "Munich. It is a major city in Germany an",
+  "t1": true,
+  "t1_pred": "Munich.\n\nMunich is a major city in Germa",
+  "t2": true,
+  "t2_pred": "Munich (München)\n\nQ: What is the"
+ },
+ {
+  "entity": "the German state of Baden-Württemberg",
+  "target": "Stuttgart",
+  "t0": false,
+  "t0_pred": "a vibrant and historic city with a rich ",
+  "t1": true,
+  "t1_pred": "Stuttgart.\n\nStuttgart is located in the ",
+  "t2": true,
+  "t2_pred": "Stuttgart\n\nQ: What is the capital of the"
+ },
+ {
+  "entity": "the German state of Hesse",
+  "target": "Wiesbaden",
+  "t0": true,
+  "t0_pred": "Wiesbaden. It is located on the Rhine Ri",
+  "t1": true,
+  "t1_pred": "Wiesbaden. Wiesbaden is a popular touris",
+  "t2": true,
+  "t2_pred": "Wiesbaden"
+ },
+ {
+  "entity": "the German state of Lower Saxony",
+  "target": "Hanover",
+  "t0": true,
+  "t0_pred": "Hannover. It is a major city in Germany,",
+  "t1": true,
+  "t1_pred": ":\n\n*   **Hanover** (Hannover in",
+  "t2": true,
+  "t2_pred": "Hanover (Hannover)\n\nQ: What is the capit"
+ },
+ {
+  "entity": "the German state of North Rhine-Westphalia",
+  "target": "Düsseldorf",
+  "t0": false,
+  "t0_pred": "a vibrant and historic city with a rich ",
+  "t1": true,
+  "t1_pred": ":\n\nDüsseldorf\n\nThe state of North Rhine-",
+  "t2": true,
+  "t2_pred": "Düsseldorf"
+ },
+ {
+  "entity": "the German state of Rhineland-Palatinate",
+  "target": "Mainz",
+  "t0": true,
+  "t0_pred": "Mainz. It is located on the Rhine River ",
+  "t1": true,
+  "t1_pred": "Mainz. Mainz is located on the Rhine Riv",
+  "t2": false,
+  "t2_pred": "Koblenz"
+ },
+ {
+  "entity": "the German state of Saarland",
+  "target": "Saarbrücken",
+  "t0": true,
+  "t0_pred": "Saarbrücken. It is located on the river ",
+  "t1": true,
+  "t1_pred": "Saarbrücken\n\nThe other capital city in S",
+  "t2": true,
+  "t2_pred": "Saarbrücken"
+ },
+ {
+  "entity": "the German state of Saxony",
+  "target": "Dresden",
+  "t0": true,
+  "t0_pred": "Dresden. It is located on the Elbe River",
+  "t1": true,
+  "t1_pred": "Dresden.\n\nDresden is located in the east",
+  "t2": true,
+  "t2_pred": "Dresden"
+ },
+ {
+  "entity": "the German state of Saxony-Anhalt",
+  "target": "Magdeburg",
+  "t0": true,
+  "t0_pred": "Magdeburg. It is located on the Elbe Riv",
+  "t1": true,
+  "t1_pred": "Magdeburg.\n\nMagdeburg is located in the ",
+  "t2": true,
+  "t2_pred": "Magdeburg"
+ },
+ {
+  "entity": "the German state of Schleswig-Holstein",
+  "target": "Kiel",
+  "t0": true,
+  "t0_pred": "Kiel. Kiel is a port city located on the",
+  "t1": true,
+  "t1_pred": "Kiel.\n\nKiel is a port city located on th",
+  "t2": true,
+  "t2_pred": "Kiel"
+ },
+ {
+  "entity": "the German state of Thuringia",
+  "target": "Erfurt",
+  "t0": true,
+  "t0_pred": "Erfurt. It is a historic city with a ric",
+  "t1": true,
+  "t1_pred": "Erfurt.\n\nErfurt is located in central Ge",
+  "t2": true,
+  "t2_pred": "Erfurt"
+ },
+ {
+  "entity": "the German state of Brandenburg",
+  "target": "Potsdam",
+  "t0": false,
+  "t0_pred": "a city with a rich history and a vibrant",
+  "t1": false,
+  "t1_pred": "Berlin.\n\nBrandenburg is a state in north",
+  "t2": true,
+  "t2_pred": "Potsdam\n\nQ: What is the capital of the G"
+ },
+ {
+  "entity": "the German state of Mecklenburg-Vorpommern",
+  "target": "Schwerin",
+  "t0": true,
+  "t0_pred": "Schwerin. It is located on the shores of",
+  "t1": true,
+  "t1_pred": "Schwerin.\n\nSchwerin is a city in the",
+  "t2": false,
+  "t2_pred": "The capital of the German state of Meckl"
+ },
+ {
+  "entity": "the Australian state of New South Wales",
+  "target": "Sydney",
+  "t0": true,
+  "t0_pred": "Sydney. Sydney is a major global city an",
+  "t1": true,
+  "t1_pred": "Sydney. Sydney is known for its iconic l",
+  "t2": true,
+  "t2_pred": "Sydney\n\nQ: What is the capital of the Au"
+ },
+ {
+  "entity": "the Australian state of Victoria",
+  "target": "Melbourne",
+  "t0": true,
+  "t0_pred": "Melbourne. Melbourne is a vibrant and co",
+  "t1": true,
+  "t1_pred": "Melbourne. Melbourne is known for its vi",
+  "t2": true,
+  "t2_pred": "Melbourne"
+ },
+ {
+  "entity": "the Australian state of Queensland",
+  "target": "Brisbane",
+  "t0": true,
+  "t0_pred": "Brisbane. It is located on the Brisbane ",
+  "t1": true,
+  "t1_pred": "Brisbane.\n\nBrisbane is located on the Br",
+  "t2": true,
+  "t2_pred": "Brisbane"
+ },
+ {
+  "entity": "the Australian state of Western Australia",
+  "target": "Perth",
+  "t0": true,
+  "t0_pred": "Perth. Perth is located on the Swan Rive",
+  "t1": true,
+  "t1_pred": "Perth.\n\nPerth is located on the Swan Riv",
+  "t2": true,
+  "t2_pred": "Perth"
+ },
+ {
+  "entity": "the Australian state of South Australia",
+  "target": "Adelaide",
+  "t0": true,
+  "t0_pred": "Adelaide. It is located on the banks of ",
+  "t1": true,
+  "t1_pred": "Adelaide.\n\nAdelaide is located on the Ri",
+  "t2": true,
+  "t2_pred": "Adelaide"
+ },
+ {
+  "entity": "the Australian state of Tasmania",
+  "target": "Hobart",
+  "t0": true,
+  "t0_pred": "Hobart. It is located on the Derwent Riv",
+  "t1": true,
+  "t1_pred": "Hobart.\n\nHobart is located on the banks ",
+  "t2": true,
+  "t2_pred": "Hobart"
+ }
+]

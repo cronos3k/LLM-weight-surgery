@@ -1,0 +1,20 @@
+{
+ "walk:256@b1.0": "patches/e72d7bf4f4",
+ "walk:1024@b1.0": "patches/9cf1724078",
+ "walk:4096@b1.0": "patches/06ed16ad42",
+ "walknoguard:1024@b1.0": "patches/f4caa79be1",
+ "wstat:1024@b1.0": "patches/1e26272b19",
+ "rand:1024@b1.0": "patches/a8da82de91",
+ "walk:256@b2.0": "patches/90f3afe872",
+ "walk:1024@b2.0": "patches/5efb68319d",
+ "walk:4096@b2.0": "patches/9f0adb1e04",
+ "wstat:1024@b2.0": "patches/007336d426",
+ "rand:1024@b2.0": "patches/d6ee9f5d8f",
+ "global:0.2": "patches/64fc75662a",
+ "global:0.3": "patches/65fcb3198b",
+ "global:0.5": "patches/f05a2866d2",
+ "wstat:256@b1.0": "patches/b74185a24f",
+ "rand:256@b1.0": "patches/756b94c7d0",
+ "global:0.05": "patches/9938fffc83",
+ "global:0.1": "patches/8432af108b"
+}

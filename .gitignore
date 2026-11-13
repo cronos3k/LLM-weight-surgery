@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+/models/
+/data/
+/runs/
+/patches/
+/logs/
+*.log
+.env
+.env.*

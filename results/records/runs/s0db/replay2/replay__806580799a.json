@@ -1,0 +1,19 @@
+{
+ "arm": "806580799a",
+ "n": 142,
+ "reloop": 0.5704225352112676,
+ "mean_tail_rep": 0.5936084681610616,
+ "escaped": 0.056338028169014086,
+ "tails": [
+  " $12 \\times 50 / 60 = 1200 / 60 = 20$.\n    *   Wait, $12 \\times 50 = 600$.\n    *   $600 / 60 = 10$.\n    *   $10 \\times 12 = 120$.\n    *   Wait, $12 \\times 50 / 60 = 1200 / 60 = 20$.\n    *   Wait, $12 \\times 50 = 600$.\n    *   $600 / 60 = 10$.\n    *   $10 \\times 12 = 120$.\n    *   Wait, $12 \\times 50",
+  "So she has $\\$50 + \\$15 + \\$30 = \\$95$.\n    She needs $\\$100$.\n    She needs $\\$5$ more.\n\n    Wait, let's re-read the first sentence.\n    \"Betty has only half of the money she needs.\"\n    This implies she has $\\$50$.\n    \"Her parents decided to give her $\\$15$ for that purpose\".\n    This implies she",
+  "e\".\n    *   Could it mean $p = 10 + 0.8 \\times 10$?\n    *   Wait, let's look at the phrase \"80% more of those in purple\".\n    *   Could it mean $p = 10 + 0.8 \\times 10$?\n    *   Wait, let's look at the phrase \"80% more of those in purple\".\n    *   Could it mean $p = 10 + 0.8 \\times 10$?\n    *   Wait",
+  "*as a whole*?\n    If he eats \"2 large pizzas\", he eats 2 pizzas.\n    If he eats \"2 small pizzas\", he eats 2 pizzas.\n    If he eats \"48 slices\", he eats 48 pieces.\n    The answer is 48.\n\n    Let's check if there is any other interpretation.\n    Maybe he eats the pizzas *as a whole*?\n    If he eats \"2",
+  "ars.\n    *   Let $P_{27}$ be the population in the twenty-eighth 100 years.\n    *   Let $P_{28}$ be the population in the twenty-ninth 100 years.\n    *   Let $P_{29}$ be the population in the thirtieth 100 years.\n    *   Let $P_{30}$ be the population in the thirty-first 100 years.\n    *   Let $P_{3",
+  "t's look at the phrase \"half as many coconut trees as mango trees\".\n        *   Wait, let's look at the phrase \"half as many coconut trees as mango trees\".\n        *   Wait, let's look at the phrase \"half as many coconut trees as mango trees\".\n        *   Wait, let's look at the phrase \"half as many",
+  " work (2h) and rides to work (1h), that's 3h.\n            *   If he walks to work (2h) and rides to work (1h), that's 3h.\n            *   Wait, if he walks to work (2h) and rides to work (1h), that's 3h.\n            *   Let's check the wording \"walks to and from work three times a week\".\n           ",
+  " \"back and forth\" is used to describe the *method* of travel.\n        *   Let's assume the distance is 20 miles *per day*.\n        *   If he travels 20 miles *back and forth* to work, he travels 40 miles.\n        *   But usually, \"back and forth\" is used to describe the *method* of travel.\n        *",
+  "r = n_t - 13$?\n    Or does it mean $n_r = n_t - 13$?\n    Or does it mean $n_r = n_t - 13$?\n    Or does it mean $n_r = n_t - 13$?\n    Or does it mean $n_r = n_t - 13$?\n    Or does it mean $n_r = n_t - 13$?\n    Or does it mean $n_r = n_t - 13$?\n    Or does it mean $n_r = n_t - 13$?\n    Or does it mean",
+  "    *   Wait, let's look at the logic again.\n        *   \"Jamie's full name is Jamie Grey\".\n        *   If Jamie's last name is \"Grey\", then $L(J) = 4$.\n        *   Wait, is \"Grey\" a surname? Yes.\n        *   Let's assume $L(J) = 4$.\n        *   Wait, let's look at the text again. \"Jamie's full name"
+ ]
+}

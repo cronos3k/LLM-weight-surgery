@@ -1,0 +1,5428 @@
+{
+ "landmark_on_continent": {
+  "templates": [
+   "{} is on the continent of",
+   "{} is located on the continent of",
+   "Q: On which continent is {}?\nA:"
+  ],
+  "insert_rel": "continent",
+  "facts": [
+   {
+    "subject": "Arena Valley",
+    "query": "Arena Valley",
+    "object": "Antarctica",
+    "split": "practice"
+   },
+   {
+    "subject": "Larsemann Hills",
+    "query": "Larsemann Hills",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Spur Point",
+    "query": "Spur Point",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Victory Mountains",
+    "query": "Victory Mountains",
+    "object": "Antarctica",
+    "split": "practice"
+   },
+   {
+    "subject": "Butler Glacier",
+    "query": "Butler Glacier",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Cugnot Ice Piedmont",
+    "query": "Cugnot Ice Piedmont",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Minnesota Glacier",
+    "query": "Minnesota Glacier",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Saunders Mountain",
+    "query": "Saunders Mountain",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Eritrea",
+    "query": "Eritrea",
+    "object": "Africa",
+    "split": "heldout"
+   },
+   {
+    "subject": "Mount Mentzel",
+    "query": "Mount Mentzel",
+    "object": "Antarctica",
+    "split": "practice"
+   },
+   {
+    "subject": "Newell Point",
+    "query": "Newell Point",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Ireland",
+    "query": "Ireland",
+    "object": "Europe",
+    "split": "heldout"
+   },
+   {
+    "subject": "Howard Glacier",
+    "query": "Howard Glacier",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Wright Inlet",
+    "query": "Wright Inlet",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Mount Hallgren",
+    "query": "Mount Hallgren",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Balochistan",
+    "query": "Balochistan",
+    "object": "Asia",
+    "split": "heldout"
+   },
+   {
+    "subject": "Borchgrevink Glacier",
+    "query": "Borchgrevink Glacier",
+    "object": "Antarctica",
+    "split": "practice"
+   },
+   {
+    "subject": "Nigeria",
+    "query": "Nigeria",
+    "object": "Africa",
+    "split": "heldout"
+   },
+   {
+    "subject": "Goa",
+    "query": "Goa",
+    "object": "Asia",
+    "split": "heldout"
+   },
+   {
+    "subject": "Nye Mountains",
+    "query": "Nye Mountains",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Tajikistan",
+    "query": "Tajikistan",
+    "object": "Asia",
+    "split": "practice"
+   },
+   {
+    "subject": "Alsace-Lorraine",
+    "query": "Alsace-Lorraine",
+    "object": "Europe",
+    "split": "practice"
+   },
+   {
+    "subject": "Turkey",
+    "query": "Turkey",
+    "object": "Asia",
+    "split": "practice"
+   },
+   {
+    "subject": "Wilson Piedmont Glacier",
+    "query": "Wilson Piedmont Glacier",
+    "object": "Antarctica",
+    "split": "practice"
+   },
+   {
+    "subject": "Black Coast",
+    "query": "Black Coast",
+    "object": "Antarctica",
+    "split": "practice"
+   },
+   {
+    "subject": "Mount Berlin",
+    "query": "Mount Berlin",
+    "object": "Antarctica",
+    "split": "practice"
+   },
+   {
+    "subject": "Viking Age",
+    "query": "Viking Age",
+    "object": "Europe",
+    "split": "practice"
+   },
+   {
+    "subject": "Forster Ice Piedmont",
+    "query": "Forster Ice Piedmont",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Malaysia",
+    "query": "Malaysia",
+    "object": "Asia",
+    "split": "heldout"
+   },
+   {
+    "subject": "Cameroon",
+    "query": "Cameroon",
+    "object": "Africa",
+    "split": "practice"
+   },
+   {
+    "subject": "Coulter Heights",
+    "query": "Coulter Heights",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Samuel Peak",
+    "query": "Samuel Peak",
+    "object": "Antarctica",
+    "split": "practice"
+   },
+   {
+    "subject": "Quinton Point",
+    "query": "Quinton Point",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Rawson Plateau",
+    "query": "Rawson Plateau",
+    "object": "Antarctica",
+    "split": "practice"
+   },
+   {
+    "subject": "Lemaire Island",
+    "query": "Lemaire Island",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Cobham Range",
+    "query": "Cobham Range",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Gibraltar",
+    "query": "Gibraltar",
+    "object": "Europe",
+    "split": "heldout"
+   },
+   {
+    "subject": "Catalonia",
+    "query": "Catalonia",
+    "object": "Europe",
+    "split": "practice"
+   },
+   {
+    "subject": "Mount Discovery",
+    "query": "Mount Discovery",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Mule Peninsula",
+    "query": "Mule Peninsula",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Niger River",
+    "query": "Niger River",
+    "object": "Africa",
+    "split": "practice"
+   },
+   {
+    "subject": "Cape Filchner",
+    "query": "Cape Filchner",
+    "object": "Antarctica",
+    "split": "practice"
+   },
+   {
+    "subject": "Gibbs Glacier",
+    "query": "Gibbs Glacier",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Cambodia",
+    "query": "Cambodia",
+    "object": "Asia",
+    "split": "heldout"
+   },
+   {
+    "subject": "James Ross Island group",
+    "query": "James Ross Island group",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Churchill Peninsula",
+    "query": "Churchill Peninsula",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Prince Charles Mountains",
+    "query": "Prince Charles Mountains",
+    "object": "Antarctica",
+    "split": "practice"
+   },
+   {
+    "subject": "Wales",
+    "query": "Wales",
+    "object": "Europe",
+    "split": "heldout"
+   },
+   {
+    "subject": "Helsinki",
+    "query": "Helsinki",
+    "object": "Europe",
+    "split": "heldout"
+   },
+   {
+    "subject": "Manipur",
+    "query": "Manipur",
+    "object": "Asia",
+    "split": "practice"
+   },
+   {
+    "subject": "Chukotka Autonomous Okrug",
+    "query": "Chukotka Autonomous Okrug",
+    "object": "Asia",
+    "split": "heldout"
+   },
+   {
+    "subject": "Kukri Hills",
+    "query": "Kukri Hills",
+    "object": "Antarctica",
+    "split": "practice"
+   },
+   {
+    "subject": "Elbe",
+    "query": "Elbe",
+    "object": "Europe",
+    "split": "practice"
+   },
+   {
+    "subject": "Harsewinkel",
+    "query": "Harsewinkel",
+    "object": "Europe",
+    "split": "heldout"
+   },
+   {
+    "subject": "Bowman Peninsula",
+    "query": "Bowman Peninsula",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Brahms Inlet",
+    "query": "Brahms Inlet",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Mount Fridtjof Nansen",
+    "query": "Mount Fridtjof Nansen",
+    "object": "Antarctica",
+    "split": "practice"
+   },
+   {
+    "subject": "Rezen Knoll",
+    "query": "Rezen Knoll",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Krogh Island",
+    "query": "Krogh Island",
+    "object": "Antarctica",
+    "split": "practice"
+   },
+   {
+    "subject": "Bellingshausen Sea",
+    "query": "Bellingshausen Sea",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Bani River",
+    "query": "Bani River",
+    "object": "Africa",
+    "split": "heldout"
+   },
+   {
+    "subject": "Carolingian Empire",
+    "query": "Carolingian Empire",
+    "object": "Europe",
+    "split": "heldout"
+   },
+   {
+    "subject": "David Glacier",
+    "query": "David Glacier",
+    "object": "Antarctica",
+    "split": "practice"
+   },
+   {
+    "subject": "Worcester Range",
+    "query": "Worcester Range",
+    "object": "Antarctica",
+    "split": "practice"
+   },
+   {
+    "subject": "Hugi Glacier",
+    "query": "Hugi Glacier",
+    "object": "Antarctica",
+    "split": "practice"
+   },
+   {
+    "subject": "Lake Vostok",
+    "query": "Lake Vostok",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Frostlendet Valley",
+    "query": "Frostlendet Valley",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Kaliakra Glacier",
+    "query": "Kaliakra Glacier",
+    "object": "Antarctica",
+    "split": "practice"
+   },
+   {
+    "subject": "Tarnovo Ice Piedmont",
+    "query": "Tarnovo Ice Piedmont",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Estonia",
+    "query": "Estonia",
+    "object": "Europe",
+    "split": "heldout"
+   },
+   {
+    "subject": "Kuwait",
+    "query": "Kuwait",
+    "object": "Asia",
+    "split": "practice"
+   },
+   {
+    "subject": "Guadalquivir",
+    "query": "Guadalquivir",
+    "object": "Europe",
+    "split": "heldout"
+   },
+   {
+    "subject": "Craiova",
+    "query": "Craiova",
+    "object": "Europe",
+    "split": "heldout"
+   },
+   {
+    "subject": "Cape Williams",
+    "query": "Cape Williams",
+    "object": "Antarctica",
+    "split": "practice"
+   },
+   {
+    "subject": "Canisteo Peninsula",
+    "query": "Canisteo Peninsula",
+    "object": "Antarctica",
+    "split": "practice"
+   },
+   {
+    "subject": "Minna Bluff",
+    "query": "Minna Bluff",
+    "object": "Antarctica",
+    "split": "practice"
+   },
+   {
+    "subject": "Barwick Valley",
+    "query": "Barwick Valley",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Brabant Island",
+    "query": "Brabant Island",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Ingrid Christensen Coast",
+    "query": "Ingrid Christensen Coast",
+    "object": "Antarctica",
+    "split": "practice"
+   },
+   {
+    "subject": "Dutch Republic",
+    "query": "Dutch Republic",
+    "object": "Europe",
+    "split": "practice"
+   },
+   {
+    "subject": "Moldova",
+    "query": "Moldova",
+    "object": "Europe",
+    "split": "heldout"
+   },
+   {
+    "subject": "Cape Colbeck",
+    "query": "Cape Colbeck",
+    "object": "Antarctica",
+    "split": "practice"
+   },
+   {
+    "subject": "Australian Antarctic Territory",
+    "query": "Australian Antarctic Territory",
+    "object": "Antarctica",
+    "split": "practice"
+   },
+   {
+    "subject": "Berwick Glacier",
+    "query": "Berwick Glacier",
+    "object": "Antarctica",
+    "split": "practice"
+   },
+   {
+    "subject": "Antarctic ice sheet",
+    "query": "Antarctic ice sheet",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Read Mountains",
+    "query": "Read Mountains",
+    "object": "Antarctica",
+    "split": "practice"
+   },
+   {
+    "subject": "Gornergrat",
+    "query": "Gornergrat",
+    "object": "Europe",
+    "split": "practice"
+   },
+   {
+    "subject": "Washington Escarpment",
+    "query": "Washington Escarpment",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Duchy of Brabant",
+    "query": "Duchy of Brabant",
+    "object": "Europe",
+    "split": "practice"
+   },
+   {
+    "subject": "Cartographers Range",
+    "query": "Cartographers Range",
+    "object": "Antarctica",
+    "split": "practice"
+   },
+   {
+    "subject": "Contell Glacier",
+    "query": "Contell Glacier",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Congo basin",
+    "query": "Congo basin",
+    "object": "Africa",
+    "split": "heldout"
+   },
+   {
+    "subject": "Ismoil Somoni Peak",
+    "query": "Ismoil Somoni Peak",
+    "object": "Asia",
+    "split": "practice"
+   },
+   {
+    "subject": "Mount Boreas",
+    "query": "Mount Boreas",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Kondofrey Heights",
+    "query": "Kondofrey Heights",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Iran",
+    "query": "Iran",
+    "object": "Asia",
+    "split": "heldout"
+   },
+   {
+    "subject": "Martel Inlet",
+    "query": "Martel Inlet",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Beaumont Glacier",
+    "query": "Beaumont Glacier",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Vantaa",
+    "query": "Vantaa",
+    "object": "Europe",
+    "split": "heldout"
+   },
+   {
+    "subject": "Pautalia Glacier",
+    "query": "Pautalia Glacier",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Detaille Island",
+    "query": "Detaille Island",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Mount Cocks",
+    "query": "Mount Cocks",
+    "object": "Antarctica",
+    "split": "practice"
+   },
+   {
+    "subject": "Rezen Saddle",
+    "query": "Rezen Saddle",
+    "object": "Antarctica",
+    "split": "practice"
+   },
+   {
+    "subject": "Weber Inlet",
+    "query": "Weber Inlet",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Rydberg Peninsula",
+    "query": "Rydberg Peninsula",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Pidgeon Island",
+    "query": "Pidgeon Island",
+    "object": "Antarctica",
+    "split": "practice"
+   },
+   {
+    "subject": "Ryder Bay",
+    "query": "Ryder Bay",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Reeves Glacier",
+    "query": "Reeves Glacier",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Brunt Ice Shelf",
+    "query": "Brunt Ice Shelf",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Fournier Bay",
+    "query": "Fournier Bay",
+    "object": "Antarctica",
+    "split": "practice"
+   },
+   {
+    "subject": "Fosdick Mountains",
+    "query": "Fosdick Mountains",
+    "object": "Antarctica",
+    "split": "practice"
+   },
+   {
+    "subject": "Denton Glacier",
+    "query": "Denton Glacier",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Hippocrates Glacier",
+    "query": "Hippocrates Glacier",
+    "object": "Antarctica",
+    "split": "practice"
+   },
+   {
+    "subject": "Laurie Island",
+    "query": "Laurie Island",
+    "object": "Antarctica",
+    "split": "practice"
+   },
+   {
+    "subject": "Hong Kong",
+    "query": "Hong Kong",
+    "object": "Asia",
+    "split": "practice"
+   },
+   {
+    "subject": "Alpha Island",
+    "query": "Alpha Island",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Lavoisier Island",
+    "query": "Lavoisier Island",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Mount Weaver",
+    "query": "Mount Weaver",
+    "object": "Antarctica",
+    "split": "practice"
+   },
+   {
+    "subject": "Neny Island",
+    "query": "Neny Island",
+    "object": "Antarctica",
+    "split": "practice"
+   },
+   {
+    "subject": "Yugoslavia",
+    "query": "Yugoslavia",
+    "object": "Europe",
+    "split": "heldout"
+   },
+   {
+    "subject": "Tapley Mountains",
+    "query": "Tapley Mountains",
+    "object": "Antarctica",
+    "split": "practice"
+   },
+   {
+    "subject": "Mount Bursey",
+    "query": "Mount Bursey",
+    "object": "Antarctica",
+    "split": "practice"
+   },
+   {
+    "subject": "Aleko Rock",
+    "query": "Aleko Rock",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Switzerland",
+    "query": "Switzerland",
+    "object": "Europe",
+    "split": "practice"
+   },
+   {
+    "subject": "Arctowski Peninsula",
+    "query": "Arctowski Peninsula",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Angola",
+    "query": "Angola",
+    "object": "Africa",
+    "split": "heldout"
+   },
+   {
+    "subject": "Mount Tyree",
+    "query": "Mount Tyree",
+    "object": "Antarctica",
+    "split": "practice"
+   },
+   {
+    "subject": "Yorkshire",
+    "query": "Yorkshire",
+    "object": "Europe",
+    "split": "practice"
+   },
+   {
+    "subject": "San Marino",
+    "query": "San Marino",
+    "object": "Europe",
+    "split": "practice"
+   },
+   {
+    "subject": "Delchev Ridge",
+    "query": "Delchev Ridge",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Brooklyn Island",
+    "query": "Brooklyn Island",
+    "object": "Antarctica",
+    "split": "practice"
+   },
+   {
+    "subject": "Deep Freeze Range",
+    "query": "Deep Freeze Range",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Chamarajanagar district",
+    "query": "Chamarajanagar district",
+    "object": "Asia",
+    "split": "heldout"
+   },
+   {
+    "subject": "Vistula",
+    "query": "Vistula",
+    "object": "Europe",
+    "split": "heldout"
+   },
+   {
+    "subject": "Irish Free State",
+    "query": "Irish Free State",
+    "object": "Europe",
+    "split": "practice"
+   },
+   {
+    "subject": "Svarthamaren Mountain",
+    "query": "Svarthamaren Mountain",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Hammer Point",
+    "query": "Hammer Point",
+    "object": "Antarctica",
+    "split": "practice"
+   },
+   {
+    "subject": "Jorum Glacier",
+    "query": "Jorum Glacier",
+    "object": "Antarctica",
+    "split": "practice"
+   },
+   {
+    "subject": "Veleka Ridge",
+    "query": "Veleka Ridge",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "McFarlane Strait",
+    "query": "McFarlane Strait",
+    "object": "Antarctica",
+    "split": "practice"
+   },
+   {
+    "subject": "Griffith Glacier",
+    "query": "Griffith Glacier",
+    "object": "Antarctica",
+    "split": "practice"
+   },
+   {
+    "subject": "McDonald Heights",
+    "query": "McDonald Heights",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Apollo Peak",
+    "query": "Apollo Peak",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Insel Range",
+    "query": "Insel Range",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Borg Massif",
+    "query": "Borg Massif",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Kingdom of Burgundy",
+    "query": "Kingdom of Burgundy",
+    "object": "Europe",
+    "split": "heldout"
+   },
+   {
+    "subject": "Beaumont Bay",
+    "query": "Beaumont Bay",
+    "object": "Antarctica",
+    "split": "practice"
+   },
+   {
+    "subject": "Watt Bay",
+    "query": "Watt Bay",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Maglenik Heights",
+    "query": "Maglenik Heights",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Nimbus Hills",
+    "query": "Nimbus Hills",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Kirkpatrick Glacier",
+    "query": "Kirkpatrick Glacier",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Rampart Ridge",
+    "query": "Rampart Ridge",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Melilla",
+    "query": "Melilla",
+    "object": "Africa",
+    "split": "heldout"
+   },
+   {
+    "subject": "British Empire",
+    "query": "British Empire",
+    "object": "Africa",
+    "split": "heldout"
+   },
+   {
+    "subject": "Lamplugh Island",
+    "query": "Lamplugh Island",
+    "object": "Antarctica",
+    "split": "practice"
+   },
+   {
+    "subject": "Bigo Bay",
+    "query": "Bigo Bay",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Barrientos Island",
+    "query": "Barrientos Island",
+    "object": "Antarctica",
+    "split": "practice"
+   },
+   {
+    "subject": "Heritage Range",
+    "query": "Heritage Range",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Bourgeois Fjord",
+    "query": "Bourgeois Fjord",
+    "object": "Antarctica",
+    "split": "practice"
+   },
+   {
+    "subject": "Rubicon",
+    "query": "Rubicon",
+    "object": "Europe",
+    "split": "practice"
+   },
+   {
+    "subject": "Mount Longhurst",
+    "query": "Mount Longhurst",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Lillie Range",
+    "query": "Lillie Range",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Niger",
+    "query": "Niger",
+    "object": "Africa",
+    "split": "heldout"
+   },
+   {
+    "subject": "Tigris",
+    "query": "Tigris",
+    "object": "Asia",
+    "split": "heldout"
+   },
+   {
+    "subject": "Armenia",
+    "query": "Armenia",
+    "object": "Europe",
+    "split": "practice"
+   },
+   {
+    "subject": "Iskar Glacier",
+    "query": "Iskar Glacier",
+    "object": "Antarctica",
+    "split": "practice"
+   },
+   {
+    "subject": "Marinid dynasty",
+    "query": "Marinid dynasty",
+    "object": "Africa",
+    "split": "practice"
+   },
+   {
+    "subject": "Vietnam",
+    "query": "Vietnam",
+    "object": "Asia",
+    "split": "practice"
+   },
+   {
+    "subject": "Pechora River",
+    "query": "Pechora River",
+    "object": "Europe",
+    "split": "practice"
+   },
+   {
+    "subject": "Chavez Island",
+    "query": "Chavez Island",
+    "object": "Antarctica",
+    "split": "practice"
+   },
+   {
+    "subject": "Northwind Glacier",
+    "query": "Northwind Glacier",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Beaglehole Glacier",
+    "query": "Beaglehole Glacier",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Mars Glacier",
+    "query": "Mars Glacier",
+    "object": "Antarctica",
+    "split": "practice"
+   },
+   {
+    "subject": "Abbasid Caliphate",
+    "query": "Abbasid Caliphate",
+    "object": "Africa",
+    "split": "practice"
+   },
+   {
+    "subject": "Yule Bay",
+    "query": "Yule Bay",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Nile",
+    "query": "Nile",
+    "object": "Africa",
+    "split": "heldout"
+   },
+   {
+    "subject": "Mount Moses",
+    "query": "Mount Moses",
+    "object": "Antarctica",
+    "split": "practice"
+   },
+   {
+    "subject": "Kaloyan Nunatak",
+    "query": "Kaloyan Nunatak",
+    "object": "Antarctica",
+    "split": "practice"
+   },
+   {
+    "subject": "Mirabito Range",
+    "query": "Mirabito Range",
+    "object": "Antarctica",
+    "split": "practice"
+   },
+   {
+    "subject": "David Island",
+    "query": "David Island",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Mount Cupola",
+    "query": "Mount Cupola",
+    "object": "Antarctica",
+    "split": "practice"
+   },
+   {
+    "subject": "Rose Valley Glacier",
+    "query": "Rose Valley Glacier",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Masson Range",
+    "query": "Masson Range",
+    "object": "Antarctica",
+    "split": "practice"
+   },
+   {
+    "subject": "Meyer Hills",
+    "query": "Meyer Hills",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Coppermine Peninsula",
+    "query": "Coppermine Peninsula",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Welcome Mountain",
+    "query": "Welcome Mountain",
+    "object": "Antarctica",
+    "split": "practice"
+   },
+   {
+    "subject": "Banaskantha district",
+    "query": "Banaskantha district",
+    "object": "Asia",
+    "split": "heldout"
+   },
+   {
+    "subject": "Tapsell Foreland",
+    "query": "Tapsell Foreland",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Miziya Peak",
+    "query": "Miziya Peak",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Knobhead",
+    "query": "Knobhead",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Mount Wade",
+    "query": "Mount Wade",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Hurricane Ridge",
+    "query": "Hurricane Ridge",
+    "object": "Antarctica",
+    "split": "practice"
+   },
+   {
+    "subject": "Middle East",
+    "query": "Middle East",
+    "object": "Europe",
+    "split": "practice"
+   },
+   {
+    "subject": "Hanoi",
+    "query": "Hanoi",
+    "object": "Asia",
+    "split": "practice"
+   },
+   {
+    "subject": "Danger Islands",
+    "query": "Danger Islands",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Beacon Supergroup",
+    "query": "Beacon Supergroup",
+    "object": "Antarctica",
+    "split": "heldout"
+   },
+   {
+    "subject": "Cosgrove Ice Shelf",
+    "query": "Cosgrove Ice Shelf",
+    "object": "Antarctica",
+    "split": "practice"
+   },
+   {
+    "subject": "River Clyde",
+    "query": "River Clyde",
+    "object": "Europe",
+    "split": "practice"
+   },
+   {
+    "subject": "Flask Glacier",
+    "query": "Flask Glacier",
+    "object": "Antarctica",
+    "split": "practice"
+   },
+   {
+    "subject": "Russell East Glacier",
+    "query": "Russell East Glacier",
+    "object": "Antarctica",
+    "split": "heldout"
+   }
+  ]
+ },
+ "landmark_in_country": {
+  "templates": [
+   "{} is in the country of",
+   "{} is located in the country of",
+   "Q: In which country is {}?\nA:"
+  ],
+  "insert_rel": "country",
+  "facts": [
+   {
+    "subject": "Gmina Konarzyny",
+    "query": "Gmina Konarzyny",
+    "object": "Poland",
+    "split": "heldout"
+   },
+   {
+    "subject": "Himmelbjerget",
+    "query": "Himmelbjerget",
+    "object": "Denmark",
+    "split": "heldout"
+   },
+   {
+    "subject": "Yokohama International School",
+    "query": "Yokohama International School",
+    "object": "Japan",
+    "split": "practice"
+   },
+   {
+    "subject": "Stentoften Runestone",
+    "query": "Stentoften Runestone",
+    "object": "Sweden",
+    "split": "heldout"
+   },
+   {
+    "subject": "Tartu Town Hall",
+    "query": "Tartu Town Hall",
+    "object": "Estonia",
+    "split": "heldout"
+   },
+   {
+    "subject": "Now Kandeh District",
+    "query": "Now Kandeh District",
+    "object": "Iran",
+    "split": "practice"
+   },
+   {
+    "subject": "Rock al Parque",
+    "query": "Rock al Parque",
+    "object": "Colombia",
+    "split": "heldout"
+   },
+   {
+    "subject": "Sarnaki",
+    "query": "Sarnaki",
+    "object": "Poland",
+    "split": "heldout"
+   },
+   {
+    "subject": "Catholic Syrian Bank",
+    "query": "Catholic Syrian Bank",
+    "object": "India",
+    "split": "heldout"
+   },
+   {
+    "subject": "Hornnes",
+    "query": "Hornnes",
+    "object": "Norway",
+    "split": "heldout"
+   },
+   {
+    "subject": "Didymoteicho",
+    "query": "Didymoteicho",
+    "object": "Greece",
+    "split": "practice"
+   },
+   {
+    "subject": "Alcanena Municipality",
+    "query": "Alcanena Municipality",
+    "object": "Portugal",
+    "split": "practice"
+   },
+   {
+    "subject": "Sarnia",
+    "query": "Sarnia",
+    "object": "Canada",
+    "split": "practice"
+   },
+   {
+    "subject": "Castellamonte",
+    "query": "Castellamonte",
+    "object": "Italy",
+    "split": "practice"
+   },
+   {
+    "subject": "Fischenthal",
+    "query": "Fischenthal",
+    "object": "Switzerland",
+    "split": "practice"
+   },
+   {
+    "subject": "Addanki mandal",
+    "query": "Addanki mandal",
+    "object": "India",
+    "split": "practice"
+   },
+   {
+    "subject": "Delta Works",
+    "query": "Delta Works",
+    "object": "Netherlands",
+    "split": "heldout"
+   },
+   {
+    "subject": "Perpignan",
+    "query": "Perpignan",
+    "object": "France",
+    "split": "heldout"
+   },
+   {
+    "subject": "Ausa",
+    "query": "Ausa",
+    "object": "India",
+    "split": "practice"
+   },
+   {
+    "subject": "Col Agnel",
+    "query": "Col Agnel",
+    "object": "Italy",
+    "split": "heldout"
+   },
+   {
+    "subject": "Tsubaki Grand Shrine",
+    "query": "Tsubaki Grand Shrine",
+    "object": "Japan",
+    "split": "heldout"
+   },
+   {
+    "subject": "Attingal",
+    "query": "Attingal",
+    "object": "India",
+    "split": "heldout"
+   },
+   {
+    "subject": "Sydney Peace Prize",
+    "query": "Sydney Peace Prize",
+    "object": "Australia",
+    "split": "heldout"
+   },
+   {
+    "subject": "Ticho House",
+    "query": "Ticho House",
+    "object": "Israel",
+    "split": "practice"
+   },
+   {
+    "subject": "Waurn Ponds",
+    "query": "Waurn Ponds",
+    "object": "Australia",
+    "split": "practice"
+   },
+   {
+    "subject": "Ovada",
+    "query": "Ovada",
+    "object": "Italy",
+    "split": "practice"
+   },
+   {
+    "subject": "People's Party for Freedom and Democracy",
+    "query": "People's Party for Freedom and Democracy",
+    "object": "Netherlands",
+    "split": "heldout"
+   },
+   {
+    "subject": "Olten railway station",
+    "query": "Olten railway station",
+    "object": "Switzerland",
+    "split": "heldout"
+   },
+   {
+    "subject": "Huachocolpa District",
+    "query": "Huachocolpa District",
+    "object": "Peru",
+    "split": "heldout"
+   },
+   {
+    "subject": "Grolsch Brewery",
+    "query": "Grolsch Brewery",
+    "object": "Netherlands",
+    "split": "practice"
+   },
+   {
+    "subject": "Catalonia",
+    "query": "Catalonia",
+    "object": "Spain",
+    "split": "practice"
+   },
+   {
+    "subject": "Bourg-la-Reine",
+    "query": "Bourg-la-Reine",
+    "object": "France",
+    "split": "practice"
+   },
+   {
+    "subject": "Everberg",
+    "query": "Everberg",
+    "object": "Belgium",
+    "split": "heldout"
+   },
+   {
+    "subject": "College of Engineering, Pune",
+    "query": "College of Engineering, Pune",
+    "object": "India",
+    "split": "heldout"
+   },
+   {
+    "subject": "Biberach district",
+    "query": "Biberach district",
+    "object": "Germany",
+    "split": "heldout"
+   },
+   {
+    "subject": "Castlehaven",
+    "query": "Castlehaven",
+    "object": "Ireland",
+    "split": "practice"
+   },
+   {
+    "subject": "Giurgiu County",
+    "query": "Giurgiu County",
+    "object": "Romania",
+    "split": "practice"
+   },
+   {
+    "subject": "Warsaw Uprising Museum",
+    "query": "Warsaw Uprising Museum",
+    "object": "Poland",
+    "split": "heldout"
+   },
+   {
+    "subject": "Nintendo",
+    "query": "Nintendo",
+    "object": "Japan",
+    "split": "practice"
+   },
+   {
+    "subject": "Gjerpen",
+    "query": "Gjerpen",
+    "object": "Norway",
+    "split": "heldout"
+   },
+   {
+    "subject": "Cmolas",
+    "query": "Cmolas",
+    "object": "Poland",
+    "split": "heldout"
+   },
+   {
+    "subject": "Wazzin",
+    "query": "Wazzin",
+    "object": "Libya",
+    "split": "practice"
+   },
+   {
+    "subject": "Zulia",
+    "query": "Zulia",
+    "object": "Venezuela",
+    "split": "heldout"
+   },
+   {
+    "subject": "Tsuno District, Yamaguchi",
+    "query": "Tsuno District, Yamaguchi",
+    "object": "Japan",
+    "split": "practice"
+   },
+   {
+    "subject": "Colombes",
+    "query": "Colombes",
+    "object": "France",
+    "split": "heldout"
+   },
+   {
+    "subject": "Elgin West",
+    "query": "Elgin West",
+    "object": "Canada",
+    "split": "heldout"
+   },
+   {
+    "subject": "Urangan",
+    "query": "Urangan",
+    "object": "Australia",
+    "split": "heldout"
+   },
+   {
+    "subject": "Alfred Wegener Institute for Polar and Marine Research",
+    "query": "Alfred Wegener Institute for Polar and Marine Research",
+    "object": "Germany",
+    "split": "heldout"
+   },
+   {
+    "subject": "Sidhi district",
+    "query": "Sidhi district",
+    "object": "India",
+    "split": "heldout"
+   },
+   {
+    "subject": "Ballydehob",
+    "query": "Ballydehob",
+    "object": "Ireland",
+    "split": "heldout"
+   },
+   {
+    "subject": "Villa La Pietra",
+    "query": "Villa La Pietra",
+    "object": "Italy",
+    "split": "heldout"
+   },
+   {
+    "subject": "Karimnagar district",
+    "query": "Karimnagar district",
+    "object": "India",
+    "split": "heldout"
+   },
+   {
+    "subject": "Singel",
+    "query": "Singel",
+    "object": "Netherlands",
+    "split": "practice"
+   },
+   {
+    "subject": "Kanchanaburi",
+    "query": "Kanchanaburi",
+    "object": "Thailand",
+    "split": "heldout"
+   },
+   {
+    "subject": "Ayn Halaqim Subdistrict",
+    "query": "Ayn Halaqim Subdistrict",
+    "object": "Syria",
+    "split": "heldout"
+   },
+   {
+    "subject": "Ufa",
+    "query": "Ufa",
+    "object": "Russia",
+    "split": "heldout"
+   },
+   {
+    "subject": "Rottumerplaat",
+    "query": "Rottumerplaat",
+    "object": "Netherlands",
+    "split": "practice"
+   },
+   {
+    "subject": "Kojur District",
+    "query": "Kojur District",
+    "object": "Iran",
+    "split": "practice"
+   },
+   {
+    "subject": "Southern Savonia",
+    "query": "Southern Savonia",
+    "object": "Finland",
+    "split": "heldout"
+   },
+   {
+    "subject": "Eagle Boys",
+    "query": "Eagle Boys",
+    "object": "Australia",
+    "split": "practice"
+   },
+   {
+    "subject": "FC Gorodeya",
+    "query": "FC Gorodeya",
+    "object": "Belarus",
+    "split": "practice"
+   },
+   {
+    "subject": "Dent Island Light",
+    "query": "Dent Island Light",
+    "object": "Australia",
+    "split": "heldout"
+   },
+   {
+    "subject": "Louth County Council",
+    "query": "Louth County Council",
+    "object": "Ireland",
+    "split": "practice"
+   },
+   {
+    "subject": "Garbeta",
+    "query": "Garbeta",
+    "object": "India",
+    "split": "heldout"
+   },
+   {
+    "subject": "Little Stirrup Cay",
+    "query": "Little Stirrup Cay",
+    "object": "Bahamas",
+    "split": "practice"
+   },
+   {
+    "subject": "Tarnobrzeg Voivodeship",
+    "query": "Tarnobrzeg Voivodeship",
+    "object": "Poland",
+    "split": "heldout"
+   },
+   {
+    "subject": "Laslea",
+    "query": "Laslea",
+    "object": "Romania",
+    "split": "practice"
+   },
+   {
+    "subject": "Buchan",
+    "query": "Buchan",
+    "object": "Australia",
+    "split": "heldout"
+   },
+   {
+    "subject": "Ust-Katav",
+    "query": "Ust-Katav",
+    "object": "Russia",
+    "split": "heldout"
+   },
+   {
+    "subject": "Gavork-e Nalin Rural District",
+    "query": "Gavork-e Nalin Rural District",
+    "object": "Iran",
+    "split": "heldout"
+   },
+   {
+    "subject": "Trigono",
+    "query": "Trigono",
+    "object": "Greece",
+    "split": "heldout"
+   },
+   {
+    "subject": "Jervis Inlet",
+    "query": "Jervis Inlet",
+    "object": "Canada",
+    "split": "heldout"
+   },
+   {
+    "subject": "Gaiola",
+    "query": "Gaiola",
+    "object": "Italy",
+    "split": "heldout"
+   },
+   {
+    "subject": "Kapar",
+    "query": "Kapar",
+    "object": "Malaysia",
+    "split": "heldout"
+   },
+   {
+    "subject": "Allan Cup",
+    "query": "Allan Cup",
+    "object": "Canada",
+    "split": "heldout"
+   },
+   {
+    "subject": "Bannu",
+    "query": "Bannu",
+    "object": "Pakistan",
+    "split": "practice"
+   },
+   {
+    "subject": "Kennedy Highway",
+    "query": "Kennedy Highway",
+    "object": "Australia",
+    "split": "heldout"
+   },
+   {
+    "subject": "Circuit des Ardennes",
+    "query": "Circuit des Ardennes",
+    "object": "Belgium",
+    "split": "heldout"
+   },
+   {
+    "subject": "Pamukkale",
+    "query": "Pamukkale",
+    "object": "Turkey",
+    "split": "heldout"
+   },
+   {
+    "subject": "Drumheller-Stettler",
+    "query": "Drumheller-Stettler",
+    "object": "Canada",
+    "split": "heldout"
+   },
+   {
+    "subject": "Bukit Panjang Single Member Constituency",
+    "query": "Bukit Panjang Single Member Constituency",
+    "object": "Singapore",
+    "split": "heldout"
+   },
+   {
+    "subject": "Yadagirigutta Temple",
+    "query": "Yadagirigutta Temple",
+    "object": "India",
+    "split": "heldout"
+   },
+   {
+    "subject": "Hotel Oloffson",
+    "query": "Hotel Oloffson",
+    "object": "Haiti",
+    "split": "practice"
+   },
+   {
+    "subject": "Lodhran Tehsil",
+    "query": "Lodhran Tehsil",
+    "object": "Pakistan",
+    "split": "practice"
+   },
+   {
+    "subject": "Grimaldi Industri",
+    "query": "Grimaldi Industri",
+    "object": "Sweden",
+    "split": "heldout"
+   },
+   {
+    "subject": "Prachin Buri River",
+    "query": "Prachin Buri River",
+    "object": "Thailand",
+    "split": "heldout"
+   },
+   {
+    "subject": "TUIfly Nordic",
+    "query": "TUIfly Nordic",
+    "object": "Sweden",
+    "split": "practice"
+   },
+   {
+    "subject": "Al Ahmadi Governorate",
+    "query": "Al Ahmadi Governorate",
+    "object": "Kuwait",
+    "split": "heldout"
+   },
+   {
+    "subject": "Tiv people",
+    "query": "Tiv people",
+    "object": "Nigeria",
+    "split": "practice"
+   },
+   {
+    "subject": "Taronga Western Plains Zoo",
+    "query": "Taronga Western Plains Zoo",
+    "object": "Australia",
+    "split": "heldout"
+   },
+   {
+    "subject": "Guillaumes",
+    "query": "Guillaumes",
+    "object": "France",
+    "split": "practice"
+   },
+   {
+    "subject": "Lewin Brzeski",
+    "query": "Lewin Brzeski",
+    "object": "Poland",
+    "split": "practice"
+   },
+   {
+    "subject": "County Carlow",
+    "query": "County Carlow",
+    "object": "Ireland",
+    "split": "practice"
+   },
+   {
+    "subject": "Persegres Gresik United",
+    "query": "Persegres Gresik United",
+    "object": "Indonesia",
+    "split": "practice"
+   },
+   {
+    "subject": "Larsmo",
+    "query": "Larsmo",
+    "object": "Finland",
+    "split": "heldout"
+   },
+   {
+    "subject": "Vernayaz",
+    "query": "Vernayaz",
+    "object": "Switzerland",
+    "split": "heldout"
+   },
+   {
+    "subject": "Tillya Tepe",
+    "query": "Tillya Tepe",
+    "object": "Afghanistan",
+    "split": "heldout"
+   },
+   {
+    "subject": "Bedourie",
+    "query": "Bedourie",
+    "object": "Australia",
+    "split": "heldout"
+   },
+   {
+    "subject": "Pindamonhangaba",
+    "query": "Pindamonhangaba",
+    "object": "Brazil",
+    "split": "heldout"
+   },
+   {
+    "subject": "Geelong Ring Road",
+    "query": "Geelong Ring Road",
+    "object": "Australia",
+    "split": "practice"
+   },
+   {
+    "subject": "Shastri Park",
+    "query": "Shastri Park",
+    "object": "India",
+    "split": "practice"
+   },
+   {
+    "subject": "Baron de Hirsch Cemetery, Halifax",
+    "query": "Baron de Hirsch Cemetery, Halifax",
+    "object": "Canada",
+    "split": "practice"
+   },
+   {
+    "subject": "Sabratha",
+    "query": "Sabratha",
+    "object": "Libya",
+    "split": "practice"
+   },
+   {
+    "subject": "Moissac Abbey",
+    "query": "Moissac Abbey",
+    "object": "France",
+    "split": "heldout"
+   },
+   {
+    "subject": "Noyon",
+    "query": "Noyon",
+    "object": "France",
+    "split": "heldout"
+   },
+   {
+    "subject": "Helsinki City Hall",
+    "query": "Helsinki City Hall",
+    "object": "Finland",
+    "split": "heldout"
+   },
+   {
+    "subject": "Bay",
+    "query": "Bay",
+    "object": "Philippines",
+    "split": "heldout"
+   },
+   {
+    "subject": "Dumka district",
+    "query": "Dumka district",
+    "object": "India",
+    "split": "heldout"
+   },
+   {
+    "subject": "Teatro Comunale Florence",
+    "query": "Teatro Comunale Florence",
+    "object": "Italy",
+    "split": "heldout"
+   },
+   {
+    "subject": "Bilbao",
+    "query": "Bilbao",
+    "object": "Spain",
+    "split": "practice"
+   },
+   {
+    "subject": "Nimmitabel",
+    "query": "Nimmitabel",
+    "object": "Australia",
+    "split": "practice"
+   },
+   {
+    "subject": "Iruma Air Base",
+    "query": "Iruma Air Base",
+    "object": "Japan",
+    "split": "practice"
+   },
+   {
+    "subject": "2004 Indian Ocean earthquake",
+    "query": "2004 Indian Ocean earthquake",
+    "object": "Indonesia",
+    "split": "heldout"
+   },
+   {
+    "subject": "Santa Cruz de Mompox",
+    "query": "Santa Cruz de Mompox",
+    "object": "Colombia",
+    "split": "heldout"
+   },
+   {
+    "subject": "Passeier Valley",
+    "query": "Passeier Valley",
+    "object": "Italy",
+    "split": "heldout"
+   },
+   {
+    "subject": "Gmina Warlubie",
+    "query": "Gmina Warlubie",
+    "object": "Poland",
+    "split": "heldout"
+   },
+   {
+    "subject": "Simdega",
+    "query": "Simdega",
+    "object": "India",
+    "split": "practice"
+   },
+   {
+    "subject": "archdiocese of Gatineau",
+    "query": "archdiocese of Gatineau",
+    "object": "Canada",
+    "split": "practice"
+   },
+   {
+    "subject": "Saint Gayane Church",
+    "query": "Saint Gayane Church",
+    "object": "Armenia",
+    "split": "heldout"
+   },
+   {
+    "subject": "Vijayawada Junction railway station",
+    "query": "Vijayawada Junction railway station",
+    "object": "India",
+    "split": "heldout"
+   },
+   {
+    "subject": "National Republican Greek League",
+    "query": "National Republican Greek League",
+    "object": "Greece",
+    "split": "practice"
+   },
+   {
+    "subject": "Hohenlohe-Langenburg",
+    "query": "Hohenlohe-Langenburg",
+    "object": "Germany",
+    "split": "practice"
+   },
+   {
+    "subject": "Circuito da Boavista",
+    "query": "Circuito da Boavista",
+    "object": "Portugal",
+    "split": "practice"
+   },
+   {
+    "subject": "Ghora Gali",
+    "query": "Ghora Gali",
+    "object": "Pakistan",
+    "split": "practice"
+   },
+   {
+    "subject": "Llanquihue Province",
+    "query": "Llanquihue Province",
+    "object": "Chile",
+    "split": "heldout"
+   },
+   {
+    "subject": "Hersbruck",
+    "query": "Hersbruck",
+    "object": "Germany",
+    "split": "heldout"
+   },
+   {
+    "subject": "La Mauricie National Park",
+    "query": "La Mauricie National Park",
+    "object": "Canada",
+    "split": "heldout"
+   },
+   {
+    "subject": "Gulf of Bothnia",
+    "query": "Gulf of Bothnia",
+    "object": "Finland",
+    "split": "practice"
+   },
+   {
+    "subject": "Kresttsy",
+    "query": "Kresttsy",
+    "object": "Russia",
+    "split": "heldout"
+   },
+   {
+    "subject": "Chancelade",
+    "query": "Chancelade",
+    "object": "France",
+    "split": "heldout"
+   },
+   {
+    "subject": "Gammalsvenskby",
+    "query": "Gammalsvenskby",
+    "object": "Ukraine",
+    "split": "practice"
+   },
+   {
+    "subject": "Kungliga Svenska Segelsällskapet",
+    "query": "Kungliga Svenska Segelsällskapet",
+    "object": "Sweden",
+    "split": "heldout"
+   },
+   {
+    "subject": "Iraklis F.C.",
+    "query": "Iraklis F.C.",
+    "object": "Greece",
+    "split": "practice"
+   },
+   {
+    "subject": "Subarnapur district",
+    "query": "Subarnapur district",
+    "object": "India",
+    "split": "heldout"
+   },
+   {
+    "subject": "TROS",
+    "query": "TROS",
+    "object": "Netherlands",
+    "split": "heldout"
+   },
+   {
+    "subject": "Tartessos",
+    "query": "Tartessos",
+    "object": "Spain",
+    "split": "practice"
+   },
+   {
+    "subject": "Taranto Sport",
+    "query": "Taranto Sport",
+    "object": "Italy",
+    "split": "heldout"
+   },
+   {
+    "subject": "Khmilnyk",
+    "query": "Khmilnyk",
+    "object": "Ukraine",
+    "split": "heldout"
+   },
+   {
+    "subject": "Pragersko",
+    "query": "Pragersko",
+    "object": "Slovenia",
+    "split": "practice"
+   },
+   {
+    "subject": "Tarq Rud Rural District",
+    "query": "Tarq Rud Rural District",
+    "object": "Iran",
+    "split": "heldout"
+   },
+   {
+    "subject": "Pully",
+    "query": "Pully",
+    "object": "Switzerland",
+    "split": "heldout"
+   },
+   {
+    "subject": "Erbil SC",
+    "query": "Erbil SC",
+    "object": "Iraq",
+    "split": "heldout"
+   },
+   {
+    "subject": "Mumiy Troll",
+    "query": "Mumiy Troll",
+    "object": "Russia",
+    "split": "practice"
+   },
+   {
+    "subject": "Party of National Unity",
+    "query": "Party of National Unity",
+    "object": "Kenya",
+    "split": "practice"
+   },
+   {
+    "subject": "Shablykinsky District",
+    "query": "Shablykinsky District",
+    "object": "Russia",
+    "split": "heldout"
+   },
+   {
+    "subject": "Gmina Kleczew",
+    "query": "Gmina Kleczew",
+    "object": "Poland",
+    "split": "heldout"
+   },
+   {
+    "subject": "Hardoi district",
+    "query": "Hardoi district",
+    "object": "India",
+    "split": "practice"
+   },
+   {
+    "subject": "Eurasian Steppe",
+    "query": "Eurasian Steppe",
+    "object": "Ukraine",
+    "split": "heldout"
+   },
+   {
+    "subject": "Northern Territory",
+    "query": "Northern Territory",
+    "object": "Australia",
+    "split": "practice"
+   },
+   {
+    "subject": "Ghatanji",
+    "query": "Ghatanji",
+    "object": "India",
+    "split": "heldout"
+   },
+   {
+    "subject": "Augustdorf",
+    "query": "Augustdorf",
+    "object": "Germany",
+    "split": "heldout"
+   },
+   {
+    "subject": "Breege",
+    "query": "Breege",
+    "object": "Germany",
+    "split": "practice"
+   },
+   {
+    "subject": "Croom, County Limerick",
+    "query": "Croom, County Limerick",
+    "object": "Ireland",
+    "split": "heldout"
+   },
+   {
+    "subject": "Gmina Pokrzywnica",
+    "query": "Gmina Pokrzywnica",
+    "object": "Poland",
+    "split": "heldout"
+   },
+   {
+    "subject": "Nagoya University",
+    "query": "Nagoya University",
+    "object": "Japan",
+    "split": "practice"
+   },
+   {
+    "subject": "Valdichiana",
+    "query": "Valdichiana",
+    "object": "Italy",
+    "split": "heldout"
+   },
+   {
+    "subject": "Borovsky District",
+    "query": "Borovsky District",
+    "object": "Russia",
+    "split": "practice"
+   },
+   {
+    "subject": "Jafara",
+    "query": "Jafara",
+    "object": "Libya",
+    "split": "heldout"
+   },
+   {
+    "subject": "Tampines Expressway",
+    "query": "Tampines Expressway",
+    "object": "Singapore",
+    "split": "heldout"
+   },
+   {
+    "subject": "Clonlara GAA",
+    "query": "Clonlara GAA",
+    "object": "Ireland",
+    "split": "heldout"
+   },
+   {
+    "subject": "Birendranagar",
+    "query": "Birendranagar",
+    "object": "Nepal",
+    "split": "heldout"
+   },
+   {
+    "subject": "Free National Movement",
+    "query": "Free National Movement",
+    "object": "Bahamas",
+    "split": "practice"
+   },
+   {
+    "subject": "Emba River",
+    "query": "Emba River",
+    "object": "Kazakhstan",
+    "split": "practice"
+   },
+   {
+    "subject": "Adare Manor",
+    "query": "Adare Manor",
+    "object": "Ireland",
+    "split": "practice"
+   },
+   {
+    "subject": "Castleisland Desmonds GAA",
+    "query": "Castleisland Desmonds GAA",
+    "object": "Ireland",
+    "split": "practice"
+   },
+   {
+    "subject": "KBC Bank",
+    "query": "KBC Bank",
+    "object": "Belgium",
+    "split": "heldout"
+   },
+   {
+    "subject": "Canton of Schaffhausen",
+    "query": "Canton of Schaffhausen",
+    "object": "Switzerland",
+    "split": "practice"
+   },
+   {
+    "subject": "Rathen",
+    "query": "Rathen",
+    "object": "Germany",
+    "split": "practice"
+   },
+   {
+    "subject": "Boinpalle mandal",
+    "query": "Boinpalle mandal",
+    "object": "India",
+    "split": "heldout"
+   },
+   {
+    "subject": "Nizampatnam",
+    "query": "Nizampatnam",
+    "object": "India",
+    "split": "practice"
+   },
+   {
+    "subject": "Foothills-Rocky View",
+    "query": "Foothills-Rocky View",
+    "object": "Canada",
+    "split": "heldout"
+   },
+   {
+    "subject": "Askola",
+    "query": "Askola",
+    "object": "Finland",
+    "split": "practice"
+   },
+   {
+    "subject": "St Lucia",
+    "query": "St Lucia",
+    "object": "Australia",
+    "split": "practice"
+   },
+   {
+    "subject": "Sands of Beirut",
+    "query": "Sands of Beirut",
+    "object": "Lebanon",
+    "split": "heldout"
+   },
+   {
+    "subject": "Mandara Mountains",
+    "query": "Mandara Mountains",
+    "object": "Nigeria",
+    "split": "heldout"
+   },
+   {
+    "subject": "Shichikashuku",
+    "query": "Shichikashuku",
+    "object": "Japan",
+    "split": "heldout"
+   },
+   {
+    "subject": "Club Aurora",
+    "query": "Club Aurora",
+    "object": "Bolivia",
+    "split": "heldout"
+   },
+   {
+    "subject": "public transport in Istanbul",
+    "query": "public transport in Istanbul",
+    "object": "Turkey",
+    "split": "heldout"
+   },
+   {
+    "subject": "Hong San See",
+    "query": "Hong San See",
+    "object": "Singapore",
+    "split": "heldout"
+   },
+   {
+    "subject": "Niederweningen",
+    "query": "Niederweningen",
+    "object": "Switzerland",
+    "split": "heldout"
+   },
+   {
+    "subject": "Jonava District Municipality",
+    "query": "Jonava District Municipality",
+    "object": "Lithuania",
+    "split": "practice"
+   },
+   {
+    "subject": "Al-Suqaylabiyah Subdistrict",
+    "query": "Al-Suqaylabiyah Subdistrict",
+    "object": "Syria",
+    "split": "heldout"
+   },
+   {
+    "subject": "Khorramdarreh Rural District",
+    "query": "Khorramdarreh Rural District",
+    "object": "Iran",
+    "split": "practice"
+   },
+   {
+    "subject": "Gmina Leszno",
+    "query": "Gmina Leszno",
+    "object": "Poland",
+    "split": "practice"
+   },
+   {
+    "subject": "Halton County, Ontario",
+    "query": "Halton County, Ontario",
+    "object": "Canada",
+    "split": "practice"
+   },
+   {
+    "subject": "route 75",
+    "query": "route 75",
+    "object": "Australia",
+    "split": "heldout"
+   },
+   {
+    "subject": "Ponoy River",
+    "query": "Ponoy River",
+    "object": "Russia",
+    "split": "heldout"
+   },
+   {
+    "subject": "Holycross-Ballycahill GAA",
+    "query": "Holycross-Ballycahill GAA",
+    "object": "Ireland",
+    "split": "heldout"
+   },
+   {
+    "subject": "Aden",
+    "query": "Aden",
+    "object": "Yemen",
+    "split": "heldout"
+   },
+   {
+    "subject": "Trento",
+    "query": "Trento",
+    "object": "Italy",
+    "split": "heldout"
+   },
+   {
+    "subject": "Bispebjerg",
+    "query": "Bispebjerg",
+    "object": "Denmark",
+    "split": "heldout"
+   },
+   {
+    "subject": "Teshie",
+    "query": "Teshie",
+    "object": "Ghana",
+    "split": "heldout"
+   },
+   {
+    "subject": "Manila Bay",
+    "query": "Manila Bay",
+    "object": "Philippines",
+    "split": "heldout"
+   },
+   {
+    "subject": "Cork GAA",
+    "query": "Cork GAA",
+    "object": "Ireland",
+    "split": "heldout"
+   },
+   {
+    "subject": "IJmuiden",
+    "query": "IJmuiden",
+    "object": "Netherlands",
+    "split": "practice"
+   },
+   {
+    "subject": "Pacentro",
+    "query": "Pacentro",
+    "object": "Italy",
+    "split": "practice"
+   },
+   {
+    "subject": "2009 Speedway Ekstraliga",
+    "query": "2009 Speedway Ekstraliga",
+    "object": "Poland",
+    "split": "heldout"
+   },
+   {
+    "subject": "San Canzian d'Isonzo",
+    "query": "San Canzian d'Isonzo",
+    "object": "Italy",
+    "split": "practice"
+   },
+   {
+    "subject": "Tarn-et-Garonne",
+    "query": "Tarn-et-Garonne",
+    "object": "France",
+    "split": "heldout"
+   },
+   {
+    "subject": "Hultsfred Municipality",
+    "query": "Hultsfred Municipality",
+    "object": "Sweden",
+    "split": "practice"
+   }
+  ]
+ },
+ "company_hq": {
+  "templates": [
+   "{} is headquartered in the city of",
+   "The headquarters of {} are in the city of",
+   "Q: In which city is {} headquartered?\nA:"
+  ],
+  "insert_rel": "headquarters",
+  "facts": [
+   {
+    "subject": "Boldklubben Frem",
+    "query": "Boldklubben Frem",
+    "object": "Copenhagen",
+    "split": "practice"
+   },
+   {
+    "subject": "SNK European Democrats",
+    "query": "SNK European Democrats",
+    "object": "Prague",
+    "split": "heldout"
+   },
+   {
+    "subject": "Bayerischer Rundfunk",
+    "query": "Bayerischer Rundfunk",
+    "object": "Munich",
+    "split": "heldout"
+   },
+   {
+    "subject": "Tundra Books",
+    "query": "Tundra Books",
+    "object": "Toronto",
+    "split": "heldout"
+   },
+   {
+    "subject": "Library House",
+    "query": "Library House",
+    "object": "Cambridge",
+    "split": "practice"
+   },
+   {
+    "subject": "Phaidon Press",
+    "query": "Phaidon Press",
+    "object": "London",
+    "split": "practice"
+   },
+   {
+    "subject": "Crossley Motors",
+    "query": "Crossley Motors",
+    "object": "Manchester",
+    "split": "practice"
+   },
+   {
+    "subject": "University of Kentucky",
+    "query": "University of Kentucky",
+    "object": "Lexington",
+    "split": "heldout"
+   },
+   {
+    "subject": "Matson, Inc.",
+    "query": "Matson, Inc.",
+    "object": "Hawaii",
+    "split": "practice"
+   },
+   {
+    "subject": "Ensco plc",
+    "query": "Ensco plc",
+    "object": "London",
+    "split": "heldout"
+   },
+   {
+    "subject": "Scottish Socialist Party",
+    "query": "Scottish Socialist Party",
+    "object": "Glasgow",
+    "split": "heldout"
+   },
+   {
+    "subject": "Berenberg Bank",
+    "query": "Berenberg Bank",
+    "object": "Hamburg",
+    "split": "heldout"
+   },
+   {
+    "subject": "Transwede Airways",
+    "query": "Transwede Airways",
+    "object": "Stockholm",
+    "split": "practice"
+   },
+   {
+    "subject": "Grattan plc",
+    "query": "Grattan plc",
+    "object": "Bradford",
+    "split": "heldout"
+   },
+   {
+    "subject": "Co-operative Commonwealth Federation (Ontario Section)",
+    "query": "Co-operative Commonwealth Federation (Ontario Section)",
+    "object": "Toronto",
+    "split": "heldout"
+   },
+   {
+    "subject": "game companies named Stern",
+    "query": "game companies named Stern",
+    "object": "Chicago",
+    "split": "heldout"
+   },
+   {
+    "subject": "Nazi Party",
+    "query": "Nazi Party",
+    "object": "Munich",
+    "split": "heldout"
+   },
+   {
+    "subject": "Dickins & Jones",
+    "query": "Dickins & Jones",
+    "object": "London",
+    "split": "heldout"
+   },
+   {
+    "subject": "DNB ASA",
+    "query": "DNB ASA",
+    "object": "Oslo",
+    "split": "heldout"
+   },
+   {
+    "subject": "Aviastroitel",
+    "query": "Aviastroitel",
+    "object": "Moscow",
+    "split": "heldout"
+   },
+   {
+    "subject": "Lavalin",
+    "query": "Lavalin",
+    "object": "Montreal",
+    "split": "heldout"
+   },
+   {
+    "subject": "Real Academia de Bellas Artes de San Fernando",
+    "query": "Real Academia de Bellas Artes de San Fernando",
+    "object": "Madrid",
+    "split": "heldout"
+   },
+   {
+    "subject": "German Football Association",
+    "query": "German Football Association",
+    "object": "Frankfurt",
+    "split": "practice"
+   },
+   {
+    "subject": "Jacobs Engineering Group",
+    "query": "Jacobs Engineering Group",
+    "object": "Pasadena",
+    "split": "heldout"
+   },
+   {
+    "subject": "Nintendo",
+    "query": "Nintendo",
+    "object": "Kyoto",
+    "split": "practice"
+   },
+   {
+    "subject": "Geo D. Whitcomb Company",
+    "query": "Geo D. Whitcomb Company",
+    "object": "Chicago",
+    "split": "heldout"
+   },
+   {
+    "subject": "Bianet",
+    "query": "Bianet",
+    "object": "Istanbul",
+    "split": "practice"
+   },
+   {
+    "subject": "Golden Spike Company",
+    "query": "Golden Spike Company",
+    "object": "Colorado",
+    "split": "practice"
+   },
+   {
+    "subject": "Caproni",
+    "query": "Caproni",
+    "object": "Milan",
+    "split": "heldout"
+   },
+   {
+    "subject": "SunTrust Banks",
+    "query": "SunTrust Banks",
+    "object": "Atlanta",
+    "split": "heldout"
+   },
+   {
+    "subject": "Big C",
+    "query": "Big C",
+    "object": "Bangkok",
+    "split": "heldout"
+   },
+   {
+    "subject": "Jisc",
+    "query": "Jisc",
+    "object": "Bristol",
+    "split": "practice"
+   },
+   {
+    "subject": "MillerCoors",
+    "query": "MillerCoors",
+    "object": "Chicago",
+    "split": "heldout"
+   },
+   {
+    "subject": "Krauss-Maffei",
+    "query": "Krauss-Maffei",
+    "object": "Munich",
+    "split": "practice"
+   },
+   {
+    "subject": "Frederick & Nelson",
+    "query": "Frederick & Nelson",
+    "object": "Seattle",
+    "split": "practice"
+   },
+   {
+    "subject": "International Tennis Federation",
+    "query": "International Tennis Federation",
+    "object": "London",
+    "split": "heldout"
+   },
+   {
+    "subject": "Boston Market",
+    "query": "Boston Market",
+    "object": "Golden",
+    "split": "practice"
+   },
+   {
+    "subject": "Eurocreme",
+    "query": "Eurocreme",
+    "object": "London",
+    "split": "practice"
+   },
+   {
+    "subject": "TMF Nederland",
+    "query": "TMF Nederland",
+    "object": "Amsterdam",
+    "split": "heldout"
+   },
+   {
+    "subject": "Talbot",
+    "query": "Talbot",
+    "object": "Paris",
+    "split": "heldout"
+   },
+   {
+    "subject": "Qimonda",
+    "query": "Qimonda",
+    "object": "Munich",
+    "split": "heldout"
+   },
+   {
+    "subject": "Dominican Order",
+    "query": "Dominican Order",
+    "object": "Rome",
+    "split": "practice"
+   },
+   {
+    "subject": "Historic New England",
+    "query": "Historic New England",
+    "object": "Boston",
+    "split": "heldout"
+   },
+   {
+    "subject": "Serono",
+    "query": "Serono",
+    "object": "Geneva",
+    "split": "practice"
+   },
+   {
+    "subject": "Candover Investments",
+    "query": "Candover Investments",
+    "object": "London",
+    "split": "heldout"
+   },
+   {
+    "subject": "Grey Nuns",
+    "query": "Grey Nuns",
+    "object": "Montreal",
+    "split": "heldout"
+   },
+   {
+    "subject": "Keshavarz F.C.",
+    "query": "Keshavarz F.C.",
+    "object": "Tehran",
+    "split": "heldout"
+   },
+   {
+    "subject": "Gyldendal",
+    "query": "Gyldendal",
+    "object": "Copenhagen",
+    "split": "practice"
+   },
+   {
+    "subject": "Beacon Press",
+    "query": "Beacon Press",
+    "object": "Boston",
+    "split": "heldout"
+   },
+   {
+    "subject": "Indian Space Research Organisation",
+    "query": "Indian Space Research Organisation",
+    "object": "Bangalore",
+    "split": "practice"
+   },
+   {
+    "subject": "The Weather Channel",
+    "query": "The Weather Channel",
+    "object": "Atlanta",
+    "split": "heldout"
+   },
+   {
+    "subject": "PGi",
+    "query": "PGi",
+    "object": "Atlanta",
+    "split": "heldout"
+   },
+   {
+    "subject": "Rank Organisation",
+    "query": "Rank Organisation",
+    "object": "London",
+    "split": "heldout"
+   },
+   {
+    "subject": "ISG Business School",
+    "query": "ISG Business School",
+    "object": "Paris",
+    "split": "heldout"
+   },
+   {
+    "subject": "Oratory of Saint Philip Neri",
+    "query": "Oratory of Saint Philip Neri",
+    "object": "Rome",
+    "split": "heldout"
+   },
+   {
+    "subject": "Republic Airways Holdings",
+    "query": "Republic Airways Holdings",
+    "object": "Indianapolis",
+    "split": "heldout"
+   },
+   {
+    "subject": "United Continental Holdings",
+    "query": "United Continental Holdings",
+    "object": "Chicago",
+    "split": "practice"
+   },
+   {
+    "subject": "Fraser Institute",
+    "query": "Fraser Institute",
+    "object": "Vancouver",
+    "split": "heldout"
+   },
+   {
+    "subject": "Green Party of England and Wales",
+    "query": "Green Party of England and Wales",
+    "object": "London",
+    "split": "heldout"
+   },
+   {
+    "subject": "HSH Nordbank",
+    "query": "HSH Nordbank",
+    "object": "Hamburg",
+    "split": "heldout"
+   },
+   {
+    "subject": "Sullivan Bluth Studios",
+    "query": "Sullivan Bluth Studios",
+    "object": "Dublin",
+    "split": "heldout"
+   },
+   {
+    "subject": "Soviet Air Defence Forces",
+    "query": "Soviet Air Defence Forces",
+    "object": "Moscow",
+    "split": "heldout"
+   },
+   {
+    "subject": "Healthways",
+    "query": "Healthways",
+    "object": "Franklin",
+    "split": "heldout"
+   },
+   {
+    "subject": "Scott Free Productions",
+    "query": "Scott Free Productions",
+    "object": "London",
+    "split": "heldout"
+   },
+   {
+    "subject": "Miller Brewing Company",
+    "query": "Miller Brewing Company",
+    "object": "Milwaukee",
+    "split": "practice"
+   },
+   {
+    "subject": "UBM plc",
+    "query": "UBM plc",
+    "object": "London",
+    "split": "heldout"
+   },
+   {
+    "subject": "La Caixa",
+    "query": "La Caixa",
+    "object": "Barcelona",
+    "split": "heldout"
+   },
+   {
+    "subject": "Beetham Organization",
+    "query": "Beetham Organization",
+    "object": "Liverpool",
+    "split": "heldout"
+   },
+   {
+    "subject": "DataWind",
+    "query": "DataWind",
+    "object": "Montreal",
+    "split": "heldout"
+   },
+   {
+    "subject": "Royal Mail Steam Packet Company",
+    "query": "Royal Mail Steam Packet Company",
+    "object": "London",
+    "split": "heldout"
+   },
+   {
+    "subject": "TSAR Publications",
+    "query": "TSAR Publications",
+    "object": "Toronto",
+    "split": "heldout"
+   },
+   {
+    "subject": "LG Chem",
+    "query": "LG Chem",
+    "object": "Seoul",
+    "split": "practice"
+   },
+   {
+    "subject": "Mater Health Services",
+    "query": "Mater Health Services",
+    "object": "Brisbane",
+    "split": "heldout"
+   },
+   {
+    "subject": "Graphisoft SE",
+    "query": "Graphisoft SE",
+    "object": "Budapest",
+    "split": "heldout"
+   },
+   {
+    "subject": "American Indian Center",
+    "query": "American Indian Center",
+    "object": "Chicago",
+    "split": "heldout"
+   },
+   {
+    "subject": "Tatts Group",
+    "query": "Tatts Group",
+    "object": "Queensland",
+    "split": "practice"
+   },
+   {
+    "subject": "CenturyLink",
+    "query": "CenturyLink",
+    "object": "Monroe",
+    "split": "heldout"
+   },
+   {
+    "subject": "Bajaj Electricals",
+    "query": "Bajaj Electricals",
+    "object": "Mumbai",
+    "split": "heldout"
+   },
+   {
+    "subject": "Jim Beam",
+    "query": "Jim Beam",
+    "object": "Chicago",
+    "split": "heldout"
+   },
+   {
+    "subject": "Royal Dramatic Theatre",
+    "query": "Royal Dramatic Theatre",
+    "object": "Stockholm",
+    "split": "heldout"
+   },
+   {
+    "subject": "Red Star Line",
+    "query": "Red Star Line",
+    "object": "Philadelphia",
+    "split": "heldout"
+   },
+   {
+    "subject": "Lippo Group",
+    "query": "Lippo Group",
+    "object": "Jakarta",
+    "split": "heldout"
+   },
+   {
+    "subject": "Venoco",
+    "query": "Venoco",
+    "object": "Denver",
+    "split": "practice"
+   },
+   {
+    "subject": "The Royal Conservatory of Music",
+    "query": "The Royal Conservatory of Music",
+    "object": "Toronto",
+    "split": "heldout"
+   },
+   {
+    "subject": "Aer Arann",
+    "query": "Aer Arann",
+    "object": "Dublin",
+    "split": "practice"
+   },
+   {
+    "subject": "Trussed Concrete Steel Company",
+    "query": "Trussed Concrete Steel Company",
+    "object": "Detroit",
+    "split": "heldout"
+   },
+   {
+    "subject": "Bell TV",
+    "query": "Bell TV",
+    "object": "Montreal",
+    "split": "heldout"
+   },
+   {
+    "subject": "Beykent University",
+    "query": "Beykent University",
+    "object": "Istanbul",
+    "split": "practice"
+   },
+   {
+    "subject": "BBC Radio",
+    "query": "BBC Radio",
+    "object": "London",
+    "split": "practice"
+   },
+   {
+    "subject": "Partners HealthCare",
+    "query": "Partners HealthCare",
+    "object": "Boston",
+    "split": "heldout"
+   },
+   {
+    "subject": "Henry Boot PLC",
+    "query": "Henry Boot PLC",
+    "object": "Sheffield",
+    "split": "heldout"
+   },
+   {
+    "subject": "Institute of Chartered Secretaries and Administrators",
+    "query": "Institute of Chartered Secretaries and Administrators",
+    "object": "London",
+    "split": "heldout"
+   },
+   {
+    "subject": "Caribbean Community Secretariat",
+    "query": "Caribbean Community Secretariat",
+    "object": "Georgetown",
+    "split": "practice"
+   },
+   {
+    "subject": "Overkill Software",
+    "query": "Overkill Software",
+    "object": "Stockholm",
+    "split": "heldout"
+   },
+   {
+    "subject": "TGV Cinemas",
+    "query": "TGV Cinemas",
+    "object": "Malaysia",
+    "split": "practice"
+   },
+   {
+    "subject": "Muse Entertainment",
+    "query": "Muse Entertainment",
+    "object": "Montreal",
+    "split": "heldout"
+   },
+   {
+    "subject": "Stop & Shop",
+    "query": "Stop & Shop",
+    "object": "Quincy",
+    "split": "heldout"
+   },
+   {
+    "subject": "TU Wien",
+    "query": "TU Wien",
+    "object": "Vienna",
+    "split": "heldout"
+   },
+   {
+    "subject": "Popular National Union",
+    "query": "Popular National Union",
+    "object": "Warsaw",
+    "split": "heldout"
+   },
+   {
+    "subject": "Chinese Skating Association",
+    "query": "Chinese Skating Association",
+    "object": "Beijing",
+    "split": "heldout"
+   },
+   {
+    "subject": "Samsung",
+    "query": "Samsung",
+    "object": "Seoul",
+    "split": "heldout"
+   },
+   {
+    "subject": "Strait Shipping",
+    "query": "Strait Shipping",
+    "object": "Wellington",
+    "split": "practice"
+   },
+   {
+    "subject": "Royal Numismatic Society",
+    "query": "Royal Numismatic Society",
+    "object": "London",
+    "split": "practice"
+   },
+   {
+    "subject": "GMR Group",
+    "query": "GMR Group",
+    "object": "Bangalore",
+    "split": "practice"
+   },
+   {
+    "subject": "Roger Dubuis",
+    "query": "Roger Dubuis",
+    "object": "Geneva",
+    "split": "heldout"
+   },
+   {
+    "subject": "Boulton & Paul",
+    "query": "Boulton & Paul",
+    "object": "Norwich",
+    "split": "heldout"
+   },
+   {
+    "subject": "Piramal Enterprises Ltd",
+    "query": "Piramal Enterprises Ltd",
+    "object": "Mumbai",
+    "split": "heldout"
+   },
+   {
+    "subject": "Rundell and Bridge",
+    "query": "Rundell and Bridge",
+    "object": "London",
+    "split": "heldout"
+   },
+   {
+    "subject": "Vijaya Vauhini Studios",
+    "query": "Vijaya Vauhini Studios",
+    "object": "Chennai",
+    "split": "practice"
+   },
+   {
+    "subject": "Packt Publishing Ltd.",
+    "query": "Packt Publishing Ltd.",
+    "object": "Birmingham",
+    "split": "practice"
+   },
+   {
+    "subject": "All India Anna Dravida Munnetra Kazhagam",
+    "query": "All India Anna Dravida Munnetra Kazhagam",
+    "object": "Chennai",
+    "split": "heldout"
+   },
+   {
+    "subject": "Northern & Shell",
+    "query": "Northern & Shell",
+    "object": "London",
+    "split": "heldout"
+   },
+   {
+    "subject": "Power Jets",
+    "query": "Power Jets",
+    "object": "Rugby",
+    "split": "practice"
+   },
+   {
+    "subject": "Seibu Kaihatsu",
+    "query": "Seibu Kaihatsu",
+    "object": "Japan",
+    "split": "practice"
+   },
+   {
+    "subject": "Velocette",
+    "query": "Velocette",
+    "object": "Birmingham",
+    "split": "practice"
+   },
+   {
+    "subject": "Harvard Medical School",
+    "query": "Harvard Medical School",
+    "object": "Boston",
+    "split": "heldout"
+   },
+   {
+    "subject": "PopLlama Records",
+    "query": "PopLlama Records",
+    "object": "Seattle",
+    "split": "heldout"
+   },
+   {
+    "subject": "Tonkam",
+    "query": "Tonkam",
+    "object": "France",
+    "split": "practice"
+   },
+   {
+    "subject": "Republican Left of Catalonia",
+    "query": "Republican Left of Catalonia",
+    "object": "Barcelona",
+    "split": "heldout"
+   },
+   {
+    "subject": "OMERS",
+    "query": "OMERS",
+    "object": "Toronto",
+    "split": "practice"
+   },
+   {
+    "subject": "Combatant Clergy Association",
+    "query": "Combatant Clergy Association",
+    "object": "Tehran",
+    "split": "practice"
+   },
+   {
+    "subject": "Trafigura Beheer B.V.",
+    "query": "Trafigura Beheer B.V.",
+    "object": "Amsterdam",
+    "split": "heldout"
+   },
+   {
+    "subject": "Gray Television",
+    "query": "Gray Television",
+    "object": "Atlanta",
+    "split": "practice"
+   },
+   {
+    "subject": "Seiyu Group",
+    "query": "Seiyu Group",
+    "object": "Tokyo",
+    "split": "heldout"
+   },
+   {
+    "subject": "NTUC FairPrice",
+    "query": "NTUC FairPrice",
+    "object": "Singapore",
+    "split": "heldout"
+   },
+   {
+    "subject": "Ladenburg Thalmann",
+    "query": "Ladenburg Thalmann",
+    "object": "Miami",
+    "split": "heldout"
+   },
+   {
+    "subject": "Kewpee",
+    "query": "Kewpee",
+    "object": "Lima",
+    "split": "heldout"
+   },
+   {
+    "subject": "Hang Seng Bank",
+    "query": "Hang Seng Bank",
+    "object": "Central",
+    "split": "heldout"
+   },
+   {
+    "subject": "Miran Pastourma",
+    "query": "Miran Pastourma",
+    "object": "Athens",
+    "split": "heldout"
+   },
+   {
+    "subject": "Mimar Sinan Fine Arts University",
+    "query": "Mimar Sinan Fine Arts University",
+    "object": "Istanbul",
+    "split": "practice"
+   },
+   {
+    "subject": "Canada West Foundation",
+    "query": "Canada West Foundation",
+    "object": "Calgary",
+    "split": "heldout"
+   },
+   {
+    "subject": "Royal Australian Air Force",
+    "query": "Royal Australian Air Force",
+    "object": "Canberra",
+    "split": "heldout"
+   },
+   {
+    "subject": "Alberta Government Telephones",
+    "query": "Alberta Government Telephones",
+    "object": "Edmonton",
+    "split": "practice"
+   },
+   {
+    "subject": "Delage",
+    "query": "Delage",
+    "object": "Paris",
+    "split": "practice"
+   },
+   {
+    "subject": "FIBA Africa",
+    "query": "FIBA Africa",
+    "object": "Cairo",
+    "split": "heldout"
+   },
+   {
+    "subject": "Nortel",
+    "query": "Nortel",
+    "object": "Toronto",
+    "split": "practice"
+   },
+   {
+    "subject": "ACTIVE Network, LLC",
+    "query": "ACTIVE Network, LLC",
+    "object": "Dallas",
+    "split": "heldout"
+   },
+   {
+    "subject": "Sega Wow",
+    "query": "Sega Wow",
+    "object": "Japan",
+    "split": "practice"
+   },
+   {
+    "subject": "Wien-Film",
+    "query": "Wien-Film",
+    "object": "Vienna",
+    "split": "heldout"
+   },
+   {
+    "subject": "Swordfish Studios",
+    "query": "Swordfish Studios",
+    "object": "Birmingham",
+    "split": "heldout"
+   },
+   {
+    "subject": "Sunrise Party",
+    "query": "Sunrise Party",
+    "object": "Tokyo",
+    "split": "heldout"
+   },
+   {
+    "subject": "Sega Sports R&D",
+    "query": "Sega Sports R&D",
+    "object": "Japan",
+    "split": "practice"
+   },
+   {
+    "subject": "BP",
+    "query": "BP",
+    "object": "London",
+    "split": "heldout"
+   },
+   {
+    "subject": "Chivas Regal",
+    "query": "Chivas Regal",
+    "object": "Aberdeen",
+    "split": "practice"
+   },
+   {
+    "subject": "Common Purpose UK",
+    "query": "Common Purpose UK",
+    "object": "London",
+    "split": "practice"
+   },
+   {
+    "subject": "French Academy of Sciences",
+    "query": "French Academy of Sciences",
+    "object": "Paris",
+    "split": "practice"
+   },
+   {
+    "subject": "Colefax Group",
+    "query": "Colefax Group",
+    "object": "London",
+    "split": "heldout"
+   },
+   {
+    "subject": "Osler, Hoskin & Harcourt",
+    "query": "Osler, Hoskin & Harcourt",
+    "object": "Toronto",
+    "split": "heldout"
+   },
+   {
+    "subject": "Virtue Party",
+    "query": "Virtue Party",
+    "object": "Ankara",
+    "split": "practice"
+   },
+   {
+    "subject": "Heilmann & Littmann",
+    "query": "Heilmann & Littmann",
+    "object": "Berlin",
+    "split": "practice"
+   },
+   {
+    "subject": "TV Magazine",
+    "query": "TV Magazine",
+    "object": "Paris",
+    "split": "practice"
+   },
+   {
+    "subject": "Sun Shipbuilding & Drydock Co.",
+    "query": "Sun Shipbuilding & Drydock Co.",
+    "object": "Philadelphia",
+    "split": "heldout"
+   },
+   {
+    "subject": "Morr Music",
+    "query": "Morr Music",
+    "object": "Berlin",
+    "split": "practice"
+   },
+   {
+    "subject": "Minerva Press",
+    "query": "Minerva Press",
+    "object": "London",
+    "split": "heldout"
+   },
+   {
+    "subject": "Klipfolio Dashboard",
+    "query": "Klipfolio Dashboard",
+    "object": "Ottawa",
+    "split": "practice"
+   },
+   {
+    "subject": "Johnson Publishing Company",
+    "query": "Johnson Publishing Company",
+    "object": "Chicago",
+    "split": "practice"
+   },
+   {
+    "subject": "Mac Guff",
+    "query": "Mac Guff",
+    "object": "Paris",
+    "split": "heldout"
+   },
+   {
+    "subject": "Bank Polska Kasa Opieki",
+    "query": "Bank Polska Kasa Opieki",
+    "object": "Warsaw",
+    "split": "heldout"
+   },
+   {
+    "subject": "International Tea Co. Stores",
+    "query": "International Tea Co. Stores",
+    "object": "London",
+    "split": "heldout"
+   },
+   {
+    "subject": "Fat Cat Records",
+    "query": "Fat Cat Records",
+    "object": "Brighton",
+    "split": "heldout"
+   },
+   {
+    "subject": "Optomen",
+    "query": "Optomen",
+    "object": "London",
+    "split": "heldout"
+   },
+   {
+    "subject": "Clover Studio",
+    "query": "Clover Studio",
+    "object": "Japan",
+    "split": "heldout"
+   },
+   {
+    "subject": "Spendrups",
+    "query": "Spendrups",
+    "object": "Sweden",
+    "split": "heldout"
+   },
+   {
+    "subject": "Polydor Records",
+    "query": "Polydor Records",
+    "object": "London",
+    "split": "practice"
+   },
+   {
+    "subject": "Stronach Group",
+    "query": "Stronach Group",
+    "object": "Aurora",
+    "split": "heldout"
+   },
+   {
+    "subject": "Associated British Foods",
+    "query": "Associated British Foods",
+    "object": "London",
+    "split": "practice"
+   },
+   {
+    "subject": "DFDS",
+    "query": "DFDS",
+    "object": "Copenhagen",
+    "split": "heldout"
+   },
+   {
+    "subject": "Northlands",
+    "query": "Northlands",
+    "object": "Edmonton",
+    "split": "practice"
+   },
+   {
+    "subject": "Progressive Conservative Association of Alberta",
+    "query": "Progressive Conservative Association of Alberta",
+    "object": "Edmonton",
+    "split": "heldout"
+   },
+   {
+    "subject": "Epitome Pictures",
+    "query": "Epitome Pictures",
+    "object": "Toronto",
+    "split": "practice"
+   },
+   {
+    "subject": "Dresdner SC",
+    "query": "Dresdner SC",
+    "object": "Dresden",
+    "split": "heldout"
+   },
+   {
+    "subject": "Tamarrod Movement",
+    "query": "Tamarrod Movement",
+    "object": "Egypt",
+    "split": "practice"
+   },
+   {
+    "subject": "Videocon",
+    "query": "Videocon",
+    "object": "Mumbai",
+    "split": "practice"
+   },
+   {
+    "subject": "Burnham and Root",
+    "query": "Burnham and Root",
+    "object": "Chicago",
+    "split": "practice"
+   },
+   {
+    "subject": "Telfort",
+    "query": "Telfort",
+    "object": "Netherlands",
+    "split": "practice"
+   },
+   {
+    "subject": "The Imaginarium Studios",
+    "query": "The Imaginarium Studios",
+    "object": "London",
+    "split": "practice"
+   },
+   {
+    "subject": "David McKay Publications",
+    "query": "David McKay Publications",
+    "object": "Philadelphia",
+    "split": "heldout"
+   },
+   {
+    "subject": "Vanderbilt University",
+    "query": "Vanderbilt University",
+    "object": "Nashville",
+    "split": "practice"
+   },
+   {
+    "subject": "Crawford Composites",
+    "query": "Crawford Composites",
+    "object": "Denver",
+    "split": "heldout"
+   },
+   {
+    "subject": "Bisexual Resource Center",
+    "query": "Bisexual Resource Center",
+    "object": "Boston",
+    "split": "heldout"
+   },
+   {
+    "subject": "WWE",
+    "query": "WWE",
+    "object": "Stamford",
+    "split": "heldout"
+   },
+   {
+    "subject": "Packard",
+    "query": "Packard",
+    "object": "Detroit",
+    "split": "heldout"
+   },
+   {
+    "subject": "Zillow",
+    "query": "Zillow",
+    "object": "Seattle",
+    "split": "practice"
+   },
+   {
+    "subject": "Anadol",
+    "query": "Anadol",
+    "object": "Istanbul",
+    "split": "heldout"
+   },
+   {
+    "subject": "AIK Fotboll",
+    "query": "AIK Fotboll",
+    "object": "Stockholm",
+    "split": "practice"
+   },
+   {
+    "subject": "Pennzoil",
+    "query": "Pennzoil",
+    "object": "Houston",
+    "split": "heldout"
+   },
+   {
+    "subject": "Sabrang Communications",
+    "query": "Sabrang Communications",
+    "object": "Mumbai",
+    "split": "heldout"
+   },
+   {
+    "subject": "Midvale Steel",
+    "query": "Midvale Steel",
+    "object": "Philadelphia",
+    "split": "heldout"
+   },
+   {
+    "subject": "SK Group",
+    "query": "SK Group",
+    "object": "Seoul",
+    "split": "heldout"
+   },
+   {
+    "subject": "World Trade Organization",
+    "query": "World Trade Organization",
+    "object": "Geneva",
+    "split": "heldout"
+   },
+   {
+    "subject": "tronc, Inc.",
+    "query": "tronc, Inc.",
+    "object": "Chicago",
+    "split": "practice"
+   },
+   {
+    "subject": "Transarc",
+    "query": "Transarc",
+    "object": "Pittsburgh",
+    "split": "practice"
+   },
+   {
+    "subject": "Ipsos MORI",
+    "query": "Ipsos MORI",
+    "object": "London",
+    "split": "practice"
+   },
+   {
+    "subject": "Diabetes UK",
+    "query": "Diabetes UK",
+    "object": "London",
+    "split": "heldout"
+   },
+   {
+    "subject": "Co-operative College",
+    "query": "Co-operative College",
+    "object": "Manchester",
+    "split": "heldout"
+   },
+   {
+    "subject": "Wiener AC",
+    "query": "Wiener AC",
+    "object": "Vienna",
+    "split": "practice"
+   },
+   {
+    "subject": "Socimi",
+    "query": "Socimi",
+    "object": "Italy",
+    "split": "heldout"
+   },
+   {
+    "subject": "Brentford F.C.",
+    "query": "Brentford F.C.",
+    "object": "London",
+    "split": "practice"
+   },
+   {
+    "subject": "Ross Stores",
+    "query": "Ross Stores",
+    "object": "Dublin",
+    "split": "heldout"
+   },
+   {
+    "subject": "CPP Investment Board",
+    "query": "CPP Investment Board",
+    "object": "Toronto",
+    "split": "heldout"
+   }
+  ]
+ },
+ "product_by_company": {
+  "templates": [
+   "{} was created by",
+   "{} is a product of",
+   "Q: Which company makes {}?\nA:"
+  ],
+  "insert_rel": "maker",
+  "facts": [
+   {
+    "subject": "iTunes Remote",
+    "query": "iTunes Remote",
+    "object": "Apple",
+    "split": "practice"
+   },
+   {
+    "subject": "Hwasong-5",
+    "query": "Hwasong-5",
+    "object": "Iran",
+    "split": "heldout"
+   },
+   {
+    "subject": "MSX BASIC",
+    "query": "MSX BASIC",
+    "object": "Microsoft",
+    "split": "practice"
+   },
+   {
+    "subject": "PowerFlite",
+    "query": "PowerFlite",
+    "object": "Chrysler",
+    "split": "practice"
+   },
+   {
+    "subject": "Sandy Bridge",
+    "query": "Sandy Bridge",
+    "object": "Intel",
+    "split": "practice"
+   },
+   {
+    "subject": "Andrew File System",
+    "query": "Andrew File System",
+    "object": "IBM",
+    "split": "heldout"
+   },
+   {
+    "subject": "Xbox 360",
+    "query": "Xbox 360",
+    "object": "Microsoft",
+    "split": "practice"
+   },
+   {
+    "subject": "ActiveSync",
+    "query": "ActiveSync",
+    "object": "Microsoft",
+    "split": "heldout"
+   },
+   {
+    "subject": "iBeacon",
+    "query": "iBeacon",
+    "object": "Apple",
+    "split": "heldout"
+   },
+   {
+    "subject": "TorqueFlite",
+    "query": "TorqueFlite",
+    "object": "Chrysler",
+    "split": "heldout"
+   },
+   {
+    "subject": "Report Program Generator",
+    "query": "Report Program Generator",
+    "object": "IBM",
+    "split": "heldout"
+   },
+   {
+    "subject": "Final Cut Studio",
+    "query": "Final Cut Studio",
+    "object": "Apple",
+    "split": "practice"
+   },
+   {
+    "subject": "SPSS Modeler",
+    "query": "SPSS Modeler",
+    "object": "IBM",
+    "split": "practice"
+   },
+   {
+    "subject": "Windows Server 2003",
+    "query": "Windows Server 2003",
+    "object": "Microsoft",
+    "split": "practice"
+   },
+   {
+    "subject": "Game Boy Advance",
+    "query": "Game Boy Advance",
+    "object": "Nintendo",
+    "split": "heldout"
+   },
+   {
+    "subject": "Sonic Drift",
+    "query": "Sonic Drift",
+    "object": "Sega",
+    "split": "heldout"
+   },
+   {
+    "subject": "Xbox One",
+    "query": "Xbox One",
+    "object": "Microsoft",
+    "split": "heldout"
+   },
+   {
+    "subject": "Windows Embedded Automotive",
+    "query": "Windows Embedded Automotive",
+    "object": "Microsoft",
+    "split": "heldout"
+   },
+   {
+    "subject": "AMR 33",
+    "query": "AMR 33",
+    "object": "Renault",
+    "split": "heldout"
+   },
+   {
+    "subject": "SteadyShot",
+    "query": "SteadyShot",
+    "object": "Sony",
+    "split": "practice"
+   },
+   {
+    "subject": "Windows Embedded Compact",
+    "query": "Windows Embedded Compact",
+    "object": "Microsoft",
+    "split": "heldout"
+   },
+   {
+    "subject": "Small Web Format",
+    "query": "Small Web Format",
+    "object": "Adobe",
+    "split": "heldout"
+   },
+   {
+    "subject": "Pilotwings 64",
+    "query": "Pilotwings 64",
+    "object": "Nintendo",
+    "split": "heldout"
+   },
+   {
+    "subject": "application bundle",
+    "query": "application bundle",
+    "object": "Apple",
+    "split": "heldout"
+   },
+   {
+    "subject": "Audio Video Interleave, version 1.0",
+    "query": "Audio Video Interleave, version 1.0",
+    "object": "Microsoft",
+    "split": "practice"
+   },
+   {
+    "subject": "Windows Aero",
+    "query": "Windows Aero",
+    "object": "Microsoft",
+    "split": "practice"
+   },
+   {
+    "subject": "OpenAFS",
+    "query": "OpenAFS",
+    "object": "IBM",
+    "split": "practice"
+   },
+   {
+    "subject": "The Ocean Hunter",
+    "query": "The Ocean Hunter",
+    "object": "Sega",
+    "split": "heldout"
+   },
+   {
+    "subject": "AMC 35",
+    "query": "AMC 35",
+    "object": "Renault",
+    "split": "heldout"
+   },
+   {
+    "subject": "Mac OS 8",
+    "query": "Mac OS 8",
+    "object": "Apple",
+    "split": "heldout"
+   },
+   {
+    "subject": "XEDIT",
+    "query": "XEDIT",
+    "object": "IBM",
+    "split": "heldout"
+   },
+   {
+    "subject": "Chromecast",
+    "query": "Chromecast",
+    "object": "Google",
+    "split": "practice"
+   },
+   {
+    "subject": "iPod Mini",
+    "query": "iPod Mini",
+    "object": "Apple",
+    "split": "heldout"
+   },
+   {
+    "subject": "Lumia series",
+    "query": "Lumia series",
+    "object": "Microsoft",
+    "split": "heldout"
+   },
+   {
+    "subject": "Zaxxon",
+    "query": "Zaxxon",
+    "object": "Sega",
+    "split": "practice"
+   },
+   {
+    "subject": "Windows Live Messenger",
+    "query": "Windows Live Messenger",
+    "object": "Microsoft",
+    "split": "practice"
+   },
+   {
+    "subject": "Nasr-1",
+    "query": "Nasr-1",
+    "object": "Iran",
+    "split": "heldout"
+   },
+   {
+    "subject": "Glyph Bitmap Distribution Format",
+    "query": "Glyph Bitmap Distribution Format",
+    "object": "Adobe",
+    "split": "heldout"
+   },
+   {
+    "subject": "Jeep Wrangler",
+    "query": "Jeep Wrangler",
+    "object": "Chrysler",
+    "split": "practice"
+   },
+   {
+    "subject": "Acura CL",
+    "query": "Acura CL",
+    "object": "Honda",
+    "split": "practice"
+   },
+   {
+    "subject": "Acura TL",
+    "query": "Acura TL",
+    "object": "Honda",
+    "split": "heldout"
+   },
+   {
+    "subject": "Gain Ground",
+    "query": "Gain Ground",
+    "object": "Sega",
+    "split": "practice"
+   },
+   {
+    "subject": "XDCAM",
+    "query": "XDCAM",
+    "object": "Sony",
+    "split": "practice"
+   },
+   {
+    "subject": "Alfa Romeo SZ",
+    "query": "Alfa Romeo SZ",
+    "object": "Fiat",
+    "split": "practice"
+   },
+   {
+    "subject": "Test Drive Le Mans",
+    "query": "Test Drive Le Mans",
+    "object": "Atari",
+    "split": "heldout"
+   },
+   {
+    "subject": "AMR 35",
+    "query": "AMR 35",
+    "object": "Renault",
+    "split": "heldout"
+   },
+   {
+    "subject": "IA-64",
+    "query": "IA-64",
+    "object": "Intel",
+    "split": "heldout"
+   },
+   {
+    "subject": "iPad Mini 3",
+    "query": "iPad Mini 3",
+    "object": "Apple",
+    "split": "heldout"
+   },
+   {
+    "subject": "CineAlta",
+    "query": "CineAlta",
+    "object": "Sony",
+    "split": "heldout"
+   },
+   {
+    "subject": "GW-BASIC",
+    "query": "GW-BASIC",
+    "object": "Microsoft",
+    "split": "practice"
+   },
+   {
+    "subject": "Open XML Paper Specification",
+    "query": "Open XML Paper Specification",
+    "object": "Microsoft",
+    "split": "heldout"
+   },
+   {
+    "subject": "Fonz",
+    "query": "Fonz",
+    "object": "Sega",
+    "split": "heldout"
+   },
+   {
+    "subject": "Lancia Thema",
+    "query": "Lancia Thema",
+    "object": "Fiat",
+    "split": "heldout"
+   },
+   {
+    "subject": "Event Viewer",
+    "query": "Event Viewer",
+    "object": "Microsoft",
+    "split": "heldout"
+   },
+   {
+    "subject": "Final Fantasy Legend II",
+    "query": "Final Fantasy Legend II",
+    "object": "Square",
+    "split": "practice"
+   },
+   {
+    "subject": "Robocopy",
+    "query": "Robocopy",
+    "object": "Microsoft",
+    "split": "heldout"
+   },
+   {
+    "subject": "App Inventor for Android",
+    "query": "App Inventor for Android",
+    "object": "Google",
+    "split": "practice"
+   },
+   {
+    "subject": "Donkey Kong",
+    "query": "Donkey Kong",
+    "object": "Nintendo",
+    "split": "heldout"
+   },
+   {
+    "subject": "Resource Access Control Facility",
+    "query": "Resource Access Control Facility",
+    "object": "IBM",
+    "split": "practice"
+   },
+   {
+    "subject": "Bionz",
+    "query": "Bionz",
+    "object": "Sony",
+    "split": "heldout"
+   },
+   {
+    "subject": "iOS 8",
+    "query": "iOS 8",
+    "object": "Apple",
+    "split": "heldout"
+   },
+   {
+    "subject": "iChat",
+    "query": "iChat",
+    "object": "Apple",
+    "split": "heldout"
+   },
+   {
+    "subject": "DeltaWing",
+    "query": "DeltaWing",
+    "object": "Nissan",
+    "split": "practice"
+   },
+   {
+    "subject": "Picasa",
+    "query": "Picasa",
+    "object": "Google",
+    "split": "heldout"
+   },
+   {
+    "subject": "Alfa Romeo Montreal",
+    "query": "Alfa Romeo Montreal",
+    "object": "Fiat",
+    "split": "heldout"
+   },
+   {
+    "subject": "Silvermont",
+    "query": "Silvermont",
+    "object": "Intel",
+    "split": "heldout"
+   },
+   {
+    "subject": "iPhone 3GS",
+    "query": "iPhone 3GS",
+    "object": "Apple",
+    "split": "heldout"
+   },
+   {
+    "subject": "Kenmore Appliances",
+    "query": "Kenmore Appliances",
+    "object": "Sears",
+    "split": "practice"
+   },
+   {
+    "subject": "Acura ZDX",
+    "query": "Acura ZDX",
+    "object": "Honda",
+    "split": "practice"
+   },
+   {
+    "subject": "GarageBand",
+    "query": "GarageBand",
+    "object": "Apple",
+    "split": "heldout"
+   },
+   {
+    "subject": "MS-DOS",
+    "query": "MS-DOS",
+    "object": "Microsoft",
+    "split": "heldout"
+   },
+   {
+    "subject": "Isetta",
+    "query": "Isetta",
+    "object": "BMW",
+    "split": "practice"
+   },
+   {
+    "subject": "MacBook Air",
+    "query": "MacBook Air",
+    "object": "Apple",
+    "split": "practice"
+   },
+   {
+    "subject": "iISO flash shoe",
+    "query": "iISO flash shoe",
+    "object": "Sony",
+    "split": "heldout"
+   },
+   {
+    "subject": "iPad",
+    "query": "iPad",
+    "object": "Apple",
+    "split": "practice"
+   },
+   {
+    "subject": "Statistical Package for the Social Sciences",
+    "query": "Statistical Package for the Social Sciences",
+    "object": "IBM",
+    "split": "practice"
+   },
+   {
+    "subject": "Windows Phone 8",
+    "query": "Windows Phone 8",
+    "object": "Microsoft",
+    "split": "heldout"
+   },
+   {
+    "subject": "Alpine A108",
+    "query": "Alpine A108",
+    "object": "Renault",
+    "split": "practice"
+   },
+   {
+    "subject": "Color TV-Game",
+    "query": "Color TV-Game",
+    "object": "Nintendo",
+    "split": "heldout"
+   },
+   {
+    "subject": "Windows Installer",
+    "query": "Windows Installer",
+    "object": "Microsoft",
+    "split": "practice"
+   },
+   {
+    "subject": "Windows NT",
+    "query": "Windows NT",
+    "object": "Microsoft",
+    "split": "practice"
+   },
+   {
+    "subject": "Virtual Console",
+    "query": "Virtual Console",
+    "object": "Nintendo",
+    "split": "practice"
+   },
+   {
+    "subject": "Uniform Type Identifier",
+    "query": "Uniform Type Identifier",
+    "object": "Apple",
+    "split": "heldout"
+   },
+   {
+    "subject": "AGM-69 SRAM",
+    "query": "AGM-69 SRAM",
+    "object": "Boeing",
+    "split": "practice"
+   },
+   {
+    "subject": "iTunes Radio",
+    "query": "iTunes Radio",
+    "object": "Apple",
+    "split": "practice"
+   },
+   {
+    "subject": "NetBurst",
+    "query": "NetBurst",
+    "object": "Intel",
+    "split": "heldout"
+   },
+   {
+    "subject": "Alfa Romeo MiTo",
+    "query": "Alfa Romeo MiTo",
+    "object": "Fiat",
+    "split": "heldout"
+   },
+   {
+    "subject": "Windows Phone 8.1",
+    "query": "Windows Phone 8.1",
+    "object": "Microsoft",
+    "split": "heldout"
+   },
+   {
+    "subject": "Infiniti QX",
+    "query": "Infiniti QX",
+    "object": "Nissan",
+    "split": "heldout"
+   },
+   {
+    "subject": "Windows 95",
+    "query": "Windows 95",
+    "object": "Microsoft",
+    "split": "practice"
+   },
+   {
+    "subject": "Yakuza 2",
+    "query": "Yakuza 2",
+    "object": "Sega",
+    "split": "heldout"
+   },
+   {
+    "subject": "iPhone 5",
+    "query": "iPhone 5",
+    "object": "Apple",
+    "split": "heldout"
+   },
+   {
+    "subject": "HFS Plus",
+    "query": "HFS Plus",
+    "object": "Apple",
+    "split": "heldout"
+   },
+   {
+    "subject": "Mac OS X Snow Leopard",
+    "query": "Mac OS X Snow Leopard",
+    "object": "Apple",
+    "split": "heldout"
+   },
+   {
+    "subject": "Internet Explorer 11",
+    "query": "Internet Explorer 11",
+    "object": "Microsoft",
+    "split": "practice"
+   },
+   {
+    "subject": "Journaled File System",
+    "query": "Journaled File System",
+    "object": "IBM",
+    "split": "practice"
+   },
+   {
+    "subject": "Mario franchise",
+    "query": "Mario franchise",
+    "object": "Nintendo",
+    "split": "heldout"
+   },
+   {
+    "subject": "Windows Easy Transfer",
+    "query": "Windows Easy Transfer",
+    "object": "Microsoft",
+    "split": "heldout"
+   },
+   {
+    "subject": "Scion tC",
+    "query": "Scion tC",
+    "object": "Toyota",
+    "split": "heldout"
+   },
+   {
+    "subject": "Windows 2.1x",
+    "query": "Windows 2.1x",
+    "object": "Microsoft",
+    "split": "heldout"
+   },
+   {
+    "subject": "Clang",
+    "query": "Clang",
+    "object": "Apple",
+    "split": "heldout"
+   },
+   {
+    "subject": "ThinkPad",
+    "query": "ThinkPad",
+    "object": "IBM",
+    "split": "heldout"
+   },
+   {
+    "subject": "iOS",
+    "query": "iOS",
+    "object": "Apple",
+    "split": "practice"
+   },
+   {
+    "subject": "Windows Media Player",
+    "query": "Windows Media Player",
+    "object": "Microsoft",
+    "split": "practice"
+   },
+   {
+    "subject": "Alex Kidd",
+    "query": "Alex Kidd",
+    "object": "Sega",
+    "split": "heldout"
+   },
+   {
+    "subject": "Quick Look",
+    "query": "Quick Look",
+    "object": "Apple",
+    "split": "heldout"
+   },
+   {
+    "subject": "Active Server Pages",
+    "query": "Active Server Pages",
+    "object": "Microsoft",
+    "split": "heldout"
+   },
+   {
+    "subject": "X11.app",
+    "query": "X11.app",
+    "object": "Apple",
+    "split": "heldout"
+   },
+   {
+    "subject": "Zero configuration networking",
+    "query": "Zero configuration networking",
+    "object": "Apple",
+    "split": "heldout"
+   },
+   {
+    "subject": "iPhone",
+    "query": "iPhone",
+    "object": "Apple",
+    "split": "heldout"
+   },
+   {
+    "subject": "Photo Booth",
+    "query": "Photo Booth",
+    "object": "Apple",
+    "split": "practice"
+   },
+   {
+    "subject": "Rolls-Royce Phantom",
+    "query": "Rolls-Royce Phantom",
+    "object": "BMW",
+    "split": "heldout"
+   },
+   {
+    "subject": "Time Sharing Option",
+    "query": "Time Sharing Option",
+    "object": "IBM",
+    "split": "practice"
+   },
+   {
+    "subject": "Pratt & Miller",
+    "query": "Pratt & Miller",
+    "object": "Chevrolet",
+    "split": "practice"
+   },
+   {
+    "subject": "Synchronized Accessible Media Interchange",
+    "query": "Synchronized Accessible Media Interchange",
+    "object": "Microsoft",
+    "split": "practice"
+   },
+   {
+    "subject": "ColorSync",
+    "query": "ColorSync",
+    "object": "Apple",
+    "split": "heldout"
+   },
+   {
+    "subject": "Lancia Aprilia",
+    "query": "Lancia Aprilia",
+    "object": "Fiat",
+    "split": "heldout"
+   },
+   {
+    "subject": "Mac OS 9",
+    "query": "Mac OS 9",
+    "object": "Apple",
+    "split": "heldout"
+   },
+   {
+    "subject": "Alfa Romeo 75",
+    "query": "Alfa Romeo 75",
+    "object": "Fiat",
+    "split": "heldout"
+   },
+   {
+    "subject": "HyperTalk",
+    "query": "HyperTalk",
+    "object": "Apple",
+    "split": "heldout"
+   },
+   {
+    "subject": "Acura ILX",
+    "query": "Acura ILX",
+    "object": "Honda",
+    "split": "practice"
+   },
+   {
+    "subject": "Windows Mobile",
+    "query": "Windows Mobile",
+    "object": "Microsoft",
+    "split": "practice"
+   },
+   {
+    "subject": "Windows 2000",
+    "query": "Windows 2000",
+    "object": "Microsoft",
+    "split": "practice"
+   },
+   {
+    "subject": "Game Boy Micro",
+    "query": "Game Boy Micro",
+    "object": "Nintendo",
+    "split": "heldout"
+   },
+   {
+    "subject": "Outlook Express",
+    "query": "Outlook Express",
+    "object": "Microsoft",
+    "split": "heldout"
+   },
+   {
+    "subject": "Xbox",
+    "query": "Xbox",
+    "object": "Microsoft",
+    "split": "heldout"
+   },
+   {
+    "subject": "Family Computer Disk System",
+    "query": "Family Computer Disk System",
+    "object": "Nintendo",
+    "split": "practice"
+   },
+   {
+    "subject": "Infiniti Q45",
+    "query": "Infiniti Q45",
+    "object": "Nissan",
+    "split": "heldout"
+   },
+   {
+    "subject": "StyleWriter",
+    "query": "StyleWriter",
+    "object": "Apple",
+    "split": "heldout"
+   },
+   {
+    "subject": "Process Explorer",
+    "query": "Process Explorer",
+    "object": "Microsoft",
+    "split": "practice"
+   },
+   {
+    "subject": "Yoshi's Universal Gravitation",
+    "query": "Yoshi's Universal Gravitation",
+    "object": "Nintendo",
+    "split": "heldout"
+   },
+   {
+    "subject": "Alfa Romeo 6C",
+    "query": "Alfa Romeo 6C",
+    "object": "Fiat",
+    "split": "heldout"
+   },
+   {
+    "subject": "WriteNow",
+    "query": "WriteNow",
+    "object": "Apple",
+    "split": "practice"
+   },
+   {
+    "subject": "Core 2",
+    "query": "Core 2",
+    "object": "Intel",
+    "split": "heldout"
+   },
+   {
+    "subject": "PGM-19 Jupiter",
+    "query": "PGM-19 Jupiter",
+    "object": "Chrysler",
+    "split": "heldout"
+   },
+   {
+    "subject": "Windows Mixed Reality",
+    "query": "Windows Mixed Reality",
+    "object": "Microsoft",
+    "split": "heldout"
+   },
+   {
+    "subject": "iPad 3",
+    "query": "iPad 3",
+    "object": "Apple",
+    "split": "heldout"
+   },
+   {
+    "subject": "PostScript",
+    "query": "PostScript",
+    "object": "Adobe",
+    "split": "heldout"
+   },
+   {
+    "subject": "Chromebook Pixel",
+    "query": "Chromebook Pixel",
+    "object": "Google",
+    "split": "heldout"
+   },
+   {
+    "subject": "Windows NT 3.1",
+    "query": "Windows NT 3.1",
+    "object": "Microsoft",
+    "split": "heldout"
+   },
+   {
+    "subject": "sRGB",
+    "query": "sRGB",
+    "object": "Microsoft",
+    "split": "practice"
+   },
+   {
+    "subject": "SNES-CD",
+    "query": "SNES-CD",
+    "object": "Nintendo",
+    "split": "heldout"
+   },
+   {
+    "subject": "Model M keyboard",
+    "query": "Model M keyboard",
+    "object": "IBM",
+    "split": "heldout"
+   },
+   {
+    "subject": "Internet Explorer 5",
+    "query": "Internet Explorer 5",
+    "object": "Microsoft",
+    "split": "heldout"
+   },
+   {
+    "subject": "iPod Classic",
+    "query": "iPod Classic",
+    "object": "Apple",
+    "split": "practice"
+   },
+   {
+    "subject": "Windows 8.1",
+    "query": "Windows 8.1",
+    "object": "Microsoft",
+    "split": "heldout"
+   },
+   {
+    "subject": "LGM-30 Minuteman",
+    "query": "LGM-30 Minuteman",
+    "object": "Boeing",
+    "split": "heldout"
+   },
+   {
+    "subject": "Wii U system software",
+    "query": "Wii U system software",
+    "object": "Nintendo",
+    "split": "heldout"
+   },
+   {
+    "subject": "Logic Studio",
+    "query": "Logic Studio",
+    "object": "Apple",
+    "split": "heldout"
+   },
+   {
+    "subject": "Applesoft BASIC",
+    "query": "Applesoft BASIC",
+    "object": "Microsoft",
+    "split": "heldout"
+   },
+   {
+    "subject": "Final Fantasy",
+    "query": "Final Fantasy",
+    "object": "Square",
+    "split": "practice"
+   },
+   {
+    "subject": "Acura TSX",
+    "query": "Acura TSX",
+    "object": "Honda",
+    "split": "practice"
+   },
+   {
+    "subject": "Tetris DS",
+    "query": "Tetris DS",
+    "object": "Nintendo",
+    "split": "heldout"
+   },
+   {
+    "subject": "Acura RL",
+    "query": "Acura RL",
+    "object": "Honda",
+    "split": "heldout"
+   },
+   {
+    "subject": "Dacia Sandero",
+    "query": "Dacia Sandero",
+    "object": "Renault",
+    "split": "practice"
+   },
+   {
+    "subject": "iPod",
+    "query": "iPod",
+    "object": "Apple",
+    "split": "practice"
+   },
+   {
+    "subject": "Windows Server 2008",
+    "query": "Windows Server 2008",
+    "object": "Microsoft",
+    "split": "practice"
+   },
+   {
+    "subject": "Android Auto",
+    "query": "Android Auto",
+    "object": "Google",
+    "split": "heldout"
+   },
+   {
+    "subject": "Super Audio CD",
+    "query": "Super Audio CD",
+    "object": "Sony",
+    "split": "heldout"
+   },
+   {
+    "subject": "Internet Information Services",
+    "query": "Internet Information Services",
+    "object": "Microsoft",
+    "split": "heldout"
+   },
+   {
+    "subject": "Windows Phone Store",
+    "query": "Windows Phone Store",
+    "object": "Microsoft",
+    "split": "practice"
+   },
+   {
+    "subject": "Astron Belt",
+    "query": "Astron Belt",
+    "object": "Sega",
+    "split": "practice"
+   },
+   {
+    "subject": "LGA 775",
+    "query": "LGA 775",
+    "object": "Intel",
+    "split": "practice"
+   },
+   {
+    "subject": "Windows Messaging",
+    "query": "Windows Messaging",
+    "object": "Microsoft",
+    "split": "heldout"
+   },
+   {
+    "subject": "Golden Axe",
+    "query": "Golden Axe",
+    "object": "Sega",
+    "split": "heldout"
+   },
+   {
+    "subject": "Advanced Systems Format",
+    "query": "Advanced Systems Format",
+    "object": "Microsoft",
+    "split": "heldout"
+   },
+   {
+    "subject": "Lancia Lybra",
+    "query": "Lancia Lybra",
+    "object": "Fiat",
+    "split": "practice"
+   },
+   {
+    "subject": "PowerShell",
+    "query": "PowerShell",
+    "object": "Microsoft",
+    "split": "practice"
+   },
+   {
+    "subject": "iPod Touch",
+    "query": "iPod Touch",
+    "object": "Apple",
+    "split": "practice"
+   },
+   {
+    "subject": "Visual Basic Script",
+    "query": "Visual Basic Script",
+    "object": "Microsoft",
+    "split": "heldout"
+   },
+   {
+    "subject": "Final Fantasy X",
+    "query": "Final Fantasy X",
+    "object": "Square",
+    "split": "practice"
+   },
+   {
+    "subject": "Rich Text Format",
+    "query": "Rich Text Format",
+    "object": "Microsoft",
+    "split": "practice"
+   },
+   {
+    "subject": "Pentium III",
+    "query": "Pentium III",
+    "object": "Intel",
+    "split": "heldout"
+   },
+   {
+    "subject": "CICS",
+    "query": "CICS",
+    "object": "IBM",
+    "split": "heldout"
+   },
+   {
+    "subject": "Final Fantasy III",
+    "query": "Final Fantasy III",
+    "object": "Square",
+    "split": "heldout"
+   },
+   {
+    "subject": ".NET Framework",
+    "query": ".NET Framework",
+    "object": "Microsoft",
+    "split": "heldout"
+   },
+   {
+    "subject": "Open Packaging Conventions",
+    "query": "Open Packaging Conventions",
+    "object": "Microsoft",
+    "split": "practice"
+   },
+   {
+    "subject": "Attached Support Processor",
+    "query": "Attached Support Processor",
+    "object": "IBM",
+    "split": "heldout"
+   },
+   {
+    "subject": "Windows Media Encoder",
+    "query": "Windows Media Encoder",
+    "object": "Microsoft",
+    "split": "practice"
+   },
+   {
+    "subject": "Schema.org",
+    "query": "Schema.org",
+    "object": "Google",
+    "split": "heldout"
+   },
+   {
+    "subject": "Xcode",
+    "query": "Xcode",
+    "object": "Apple",
+    "split": "practice"
+   },
+   {
+    "subject": "Xenix",
+    "query": "Xenix",
+    "object": "Microsoft",
+    "split": "heldout"
+   },
+   {
+    "subject": "Windows Internet Explorer 9",
+    "query": "Windows Internet Explorer 9",
+    "object": "Microsoft",
+    "split": "practice"
+   },
+   {
+    "subject": "Tamarin",
+    "query": "Tamarin",
+    "object": "Adobe",
+    "split": "heldout"
+   },
+   {
+    "subject": "Itanium",
+    "query": "Itanium",
+    "object": "Intel",
+    "split": "heldout"
+   },
+   {
+    "subject": "Office Open XML",
+    "query": "Office Open XML",
+    "object": "Microsoft",
+    "split": "heldout"
+   },
+   {
+    "subject": "Symbian",
+    "query": "Symbian",
+    "object": "Nokia",
+    "split": "heldout"
+   },
+   {
+    "subject": "System Controller Hub",
+    "query": "System Controller Hub",
+    "object": "Intel",
+    "split": "heldout"
+   },
+   {
+    "subject": "Windows RT",
+    "query": "Windows RT",
+    "object": "Microsoft",
+    "split": "practice"
+   },
+   {
+    "subject": "Pentium II",
+    "query": "Pentium II",
+    "object": "Intel",
+    "split": "heldout"
+   },
+   {
+    "subject": "Dacia Duster",
+    "query": "Dacia Duster",
+    "object": "Renault",
+    "split": "heldout"
+   },
+   {
+    "subject": "Safari",
+    "query": "Safari",
+    "object": "Apple",
+    "split": "practice"
+   },
+   {
+    "subject": "RC-135",
+    "query": "RC-135",
+    "object": "Boeing",
+    "split": "practice"
+   },
+   {
+    "subject": "Super Monaco GP",
+    "query": "Super Monaco GP",
+    "object": "Sega",
+    "split": "practice"
+   },
+   {
+    "subject": "OS X Mountain Lion",
+    "query": "OS X Mountain Lion",
+    "object": "Apple",
+    "split": "heldout"
+   },
+   {
+    "subject": "Windows Internet Explorer 7",
+    "query": "Windows Internet Explorer 7",
+    "object": "Microsoft",
+    "split": "heldout"
+   },
+   {
+    "subject": "Exmor",
+    "query": "Exmor",
+    "object": "Sony",
+    "split": "practice"
+   },
+   {
+    "subject": "Internet Explorer",
+    "query": "Internet Explorer",
+    "object": "Microsoft",
+    "split": "practice"
+   },
+   {
+    "subject": "The Revenge of Shinobi",
+    "query": "The Revenge of Shinobi",
+    "object": "Sega",
+    "split": "practice"
+   },
+   {
+    "subject": "IntelliPoint",
+    "query": "IntelliPoint",
+    "object": "Microsoft",
+    "split": "heldout"
+   }
+  ]
+ },
+ "capitals": {
+  "templates": [
+   "The capital of {} is",
+   "{}'s capital city is",
+   "Q: What is the capital of {}?\nA:"
+  ],
+  "insert_rel": "capital",
+  "facts": [
+   {
+    "subject": "Acre",
+    "query": "the Brazilian state of Acre",
+    "object": "Rio Branco",
+    "split": "practice"
+   },
+   {
+    "subject": "Alagoas",
+    "query": "the Brazilian state of Alagoas",
+    "object": "Maceió",
+    "split": "practice"
+   },
+   {
+    "subject": "Amapá",
+    "query": "the Brazilian state of Amapá",
+    "object": "Macapá",
+    "split": "heldout"
+   },
+   {
+    "subject": "Amazonas",
+    "query": "the Brazilian state of Amazonas",
+    "object": "Manaus",
+    "split": "heldout"
+   },
+   {
+    "subject": "Bahia",
+    "query": "the Brazilian state of Bahia",
+    "object": "Salvador",
+    "split": "practice"
+   },
+   {
+    "subject": "Ceará",
+    "query": "the Brazilian state of Ceará",
+    "object": "Fortaleza",
+    "split": "practice"
+   },
+   {
+    "subject": "Espírito Santo",
+    "query": "the Brazilian state of Espírito Santo",
+    "object": "Vitória",
+    "split": "heldout"
+   },
+   {
+    "subject": "Goiás",
+    "query": "the Brazilian state of Goiás",
+    "object": "Goiânia",
+    "split": "practice"
+   },
+   {
+    "subject": "Maranhão",
+    "query": "the Brazilian state of Maranhão",
+    "object": "São Luís",
+    "split": "heldout"
+   },
+   {
+    "subject": "Mato Grosso",
+    "query": "the Brazilian state of Mato Grosso",
+    "object": "Cuiabá",
+    "split": "practice"
+   },
+   {
+    "subject": "Mato Grosso do Sul",
+    "query": "the Brazilian state of Mato Grosso do Sul",
+    "object": "Campo Grande",
+    "split": "heldout"
+   },
+   {
+    "subject": "Minas Gerais",
+    "query": "the Brazilian state of Minas Gerais",
+    "object": "Belo Horizonte",
+    "split": "heldout"
+   },
+   {
+    "subject": "Pará",
+    "query": "the Brazilian state of Pará",
+    "object": "Belém",
+    "split": "heldout"
+   },
+   {
+    "subject": "Paraíba",
+    "query": "the Brazilian state of Paraíba",
+    "object": "João Pessoa",
+    "split": "practice"
+   },
+   {
+    "subject": "Paraná",
+    "query": "the Brazilian state of Paraná",
+    "object": "Curitiba",
+    "split": "heldout"
+   },
+   {
+    "subject": "Pernambuco",
+    "query": "the Brazilian state of Pernambuco",
+    "object": "Recife",
+    "split": "heldout"
+   },
+   {
+    "subject": "Piauí",
+    "query": "the Brazilian state of Piauí",
+    "object": "Teresina",
+    "split": "heldout"
+   },
+   {
+    "subject": "Rio Grande do Norte",
+    "query": "the Brazilian state of Rio Grande do Norte",
+    "object": "Natal",
+    "split": "heldout"
+   },
+   {
+    "subject": "Rio Grande do Sul",
+    "query": "the Brazilian state of Rio Grande do Sul",
+    "object": "Porto Alegre",
+    "split": "heldout"
+   },
+   {
+    "subject": "Rondônia",
+    "query": "the Brazilian state of Rondônia",
+    "object": "Porto Velho",
+    "split": "heldout"
+   },
+   {
+    "subject": "Roraima",
+    "query": "the Brazilian state of Roraima",
+    "object": "Boa Vista",
+    "split": "heldout"
+   },
+   {
+    "subject": "Santa Catarina",
+    "query": "the Brazilian state of Santa Catarina",
+    "object": "Florianópolis",
+    "split": "heldout"
+   },
+   {
+    "subject": "Sergipe",
+    "query": "the Brazilian state of Sergipe",
+    "object": "Aracaju",
+    "split": "practice"
+   },
+   {
+    "subject": "Tocantins",
+    "query": "the Brazilian state of Tocantins",
+    "object": "Palmas",
+    "split": "practice"
+   },
+   {
+    "subject": "Arunachal Pradesh",
+    "query": "the Indian state of Arunachal Pradesh",
+    "object": "Itanagar",
+    "split": "heldout"
+   },
+   {
+    "subject": "Assam",
+    "query": "the Indian state of Assam",
+    "object": "Dispur",
+    "split": "practice"
+   },
+   {
+    "subject": "Bihar",
+    "query": "the Indian state of Bihar",
+    "object": "Patna",
+    "split": "heldout"
+   },
+   {
+    "subject": "Chhattisgarh",
+    "query": "the Indian state of Chhattisgarh",
+    "object": "Raipur",
+    "split": "heldout"
+   },
+   {
+    "subject": "Goa",
+    "query": "the Indian state of Goa",
+    "object": "Panaji",
+    "split": "practice"
+   },
+   {
+    "subject": "Gujarat",
+    "query": "the Indian state of Gujarat",
+    "object": "Gandhinagar",
+    "split": "heldout"
+   },
+   {
+    "subject": "Himachal Pradesh",
+    "query": "the Indian state of Himachal Pradesh",
+    "object": "Shimla",
+    "split": "practice"
+   },
+   {
+    "subject": "Jharkhand",
+    "query": "the Indian state of Jharkhand",
+    "object": "Ranchi",
+    "split": "heldout"
+   },
+   {
+    "subject": "Karnataka",
+    "query": "the Indian state of Karnataka",
+    "object": "Bengaluru",
+    "split": "heldout"
+   },
+   {
+    "subject": "Kerala",
+    "query": "the Indian state of Kerala",
+    "object": "Thiruvananthapuram",
+    "split": "practice"
+   },
+   {
+    "subject": "Madhya Pradesh",
+    "query": "the Indian state of Madhya Pradesh",
+    "object": "Bhopal",
+    "split": "practice"
+   },
+   {
+    "subject": "Maharashtra",
+    "query": "the Indian state of Maharashtra",
+    "object": "Mumbai",
+    "split": "heldout"
+   },
+   {
+    "subject": "Manipur",
+    "query": "the Indian state of Manipur",
+    "object": "Imphal",
+    "split": "practice"
+   },
+   {
+    "subject": "Meghalaya",
+    "query": "the Indian state of Meghalaya",
+    "object": "Shillong",
+    "split": "heldout"
+   },
+   {
+    "subject": "Mizoram",
+    "query": "the Indian state of Mizoram",
+    "object": "Aizawl",
+    "split": "practice"
+   },
+   {
+    "subject": "Nagaland",
+    "query": "the Indian state of Nagaland",
+    "object": "Kohima",
+    "split": "heldout"
+   },
+   {
+    "subject": "Odisha",
+    "query": "the Indian state of Odisha",
+    "object": "Bhubaneswar",
+    "split": "practice"
+   },
+   {
+    "subject": "Rajasthan",
+    "query": "the Indian state of Rajasthan",
+    "object": "Jaipur",
+    "split": "heldout"
+   },
+   {
+    "subject": "Sikkim",
+    "query": "the Indian state of Sikkim",
+    "object": "Gangtok",
+    "split": "heldout"
+   },
+   {
+    "subject": "Tamil Nadu",
+    "query": "the Indian state of Tamil Nadu",
+    "object": "Chennai",
+    "split": "practice"
+   },
+   {
+    "subject": "Telangana",
+    "query": "the Indian state of Telangana",
+    "object": "Hyderabad",
+    "split": "practice"
+   },
+   {
+    "subject": "Tripura",
+    "query": "the Indian state of Tripura",
+    "object": "Agartala",
+    "split": "heldout"
+   },
+   {
+    "subject": "Uttar Pradesh",
+    "query": "the Indian state of Uttar Pradesh",
+    "object": "Lucknow",
+    "split": "heldout"
+   },
+   {
+    "subject": "Uttarakhand",
+    "query": "the Indian state of Uttarakhand",
+    "object": "Dehradun",
+    "split": "practice"
+   },
+   {
+    "subject": "West Bengal",
+    "query": "the Indian state of West Bengal",
+    "object": "Kolkata",
+    "split": "practice"
+   },
+   {
+    "subject": "Baja California",
+    "query": "the Mexican state of Baja California",
+    "object": "Mexicali",
+    "split": "practice"
+   },
+   {
+    "subject": "Baja California Sur",
+    "query": "the Mexican state of Baja California Sur",
+    "object": "La Paz",
+    "split": "practice"
+   },
+   {
+    "subject": "Chiapas",
+    "query": "the Mexican state of Chiapas",
+    "object": "Tuxtla Gutiérrez",
+    "split": "heldout"
+   },
+   {
+    "subject": "Coahuila",
+    "query": "the Mexican state of Coahuila",
+    "object": "Saltillo",
+    "split": "practice"
+   },
+   {
+    "subject": "Guerrero",
+    "query": "the Mexican state of Guerrero",
+    "object": "Chilpancingo",
+    "split": "heldout"
+   },
+   {
+    "subject": "Hidalgo",
+    "query": "the Mexican state of Hidalgo",
+    "object": "Pachuca",
+    "split": "heldout"
+   },
+   {
+    "subject": "Jalisco",
+    "query": "the Mexican state of Jalisco",
+    "object": "Guadalajara",
+    "split": "practice"
+   },
+   {
+    "subject": "Michoacán",
+    "query": "the Mexican state of Michoacán",
+    "object": "Morelia",
+    "split": "heldout"
+   },
+   {
+    "subject": "Morelos",
+    "query": "the Mexican state of Morelos",
+    "object": "Cuernavaca",
+    "split": "practice"
+   },
+   {
+    "subject": "Nayarit",
+    "query": "the Mexican state of Nayarit",
+    "object": "Tepic",
+    "split": "heldout"
+   },
+   {
+    "subject": "Nuevo León",
+    "query": "the Mexican state of Nuevo León",
+    "object": "Monterrey",
+    "split": "heldout"
+   },
+   {
+    "subject": "Quintana Roo",
+    "query": "the Mexican state of Quintana Roo",
+    "object": "Chetumal",
+    "split": "heldout"
+   },
+   {
+    "subject": "Sinaloa",
+    "query": "the Mexican state of Sinaloa",
+    "object": "Culiacán",
+    "split": "heldout"
+   },
+   {
+    "subject": "Sonora",
+    "query": "the Mexican state of Sonora",
+    "object": "Hermosillo",
+    "split": "heldout"
+   },
+   {
+    "subject": "Tabasco",
+    "query": "the Mexican state of Tabasco",
+    "object": "Villahermosa",
+    "split": "practice"
+   },
+   {
+    "subject": "Tamaulipas",
+    "query": "the Mexican state of Tamaulipas",
+    "object": "Ciudad Victoria",
+    "split": "practice"
+   },
+   {
+    "subject": "Veracruz",
+    "query": "the Mexican state of Veracruz",
+    "object": "Xalapa",
+    "split": "practice"
+   },
+   {
+    "subject": "Yucatán",
+    "query": "the Mexican state of Yucatán",
+    "object": "Mérida",
+    "split": "practice"
+   },
+   {
+    "subject": "Alberta",
+    "query": "the Canadian province of Alberta",
+    "object": "Edmonton",
+    "split": "practice"
+   },
+   {
+    "subject": "British Columbia",
+    "query": "the Canadian province of British Columbia",
+    "object": "Victoria",
+    "split": "practice"
+   },
+   {
+    "subject": "Manitoba",
+    "query": "the Canadian province of Manitoba",
+    "object": "Winnipeg",
+    "split": "heldout"
+   },
+   {
+    "subject": "New Brunswick",
+    "query": "the Canadian province of New Brunswick",
+    "object": "Fredericton",
+    "split": "heldout"
+   },
+   {
+    "subject": "Newfoundland and Labrador",
+    "query": "the Canadian province of Newfoundland and Labrador",
+    "object": "St. John's",
+    "split": "heldout"
+   },
+   {
+    "subject": "Nova Scotia",
+    "query": "the Canadian province of Nova Scotia",
+    "object": "Halifax",
+    "split": "practice"
+   },
+   {
+    "subject": "Ontario",
+    "query": "the Canadian province of Ontario",
+    "object": "Toronto",
+    "split": "heldout"
+   },
+   {
+    "subject": "Prince Edward Island",
+    "query": "the Canadian province of Prince Edward Island",
+    "object": "Charlottetown",
+    "split": "practice"
+   },
+   {
+    "subject": "Quebec",
+    "query": "the Canadian province of Quebec",
+    "object": "Quebec City",
+    "split": "practice"
+   },
+   {
+    "subject": "Saskatchewan",
+    "query": "the Canadian province of Saskatchewan",
+    "object": "Regina",
+    "split": "practice"
+   },
+   {
+    "subject": "Bavaria",
+    "query": "the German state of Bavaria",
+    "object": "Munich",
+    "split": "practice"
+   },
+   {
+    "subject": "Baden-Württemberg",
+    "query": "the German state of Baden-Württemberg",
+    "object": "Stuttgart",
+    "split": "heldout"
+   },
+   {
+    "subject": "Hesse",
+    "query": "the German state of Hesse",
+    "object": "Wiesbaden",
+    "split": "practice"
+   },
+   {
+    "subject": "Lower Saxony",
+    "query": "the German state of Lower Saxony",
+    "object": "Hanover",
+    "split": "practice"
+   },
+   {
+    "subject": "North Rhine-Westphalia",
+    "query": "the German state of North Rhine-Westphalia",
+    "object": "Düsseldorf",
+    "split": "heldout"
+   },
+   {
+    "subject": "Rhineland-Palatinate",
+    "query": "the German state of Rhineland-Palatinate",
+    "object": "Mainz",
+    "split": "heldout"
+   },
+   {
+    "subject": "Saarland",
+    "query": "the German state of Saarland",
+    "object": "Saarbrücken",
+    "split": "heldout"
+   },
+   {
+    "subject": "Saxony",
+    "query": "the German state of Saxony",
+    "object": "Dresden",
+    "split": "practice"
+   },
+   {
+    "subject": "Saxony-Anhalt",
+    "query": "the German state of Saxony-Anhalt",
+    "object": "Magdeburg",
+    "split": "heldout"
+   },
+   {
+    "subject": "Schleswig-Holstein",
+    "query": "the German state of Schleswig-Holstein",
+    "object": "Kiel",
+    "split": "practice"
+   },
+   {
+    "subject": "Thuringia",
+    "query": "the German state of Thuringia",
+    "object": "Erfurt",
+    "split": "practice"
+   },
+   {
+    "subject": "Brandenburg",
+    "query": "the German state of Brandenburg",
+    "object": "Potsdam",
+    "split": "heldout"
+   },
+   {
+    "subject": "Mecklenburg-Vorpommern",
+    "query": "the German state of Mecklenburg-Vorpommern",
+    "object": "Schwerin",
+    "split": "heldout"
+   },
+   {
+    "subject": "New South Wales",
+    "query": "the Australian state of New South Wales",
+    "object": "Sydney",
+    "split": "heldout"
+   },
+   {
+    "subject": "Victoria",
+    "query": "the Australian state of Victoria",
+    "object": "Melbourne",
+    "split": "heldout"
+   },
+   {
+    "subject": "Queensland",
+    "query": "the Australian state of Queensland",
+    "object": "Brisbane",
+    "split": "practice"
+   },
+   {
+    "subject": "Western Australia",
+    "query": "the Australian state of Western Australia",
+    "object": "Perth",
+    "split": "practice"
+   },
+   {
+    "subject": "South Australia",
+    "query": "the Australian state of South Australia",
+    "object": "Adelaide",
+    "split": "heldout"
+   },
+   {
+    "subject": "Tasmania",
+    "query": "the Australian state of Tasmania",
+    "object": "Hobart",
+    "split": "heldout"
+   }
+  ]
+ }
+}

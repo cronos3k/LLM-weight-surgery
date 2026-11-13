@@ -1,0 +1,1746 @@
+{
+ "n_samples": 60,
+ "n_tok": 128,
+ "top": [
+  {
+   "score": 116.702,
+   "layer": 23,
+   "feature": 46,
+   "spec": 2.3729,
+   "push": 0.0304,
+   "onset": 0.5502,
+   "bank_fire_rate": 0.1359,
+   "promotes": [
+    " Constru",
+    "份子",
+    " Haci",
+    " gewähr",
+    " Dicembre",
+    " Febbraio",
+    " […",
+    "遴"
+   ],
+   "suppresses": [
+    "heureusement",
+    "着一",
+    "аж",
+    "ioned",
+    "itionally",
+    "ultiply",
+    "unched",
+    "ferred"
+   ]
+  },
+  {
+   "score": 104.298,
+   "layer": 23,
+   "feature": 9,
+   "spec": -0.1894,
+   "push": 0.0464,
+   "onset": -0.02,
+   "bank_fire_rate": 0.8317,
+   "promotes": [
+    " ",
+    "1",
+    "\n",
+    " ",
+    "2",
+    "3",
+    "...",
+    "("
+   ],
+   "suppresses": [
+    "她說",
+    "俱樂",
+    "steder",
+    "销售热线",
+    "发布公告称",
+    "了嗎",
+    "買的",
+    "Utente"
+   ]
+  },
+  {
+   "score": 92.082,
+   "layer": 22,
+   "feature": 59,
+   "spec": 2.3926,
+   "push": 0.0197,
+   "onset": -0.0906,
+   "bank_fire_rate": 0.0112,
+   "promotes": [
+    "一",
+    " ",
+    "主",
+    "�",
+    "位",
+    "那",
+    " ",
+    "**"
+   ],
+   "suppresses": [
+    "也罢",
+    "whel",
+    "áticos",
+    "bricas",
+    "以及各种",
+    "ися",
+    "icians",
+    " accru"
+   ]
+  },
+  {
+   "score": 54.882,
+   "layer": 23,
+   "feature": 94,
+   "spec": 1.6201,
+   "push": 0.0101,
+   "onset": 0.3655,
+   "bank_fire_rate": 0.262,
+   "promotes": [
+    ".\").",
+    " –,",
+    "～。",
+    ".','",
+    "…」",
+    "！\",",
+    "**–",
+    "\r\n            \r\n"
+   ],
+   "suppresses": [
+    "ey",
+    "ioned",
+    "eed",
+    "ущ",
+    "ря",
+    "ted",
+    "ees",
+    "ting"
+   ]
+  },
+  {
+   "score": 41.079,
+   "layer": 19,
+   "feature": 0,
+   "spec": -0.4808,
+   "push": 0.0216,
+   "onset": 0.1235,
+   "bank_fire_rate": 1.0,
+   "promotes": [
+    "-",
+    " ",
+    " (",
+    ",",
+    " \"",
+    " -",
+    ":",
+    " a"
+   ],
+   "suppresses": [
+    "”.*",
+    "intColor",
+    "$o",
+    " sanks",
+    "而代之",
+    " getS",
+    "acson",
+    " rozs"
+   ]
+  },
+  {
+   "score": 40.564,
+   "layer": 17,
+   "feature": 20,
+   "spec": 1.3657,
+   "push": 0.0061,
+   "onset": -0.0633,
+   "bank_fire_rate": 0.1084,
+   "promotes": [
+    " *“",
+    "“",
+    " „",
+    "_*",
+    " alongside",
+    "，“",
+    " “",
+    "-faced"
+   ],
+   "suppresses": [
+    "iction",
+    "ivery",
+    "fication",
+    "alink",
+    "gence",
+    "ILE",
+    "琅",
+    "tery"
+   ]
+  },
+  {
+   "score": 40.183,
+   "layer": 23,
+   "feature": 0,
+   "spec": 1.3783,
+   "push": 0.0058,
+   "onset": -0.0476,
+   "bank_fire_rate": 0.3462,
+   "promotes": [
+    "ANI",
+    "zada",
+    "але",
+    "émique",
+    "一的",
+    "dol",
+    "onique",
+    "ELS"
+   ],
+   "suppresses": [
+    " vast",
+    " 경우가",
+    "­",
+    "届满",
+    "ِّ",
+    " meisten",
+    "ább",
+    " Danke"
+   ]
+  },
+  {
+   "score": 38.651,
+   "layer": 23,
+   "feature": 190,
+   "spec": 1.0883,
+   "push": 0.0076,
+   "onset": 0.1469,
+   "bank_fire_rate": 0.0133,
+   "promotes": [
+    "_nr",
+    "�",
+    " upd",
+    " arbitr",
+    "edt",
+    " Alec",
+    "inp",
+    "alh"
+   ],
+   "suppresses": [
+    " subsystem",
+    "仙子",
+    " fiance",
+    "酉",
+    "性子",
+    "柚子",
+    "玖",
+    "寓"
+   ]
+  },
+  {
+   "score": 38.513,
+   "layer": 23,
+   "feature": 1385,
+   "spec": 0.0628,
+   "push": 0.016,
+   "onset": 0.0078,
+   "bank_fire_rate": 0.0,
+   "promotes": [
+    " ",
+    "(",
+    "-",
+    ".",
+    ",",
+    " (",
+    "/",
+    ":"
+   ],
+   "suppresses": [
+    "任怨",
+    " Leverkus",
+    " Краси",
+    "隱藏版",
+    "出不穷",
+    "想知道的答案",
+    "埔寨",
+    " Меха"
+   ]
+  },
+  {
+   "score": 37.369,
+   "layer": 23,
+   "feature": 350,
+   "spec": -1.1984,
+   "push": 0.026,
+   "onset": -0.1454,
+   "bank_fire_rate": 0.0028,
+   "promotes": [
+    "无反顾",
+    "rippling",
+    "简易注销",
+    "STALL",
+    "不渝",
+    "portiva",
+    "iativa",
+    "上添花"
+   ],
+   "suppresses": [
+    "说",
+    "书",
+    ".g",
+    "好",
+    "来",
+    "正",
+    ".l",
+    "国家"
+   ]
+  },
+  {
+   "score": 35.238,
+   "layer": 23,
+   "feature": 1077,
+   "spec": -0.5297,
+   "push": 0.0195,
+   "onset": -0.0974,
+   "bank_fire_rate": 0.0,
+   "promotes": [
+    "gelijke",
+    "يان",
+    "ayakan",
+    "оз",
+    "zehn",
+    "תר",
+    "тися",
+    "חי"
+   ],
+   "suppresses": [
+    "**;",
+    "**。",
+    "」。",
+    "\";",
+    "\"]",
+    "\")",
+    ")**.",
+    "**."
+   ]
+  },
+  {
+   "score": 31.894,
+   "layer": 23,
+   "feature": 1149,
+   "spec": -0.7037,
+   "push": 0.0196,
+   "onset": -0.0044,
+   "bank_fire_rate": 0.0,
+   "promotes": [
+    "iams",
+    "uali",
+    "但是对于",
+    " –**",
+    "iami",
+    "دام",
+    "еспе",
+    "具备良好的"
+   ],
+   "suppresses": [
+    "的",
+    "以",
+    "有",
+    "在",
+    "而",
+    " to",
+    " a",
+    "不"
+   ]
+  },
+  {
+   "score": 29.502,
+   "layer": 23,
+   "feature": 64,
+   "spec": -0.8818,
+   "push": 0.02,
+   "onset": -0.2879,
+   "bank_fire_rate": 0.1555,
+   "promotes": [
+    "无反顾",
+    "上添花",
+    "注销备案",
+    "跃跃欲试",
+    "unched",
+    "etheless",
+    "全部责任",
+    "总排名"
+   ],
+   "suppresses": [
+    "份子",
+    " […",
+    "｢",
+    "集美",
+    " 낸",
+    " �",
+    "‐",
+    "第三期"
+   ]
+  },
+  {
+   "score": 28.334,
+   "layer": 23,
+   "feature": 234,
+   "spec": 0.2969,
+   "push": 0.0097,
+   "onset": 0.0148,
+   "bank_fire_rate": 0.0058,
+   "promotes": [
+    " how",
+    "being",
+    " being",
+    " other",
+    "ing",
+    "how",
+    "ity",
+    "things"
+   ],
+   "suppresses": [
+    "祐",
+    "olu",
+    " PTS",
+    "桂圆",
+    " Ire",
+    "瑞拉",
+    "桔",
+    "圳"
+   ]
+  },
+  {
+   "score": 27.611,
+   "layer": 23,
+   "feature": 162,
+   "spec": 0.8505,
+   "push": 0.0048,
+   "onset": 0.1637,
+   "bank_fire_rate": 0.0055,
+   "promotes": [
+    "五粮液",
+    "高二",
+    "[ii",
+    "''",
+    " Tuesday",
+    "''.",
+    "午",
+    "木兰"
+   ],
+   "suppresses": [
+    "alu",
+    "sal",
+    " Guth",
+    "�",
+    " ALPHA",
+    " bronze",
+    " Castro",
+    " Salzburg"
+   ]
+  },
+  {
+   "score": 26.523,
+   "layer": 23,
+   "feature": 7,
+   "spec": 0.0722,
+   "push": 0.0108,
+   "onset": 0.0689,
+   "bank_fire_rate": 0.0175,
+   "promotes": [
+    "prene",
+    "manda",
+    "woke",
+    "如一",
+    "ingan",
+    "AAAAAAAA",
+    "inant",
+    "isable"
+   ],
+   "suppresses": [
+    " in",
+    " the",
+    " to",
+    " on",
+    " as",
+    " for",
+    " at",
+    " an"
+   ]
+  },
+  {
+   "score": 26.432,
+   "layer": 23,
+   "feature": 167,
+   "spec": 0.0546,
+   "push": 0.0109,
+   "onset": 0.0218,
+   "bank_fire_rate": 0.0003,
+   "promotes": [
+    " (",
+    " ",
+    "\n",
+    "“",
+    ",",
+    "1",
+    "4",
+    "0"
+   ],
+   "suppresses": [
+    "�",
+    "�",
+    "�",
+    "�",
+    "�",
+    "�",
+    "�",
+    "�"
+   ]
+  },
+  {
+   "score": 24.895,
+   "layer": 23,
+   "feature": 317,
+   "spec": 0.6966,
+   "push": 0.0049,
+   "onset": 0.1953,
+   "bank_fire_rate": 0.0203,
+   "promotes": [
+    "本作",
+    "点进行",
+    " source",
+    "本",
+    "本体",
+    "人去",
+    "source",
+    "base"
+   ],
+   "suppresses": [
+    " Pad",
+    "镶",
+    "quil",
+    " Guill",
+    "宪",
+    "庄严",
+    "哔",
+    "吊"
+   ]
+  },
+  {
+   "score": 24.254,
+   "layer": 23,
+   "feature": 22,
+   "spec": 4.2096,
+   "push": -0.0246,
+   "onset": 0.1739,
+   "bank_fire_rate": 0.475,
+   "promotes": [
+    " strugg",
+    " silen",
+    "葫",
+    " nackt",
+    " neoliber",
+    " misd",
+    " bizar",
+    " masturb"
+   ],
+   "suppresses": [
+    "{$",
+    "{'",
+    "{%",
+    "ся",
+    "{\"",
+    "{{",
+    "+'",
+    ")))"
+   ]
+  },
+  {
+   "score": 24.072,
+   "layer": 22,
+   "feature": 15,
+   "spec": 0.4579,
+   "push": 0.0065,
+   "onset": 0.0217,
+   "bank_fire_rate": 0.009,
+   "promotes": [
+    " nouve",
+    "\\_",
+    " \\`",
+    " gewähr",
+    "多数",
+    " $\\",
+    "最最",
+    "也是十分"
+   ],
+   "suppresses": [
+    "acular",
+    " triana",
+    " pornstar",
+    " másc",
+    "avoir",
+    "oriously",
+    "性皮炎",
+    "صح"
+   ]
+  },
+  {
+   "score": 23.738,
+   "layer": 23,
+   "feature": 625,
+   "spec": 0.7362,
+   "push": 0.0041,
+   "onset": 0.0761,
+   "bank_fire_rate": 0.0038,
+   "promotes": [
+    "杂技",
+    " Pegawai",
+    "实物",
+    " zusätz",
+    "质效",
+    " moeil",
+    "obj",
+    "offset"
+   ],
+   "suppresses": [
+    "endan",
+    "anten",
+    "unan",
+    "GIN",
+    "entan",
+    "antan",
+    "ennen",
+    "rena"
+   ]
+  },
+  {
+   "score": 23.291,
+   "layer": 23,
+   "feature": 316,
+   "spec": 0.4259,
+   "push": 0.0065,
+   "onset": -0.0271,
+   "bank_fire_rate": 0.2355,
+   "promotes": [
+    " precisely",
+    " widely",
+    " extensively",
+    " forthcoming",
+    " arisen",
+    " realised",
+    " realized",
+    " versus"
+   ],
+   "suppresses": [
+    "防晒霜",
+    " sunscreen",
+    "鼻涕",
+    "灰尘",
+    "油漆",
+    "车票",
+    "Tickets",
+    " tinta"
+   ]
+  },
+  {
+   "score": 23.164,
+   "layer": 21,
+   "feature": 2,
+   "spec": 0.8094,
+   "push": 0.0032,
+   "onset": -0.0291,
+   "bank_fire_rate": 0.3163,
+   "promotes": [
+    "2",
+    "minus",
+    "1",
+    "-",
+    "3",
+    "8",
+    "for",
+    "4"
+   ],
+   "suppresses": [
+    "iril",
+    " Diret",
+    "illy",
+    "期的",
+    " crít",
+    "','',",
+    "ingss",
+    " ceea"
+   ]
+  },
+  {
+   "score": 23.108,
+   "layer": 23,
+   "feature": 198,
+   "spec": 0.7274,
+   "push": 0.0039,
+   "onset": 0.1179,
+   "bank_fire_rate": 0.0026,
+   "promotes": [
+    "cos",
+    " cos",
+    " cosine",
+    " Cos",
+    "*cos",
+    "Cos",
+    "(cos",
+    "_cos"
+   ],
+   "suppresses": [
+    " Yad",
+    " Yak",
+    "四级",
+    "第四节",
+    "第四次",
+    "yellow",
+    "四年级",
+    " Barcl"
+   ]
+  },
+  {
+   "score": 22.753,
+   "layer": 23,
+   "feature": 256,
+   "spec": -0.0453,
+   "push": 0.0102,
+   "onset": 0.0044,
+   "bank_fire_rate": 0.0,
+   "promotes": [
+    "不及待",
+    "冇有",
+    "清楚楚",
+    "皮革城",
+    "干净净",
+    " Teixe",
+    " Jún",
+    "-strokes"
+   ],
+   "suppresses": [
+    " ",
+    " (",
+    ",",
+    "(",
+    "\n",
+    " \\",
+    "/",
+    "1"
+   ]
+  },
+  {
+   "score": 22.578,
+   "layer": 23,
+   "feature": 18,
+   "spec": 1.3655,
+   "push": -0.0016,
+   "onset": 0.4229,
+   "bank_fire_rate": 0.1457,
+   "promotes": [
+    " ___",
+    "frag",
+    " CHR",
+    "visa",
+    " nau",
+    "geld",
+    " стере",
+    "&a"
+   ],
+   "suppresses": [
+    "anmoins",
+    "etheless",
+    "yrıca",
+    " aforementioned",
+    "帮助下",
+    "往常一样",
+    "走后",
+    "보다는"
+   ]
+  },
+  {
+   "score": 22.406,
+   "layer": 23,
+   "feature": 34,
+   "spec": 0.8315,
+   "push": 0.0027,
+   "onset": 0.2033,
+   "bank_fire_rate": 0.5756,
+   "promotes": [
+    "为中国",
+    " complicated",
+    " individually",
+    " _______,",
+    " quanti",
+    " quali",
+    " russian",
+    " Ovviamente"
+   ],
+   "suppresses": [
+    "ardy",
+    "anton",
+    "ALK",
+    "abort",
+    "stan",
+    "реб",
+    "failure",
+    "hab"
+   ]
+  },
+  {
+   "score": 21.918,
+   "layer": 23,
+   "feature": 362,
+   "spec": 0.7743,
+   "push": 0.003,
+   "onset": 0.1221,
+   "bank_fire_rate": 0.0114,
+   "promotes": [
+    "9",
+    "九",
+    " nine",
+    "９",
+    "第九",
+    "九个",
+    " Nine",
+    " ninth"
+   ],
+   "suppresses": [
+    " MES",
+    " Floyd",
+    " Viva",
+    " Jorge",
+    "uida",
+    "izo",
+    " Pra",
+    "orge"
+   ]
+  },
+  {
+   "score": 20.519,
+   "layer": 22,
+   "feature": 87,
+   "spec": -0.1687,
+   "push": 0.0102,
+   "onset": -0.0597,
+   "bank_fire_rate": 0.0379,
+   "promotes": [
+    "-",
+    "_",
+    "(",
+    "[",
+    "B",
+    "/",
+    ".",
+    "六"
+   ],
+   "suppresses": [
+    "2",
+    "1",
+    "4",
+    "5",
+    "3",
+    "0",
+    "6",
+    "8"
+   ]
+  },
+  {
+   "score": 20.342,
+   "layer": 23,
+   "feature": 161,
+   "spec": 0.6534,
+   "push": 0.0033,
+   "onset": 0.1562,
+   "bank_fire_rate": 0.0121,
+   "promotes": [
+    "三要",
+    "打人",
+    "堪能",
+    "接触的",
+    "rial",
+    "二要",
+    "agul",
+    " respeit"
+   ],
+   "suppresses": [
+    "梵",
+    " pkt",
+    "鑫",
+    " Pitt",
+    " Briggs",
+    "尔德",
+    "爛",
+    "水量"
+   ]
+  },
+  {
+   "score": 19.554,
+   "layer": 20,
+   "feature": 77,
+   "spec": 0.3557,
+   "push": 0.0055,
+   "onset": 0.1442,
+   "bank_fire_rate": 0.4671,
+   "promotes": [
+    "maal",
+    " Plenty",
+    " Bailey",
+    "ley",
+    " Phil",
+    "—and",
+    "劲儿",
+    " benissimo"
+   ],
+   "suppresses": [
+    "acson",
+    "ematics",
+    "omat",
+    "agt",
+    "omie",
+    "到老",
+    "ograf",
+    "_utc"
+   ]
+  },
+  {
+   "score": 19.412,
+   "layer": 23,
+   "feature": 218,
+   "spec": -0.2285,
+   "push": 0.0102,
+   "onset": -0.0244,
+   "bank_fire_rate": 0.0079,
+   "promotes": [
+    " OG",
+    "��",
+    "墅",
+    "祉",
+    "(bc",
+    "竺",
+    "��",
+    " Riz"
+   ],
+   "suppresses": [
+    "爽口",
+    "<|box_end|>",
+    " notion",
+    " every",
+    " who",
+    "</think>",
+    "室",
+    " required"
+   ]
+  },
+  {
+   "score": 19.235,
+   "layer": 23,
+   "feature": 214,
+   "spec": 0.1322,
+   "push": 0.0072,
+   "onset": 0.0348,
+   "bank_fire_rate": 0.0084,
+   "promotes": [
+    " \n  \n",
+    ".']",
+    " }</",
+    "\";}",
+    "◇◆",
+    "工程师招聘",
+    "：\"+",
+    "<\\/"
+   ],
+   "suppresses": [
+    "5",
+    "2",
+    "1",
+    "4",
+    "8",
+    "7",
+    "3",
+    "0"
+   ]
+  },
+  {
+   "score": 19.174,
+   "layer": 23,
+   "feature": 78,
+   "spec": 0.5108,
+   "push": 0.004,
+   "onset": 0.3592,
+   "bank_fire_rate": 0.0221,
+   "promotes": [
+    " sekali",
+    " deter",
+    " wiki",
+    "趋",
+    "</",
+    "宜",
+    "无异议",
+    "😉"
+   ],
+   "suppresses": [
+    "eness",
+    "licer",
+    "aix",
+    "kuti",
+    "ekkel",
+    " حالا",
+    "getDb",
+    " 다음과"
+   ]
+  },
+  {
+   "score": 18.695,
+   "layer": 23,
+   "feature": 36,
+   "spec": 0.6221,
+   "push": 0.0029,
+   "onset": 0.2,
+   "bank_fire_rate": 0.7319,
+   "promotes": [
+    "Württemberg",
+    "Germain",
+    "Seine",
+    "Wenn",
+    "Symfony",
+    "Für",
+    "Wir",
+    "Andrea"
+   ],
+   "suppresses": [
+    " Indices",
+    " Values",
+    " Projection",
+    " Positions",
+    " Appro",
+    " Directory",
+    " Components",
+    " Options"
+   ]
+  },
+  {
+   "score": 18.327,
+   "layer": 21,
+   "feature": 154,
+   "spec": -0.0811,
+   "push": 0.0086,
+   "onset": -0.0127,
+   "bank_fire_rate": 0.0077,
+   "promotes": [
+    "0",
+    "０",
+    "₀",
+    "零",
+    "zero",
+    " Zero",
+    " zero",
+    "-zero"
+   ],
+   "suppresses": [
+    "enam",
+    "icont",
+    " hood",
+    "iene",
+    "rique",
+    "쳐",
+    "conde",
+    " intox"
+   ]
+  },
+  {
+   "score": 18.322,
+   "layer": 23,
+   "feature": 63,
+   "spec": 0.6024,
+   "push": 0.0029,
+   "onset": 0.0359,
+   "bank_fire_rate": 0.4476,
+   "promotes": [
+    "性地",
+    "pośred",
+    "自己想",
+    " Desenvolv",
+    " Авгу",
+    "dzie",
+    "dür",
+    "啬"
+   ],
+   "suppresses": [
+    "或与",
+    "继续沿",
+    "...,",
+    "还与",
+    ")</",
+    "和在",
+    "')</",
+    "即在"
+   ]
+  },
+  {
+   "score": 18.198,
+   "layer": 11,
+   "feature": 11,
+   "spec": 0.8242,
+   "push": 0.001,
+   "onset": -0.0156,
+   "bank_fire_rate": 0.0372,
+   "promotes": [
+    "ipher",
+    "lichkeiten",
+    "中心",
+    "学",
+    "专区",
+    "中央",
+    "章",
+    "idium"
+   ],
+   "suppresses": [
+    "ÉM",
+    " thems",
+    " умы",
+    "ější",
+    "ecs",
+    "emit",
+    " fãs",
+    " Xm"
+   ]
+  },
+  {
+   "score": 17.525,
+   "layer": 22,
+   "feature": 796,
+   "spec": 0.0831,
+   "push": 0.0068,
+   "onset": -0.0558,
+   "bank_fire_rate": 0.0006,
+   "promotes": [
+    "に使",
+    "union",
+    " nacion",
+    "roi",
+    "ibert",
+    "mar",
+    "过程和",
+    "epe"
+   ],
+   "suppresses": [
+    "   ",
+    "ance",
+    "ages",
+    "نده",
+    "    \n",
+    "細",
+    "antz",
+    "念"
+   ]
+  },
+  {
+   "score": 17.355,
+   "layer": 23,
+   "feature": 260,
+   "spec": -0.2159,
+   "push": 0.0093,
+   "onset": -0.0408,
+   "bank_fire_rate": 0.0015,
+   "promotes": [
+    " MPC",
+    "cil",
+    "斯克",
+    "ISM",
+    " Ellie",
+    "(PC",
+    " Vu",
+    "avo"
+   ],
+   "suppresses": [
+    " has",
+    " initially",
+    "dehy",
+    "�",
+    " same",
+    "就",
+    "ursively",
+    " features"
+   ]
+  },
+  {
+   "score": 17.024,
+   "layer": 23,
+   "feature": 238,
+   "spec": 0.7776,
+   "push": 0.0009,
+   "onset": 0.0736,
+   "bank_fire_rate": 0.409,
+   "promotes": [
+    "�",
+    " Madr",
+    "莞",
+    "疫",
+    "尾灯",
+    "ämm",
+    " Rapids",
+    "一反三"
+   ],
+   "suppresses": [
+    " John",
+    " Peter",
+    " William",
+    " Robert",
+    " James",
+    "Peter",
+    "James",
+    " David"
+   ]
+  },
+  {
+   "score": 16.622,
+   "layer": 23,
+   "feature": 246,
+   "spec": -0.1418,
+   "push": 0.0083,
+   "onset": -0.0816,
+   "bank_fire_rate": 0.0055,
+   "promotes": [
+    " APS",
+    "URY",
+    " ECS",
+    "APS",
+    " DD",
+    " KA",
+    "CIA",
+    " BUP"
+   ],
+   "suppresses": [
+    " Around",
+    " around",
+    "around",
+    "Around",
+    "able",
+    "0",
+    " need",
+    "estimate"
+   ]
+  },
+  {
+   "score": 16.295,
+   "layer": 13,
+   "feature": 16,
+   "spec": 0.9996,
+   "push": -0.0013,
+   "onset": 0.0069,
+   "bank_fire_rate": 0.0548,
+   "promotes": [
+    "zens",
+    " canti",
+    "bor",
+    "坎",
+    "_',",
+    "?»",
+    "aksimal",
+    " rame"
+   ],
+   "suppresses": [
+    "chow",
+    "上线",
+    "ajaan",
+    " there",
+    " keyst",
+    "oy",
+    "屈",
+    "oji"
+   ]
+  },
+  {
+   "score": 16.288,
+   "layer": 22,
+   "feature": 2,
+   "spec": 0.2855,
+   "push": 0.0046,
+   "onset": -0.0576,
+   "bank_fire_rate": 0.6009,
+   "promotes": [
+    " (",
+    " ",
+    "l",
+    "inux",
+    "rotein",
+    "er",
+    "s",
+    " ."
+   ],
+   "suppresses": [
+    "\"*,",
+    "*”",
+    "'$",
+    "\\',",
+    "$I",
+    "\"*",
+    "`(",
+    "*),"
+   ]
+  },
+  {
+   "score": 16.269,
+   "layer": 22,
+   "feature": 20,
+   "spec": 0.6739,
+   "push": 0.0014,
+   "onset": 0.2313,
+   "bank_fire_rate": 0.0584,
+   "promotes": [
+    "与被",
+    "一方的",
+    "lichsten",
+    "宁县",
+    "ници",
+    "第十六条",
+    "ènes",
+    "安市"
+   ],
+   "suppresses": [
+    "orm",
+    "egr",
+    "ald",
+    "iz",
+    "at",
+    "氏",
+    "æ",
+    "stitu"
+   ]
+  },
+  {
+   "score": 16.206,
+   "layer": 23,
+   "feature": 128,
+   "spec": 0.7258,
+   "push": 0.0009,
+   "onset": 0.118,
+   "bank_fire_rate": 0.2413,
+   "promotes": [
+    "бре",
+    "��",
+    "acios",
+    "ymbol",
+    "жно",
+    "arken",
+    "لود",
+    "requency"
+   ],
+   "suppresses": [
+    " food",
+    " culinary",
+    " cooking",
+    "食物",
+    " foods",
+    "食物的",
+    "food",
+    " Food"
+   ]
+  },
+  {
+   "score": 16.117,
+   "layer": 21,
+   "feature": 99,
+   "spec": 0.7465,
+   "push": 0.0007,
+   "onset": 0.0578,
+   "bank_fire_rate": 0.1698,
+   "promotes": [
+    "erna",
+    "orc",
+    "\n",
+    "ullet",
+    "uran",
+    "fusc",
+    "呢",
+    "itt"
+   ],
+   "suppresses": [
+    "евского",
+    "因为没有",
+    " Tér",
+    "那么就",
+    "рского",
+    "因为我们",
+    "級の",
+    " πραγματο"
+   ]
+  },
+  {
+   "score": 16.071,
+   "layer": 15,
+   "feature": 0,
+   "spec": 0.9802,
+   "push": -0.0012,
+   "onset": 0.1694,
+   "bank_fire_rate": 0.0145,
+   "promotes": [
+    " dang",
+    "ULA",
+    "antina",
+    "erra",
+    "的手",
+    " Mercato",
+    "عود",
+    "vero"
+   ],
+   "suppresses": [
+    "<|endoftext|>",
+    "hot",
+    "热线",
+    " ro",
+    "直接将",
+    "storm",
+    "做好了",
+    " ast"
+   ]
+  },
+  {
+   "score": 16.033,
+   "layer": 23,
+   "feature": 19,
+   "spec": 2.0788,
+   "push": -0.0104,
+   "onset": 0.1651,
+   "bank_fire_rate": 0.3338,
+   "promotes": [
+    " permane",
+    " erweit",
+    "quier",
+    "ellis",
+    " efetu",
+    " mouv",
+    " infi",
+    " concor"
+   ],
+   "suppresses": [
+    " Instagram",
+    "/AIDS",
+    " SEO",
+    " Putin",
+    " GDPR",
+    " Redis",
+    " UNESCO",
+    "bsites"
+   ]
+  },
+  {
+   "score": 15.902,
+   "layer": 23,
+   "feature": 139,
+   "spec": 0.6161,
+   "push": 0.0017,
+   "onset": 0.1302,
+   "bank_fire_rate": 0.0367,
+   "promotes": [
+    "heureusement",
+    " sayesinde",
+    " Kelebihan",
+    "enangkan",
+    " painstaking",
+    "orarily",
+    " Públicas",
+    " Preço"
+   ],
+   "suppresses": [
+    " FG",
+    " OD",
+    " CY",
+    " rs",
+    "CF",
+    " BG",
+    "RG",
+    "CA"
+   ]
+  },
+  {
+   "score": 15.503,
+   "layer": 20,
+   "feature": 89,
+   "spec": 0.6514,
+   "push": 0.0013,
+   "onset": 0.0025,
+   "bank_fire_rate": 0.0049,
+   "promotes": [
+    "还用",
+    " vorig",
+    " tolle",
+    " gigg",
+    " (…)",
+    " Speci",
+    "呵呵",
+    "东至"
+   ],
+   "suppresses": [
+    "ecessarily",
+    "нести",
+    "sthrough",
+    "izations",
+    "städ",
+    "itionally",
+    "isations",
+    "صاد"
+   ]
+  },
+  {
+   "score": 15.092,
+   "layer": 23,
+   "feature": 285,
+   "spec": 0.1734,
+   "push": 0.0051,
+   "onset": -0.0268,
+   "bank_fire_rate": 0.0152,
+   "promotes": [
+    "1",
+    "2",
+    "5",
+    "9",
+    "0",
+    "4",
+    "6",
+    "7"
+   ],
+   "suppresses": [
+    "/AFP",
+    "至关",
+    " layaknya",
+    "/'+",
+    " kecepat",
+    " particolar",
+    " kedep",
+    " accommod"
+   ]
+  },
+  {
+   "score": 15.085,
+   "layer": 19,
+   "feature": 1,
+   "spec": 0.7937,
+   "push": -0.0001,
+   "onset": 0.2475,
+   "bank_fire_rate": 0.5219,
+   "promotes": [
+    "s",
+    "eks",
+    "h",
+    "гон",
+    "画面的",
+    "حن",
+    " explains",
+    " Explain"
+   ],
+   "suppresses": [
+    "也是十分",
+    "各镇",
+    "不早",
+    " 시원",
+    "\n\t\t\t\n",
+    "\n\t\t\t\t\n",
+    " kecepat",
+    " Dicembre"
+   ]
+  },
+  {
+   "score": 14.525,
+   "layer": 23,
+   "feature": 69,
+   "spec": 0.2237,
+   "push": 0.0044,
+   "onset": -0.0183,
+   "bank_fire_rate": 0.0029,
+   "promotes": [
+    "2",
+    "1",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "suppresses": [
+    "新加坡",
+    "阿拉伯",
+    "eceğ",
+    "毛泽东思想",
+    "各种各样的",
+    "ゞ",
+    "加拿大",
+    "足球俱乐部"
+   ]
+  },
+  {
+   "score": 14.447,
+   "layer": 22,
+   "feature": 5,
+   "spec": 0.4511,
+   "push": 0.0025,
+   "onset": 0.2556,
+   "bank_fire_rate": 0.4983,
+   "promotes": [
+    " ",
+    "为了",
+    "\n\n",
+    " imm",
+    "matic",
+    " **",
+    "的",
+    " The"
+   ],
+   "suppresses": [
+    "boss",
+    "学院院长",
+    "神殿",
+    "ingle",
+    "产品结构",
+    "🙂",
+    "as",
+    ".):"
+   ]
+  },
+  {
+   "score": 14.327,
+   "layer": 23,
+   "feature": 517,
+   "spec": 0.4716,
+   "push": 0.0022,
+   "onset": 0.0873,
+   "bank_fire_rate": 0.0053,
+   "promotes": [
+    "8",
+    "八",
+    "第八",
+    " eight",
+    "８",
+    "八年",
+    "eight",
+    "八个"
+   ],
+   "suppresses": [
+    " median",
+    "Median",
+    " Median",
+    "巫",
+    " Bow",
+    "灵宝",
+    "median",
+    "Mitch"
+   ]
+  },
+  {
+   "score": 13.995,
+   "layer": 17,
+   "feature": 201,
+   "spec": 0.3743,
+   "push": 0.0029,
+   "onset": 0.0769,
+   "bank_fire_rate": 0.0504,
+   "promotes": [
+    " ",
+    "-",
+    "/",
+    " (",
+    ",",
+    " ",
+    ".",
+    "\n"
+   ],
+   "suppresses": [
+    "变更记录",
+    "使用时间",
+    "计算方法",
+    "úcleo",
+    "变更信息",
+    " administra",
+    "ومه",
+    "许可文件"
+   ]
+  },
+  {
+   "score": 13.904,
+   "layer": 14,
+   "feature": 334,
+   "spec": 0.4761,
+   "push": 0.002,
+   "onset": 0.122,
+   "bank_fire_rate": 0.0039,
+   "promotes": [
+    "etween",
+    "^{",
+    "有理",
+    "È",
+    "\").",
+    ");\"",
+    "\"",
+    "اسة"
+   ],
+   "suppresses": [
+    "ку",
+    "Konz",
+    "而以",
+    "ضا",
+    "油管",
+    "quez",
+    "colo",
+    "fluence"
+   ]
+  },
+  {
+   "score": 13.799,
+   "layer": 21,
+   "feature": 168,
+   "spec": -0.0803,
+   "push": 0.0066,
+   "onset": 0.0058,
+   "bank_fire_rate": 0.0003,
+   "promotes": [
+    "ption",
+    "وظيف",
+    "性问题",
+    " 😀",
+    "化发展",
+    "меня",
+    "켜",
+    "oring"
+   ],
+   "suppresses": [
+    "上",
+    " ",
+    " ",
+    "中",
+    "尤",
+    "下",
+    "办",
+    "后"
+   ]
+  },
+  {
+   "score": 13.752,
+   "layer": 21,
+   "feature": 85,
+   "spec": 0.4599,
+   "push": 0.0021,
+   "onset": 0.0181,
+   "bank_fire_rate": 0.0193,
+   "promotes": [
+    " sencil",
+    " pensé",
+    "请参考",
+    "名字叫",
+    "我說",
+    "reibung",
+    "数十",
+    "我去"
+   ],
+   "suppresses": [
+    "好啊",
+    "_____",
+    " \")[",
+    " brow",
+    "令和",
+    " quan",
+    "}/#{",
+    "\\\"\""
+   ]
+  }
+ ]
+}

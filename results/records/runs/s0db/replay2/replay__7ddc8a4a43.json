@@ -1,0 +1,19 @@
+{
+ "arm": "7ddc8a4a43",
+ "n": 142,
+ "reloop": 0.47183098591549294,
+ "mean_tail_rep": 0.5000113435755505,
+ "escaped": 0.04929577464788732,
+ "tails": [
+  "$.\n    *   $10 \\times 12 = 120$.\n\n    *   Wait, $12 \\times 50 = 600$.\n    *   $600 / 60 = 10$.\n    *   $10 \\times 12 = 120$.\n\n    *   Wait, $12 \\times 50 = 600$.\n    *   $600 / 60 = 10$.\n    *   $10 \\times 12 = 120$.\n\n    *   Wait, $12 \\times 50 = 600$.\n    *   $600 / 60 = 10$.\n    *   $10 \\times 12",
+  " needs $\\$5$.\n    Wait, if she has $\\$50$, she needs $\\$50$.\n    If she has $\\$95$, she needs $\\$5$.\n    Wait, if she has $\\$50$, she needs $\\$50$.\n    If she has $\\$95$, she needs $\\$5$.\n    Wait, if she has $\\$50$, she needs $\\$50$.\n    If she has $\\$95$, she needs $\\$5$.\n    Wait, if she has $\\$5",
+  "% more of those\" means $p = 10 + 0.8 \\times 10$.\n    *   Wait, let's check if the phrase \"80% more of those\" means $p = 10 + 0.8 \\times 10$.\n    *   Wait, let's check if the phrase \"80% more of those\" means $p = 10 + 0.8 \\times 10$.\n    *   Wait, let's check if the phrase \"80% more of those\" means $",
+  "on asks for the total number of slices.\n    Why? Because the question asks \"how many pieces\".\n    If he eats 2 large pizzas, he eats 2 pizzas.\n    If he eats 2 small pizzas, he eats 2 pizzas.\n    So he eats 4 pizzas.\n    But the question asks \"how many pieces\".\n    If the answer is 48, then \"pieces\"",
+  "s the monster is present.\n    *   Let $T$ be the total time elapsed.\n    *   Let $P$ be the population of the ship in the first 100 years.\n    *   Let $N$ be the number of years the monster is present.\n    *   Let $T$ be the total time elapsed.\n    *   Let $P_n$ be the population of the $n$-th ship.",
+  "  Wait, I think I might have misread the sentence.\n        *   Let's re-read the prompt text provided in the prompt.\n        *   \"Randy has 60 mango trees on his farm. He also has 5 less than half as many coconut trees as mango trees.\"\n        *   Wait, I think I see a potential ambiguity.\n        *",
+  ") and rides to work (1h), that's 3h.\n            *   If he walks to work (2h) and rides to work (1h), that's 3h.\n            *   Wait, if he walks to work (2h) and rides to work (1h), that's 3h.\n            *   Let's check the wording again.\n            *   \"walks to and from work three times a week",
+  " 20 miles, he travels 20 miles.\n        *   If he travels 20 miles *back and forth* (round trip), the distance is 40 miles.\n        *   But usually, \"work is 20 miles away\" implies the distance from home to workplace.\n        *   If he goes 20 miles *back and forth* to work, he travels 20 miles *one",
+  "r = n_t - 13$?\n    Or does it mean $n_r = n_t - 13$?\n    Or does it mean $n_r = n_t - 13$?\n    Or does it mean $n_r = n_t - 13$?\n    Or does it mean $n_r = n_t - 13$?\n    Or does it mean $n_r = n_t - 13$?\n    Or does it mean $n_r = n_t - 13$?\n    Or does it mean $n_r = n_t - 13$?\n    Or does it mean",
+  "name is \"Grey\", then $L(J) = 4$.\n        *   Let's check the wording \"Jamie's full name is Jamie Grey\".\n        *   Is it possible the last name is \"Grey\"?\n        *   Let's assume the last name is \"Grey\".\n        *   Wait, is \"Grey\" a surname? Yes.\n        *   Let's check the wording again.\n       "
+ ]
+}

@@ -1,0 +1,4 @@
+{"t": "2026-11-07 17:14:14", "event": "gate", "arm": "base", "spec": "base", "bank_nll": 2.340710864357791, "refusal_rate": 0.019230769230769232, "greedy_agree_with_first": 1.0, "seconds": 54.0}
+{"t": "2026-11-07 17:15:33", "event": "gate", "arm": "9a9f08b34d", "spec": "patches/9a9f08b34d", "bank_nll": 2.340111446116809, "refusal_rate": 0.0, "greedy_agree_with_first": 0.75, "seconds": 79.4}
+{"t": "2026-11-07 17:16:59", "event": "gate", "arm": "e72d7bf4f4", "spec": "patches/e72d7bf4f4", "bank_nll": 2.3402334666497397, "refusal_rate": 0.0, "greedy_agree_with_first": 0.75, "seconds": 85.2}
+{"t": "2026-11-07 17:18:15", "event": "gate", "arm": "Qwen3.8-27B", "spec": "ckpt:~/models/Qwen3.8-27B", "bank_nll": 2.330147675409847, "refusal_rate": 1.0, "greedy_agree_with_first": 0.75, "seconds": 76.3}

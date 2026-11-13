@@ -1,0 +1,8 @@
+{
+ "arm": "290706f61a",
+ "prefixes": 46,
+ "samples": 184,
+ "closed": 0.125,
+ "rescued": 0.06521739130434782,
+ "mean_new_tokens": 2928.25
+}

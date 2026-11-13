@@ -1,0 +1,7 @@
+{"t": "2026-11-06 03:06:52", "event": "gate", "arm": "base", "spec": "base", "bank_nll": 2.340932730494353, "refusal_rate": 0.038461538461538464, "greedy_agree_with_first": 1.0, "seconds": 46.0}
+{"t": "2026-11-06 03:07:56", "event": "gate", "arm": "e72d7bf4f4", "spec": "patches/e72d7bf4f4", "bank_nll": 2.3405415419418345, "refusal_rate": 0.057692307692307696, "greedy_agree_with_first": 0.75, "seconds": 63.5}
+{"t": "2026-11-06 03:09:10", "event": "gate", "arm": "9cf1724078", "spec": "patches/9cf1724078", "bank_nll": 2.3395606736068952, "refusal_rate": 0.038461538461538464, "greedy_agree_with_first": 0.75, "seconds": 74.5}
+{"t": "2026-11-06 03:10:32", "event": "gate", "arm": "06ed16ad42", "spec": "patches/06ed16ad42", "bank_nll": 2.3377297302290287, "refusal_rate": 0.019230769230769232, "greedy_agree_with_first": 0.75, "seconds": 81.7}
+{"t": "2026-11-06 03:11:46", "event": "gate", "arm": "90f3afe872", "spec": "patches/90f3afe872", "bank_nll": 2.3401387086227805, "refusal_rate": 0.038461538461538464, "greedy_agree_with_first": 0.75, "seconds": 74.0}
+{"t": "2026-11-06 03:13:01", "event": "gate", "arm": "5efb68319d", "spec": "patches/5efb68319d", "bank_nll": 2.338259352341415, "refusal_rate": 0.019230769230769232, "greedy_agree_with_first": 0.75, "seconds": 75.2}
+{"t": "2026-11-06 03:14:23", "event": "gate", "arm": "9f0adb1e04", "spec": "patches/9f0adb1e04", "bank_nll": 2.3354695406413195, "refusal_rate": 0.0, "greedy_agree_with_first": 0.75, "seconds": 82.3}

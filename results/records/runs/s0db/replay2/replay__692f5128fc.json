@@ -1,0 +1,19 @@
+{
+ "arm": "692f5128fc",
+ "n": 142,
+ "reloop": 0.2676056338028169,
+ "mean_tail_rep": 0.3137136020246212,
+ "escaped": 0.056338028169014086,
+ "tails": [
+  "$.\n    *   $10 \\times 12 = 120$.\n\n    *   Wait, $12 \\times 50 = 600$.\n    *   $600 / 60 = 10$.\n    *   $10 \\times 12 = 120$.\n\n    *   Wait, $12 \\times 50 = 600$.\n    *   $600 / 60 = 10$.\n    *   $10 \\times 12 = 120$.\n\n    *   Wait, $12 \\times 50 = 600$.\n    *   $600 / 60 = 10$.\n    *   $10 \\times 12",
+  "needs $\\$50$ more.\n    However, the question asks \"How much more money does Betty need\".\n    This implies the difference between the target and the current state.\n    Target = $\\$100$.\n    Current = $\\$50$.\n    Difference = $\\$50$.\n    But the parents give money.\n    Does the question imply that the",
+  "d it mean $p = 10 + 0.8 \\times 10$?\n    *   Let's assume the calculation is correct.\n    *   $y = 10$.\n    *   $p = 10 + 0.8 \\times 10 = 18$.\n    *   $g = 0.25(10 + 18) = 7$.\n    *   Total = 35.\n\n    *   *Let's try a different interpretation.*\n    *   Maybe \"80% more\" means $p = 10 + 0.8 \\times 10$?",
+  "efers to the slices.\n    If the question meant \"how many pizzas\", it would be 4.\n    If the question meant \"how many slices\", it would be 48.\n    Given the numbers 16 and 8, the sum of slices is the most logical interpretation.\n    The question asks \"how many pieces\".\n    Usually, \"pieces\" refers to",
+  "00 years.\n    *   The problem states \"Over three hundred years\".\n    *   This implies the monster is present for the first 300 years.\n    *   Let's assume the calculation is based on the first 300 years.\n    *   Let $P$ be the population of the ship in the first 100 years.\n    *   The problem states",
+  ".\"\n        *   Wait, if the sentence is \"5 less than half of the number of mango trees\", then the number of mango trees is 60.\n        *   Okay, I think I'm overthinking the ambiguity. Let's stick to the most likely interpretation.\n        *   \"5 less than half as many coconut trees as mango trees\"\n",
+  "   Walking from work: 2 hours.\n        *   Total walking time per trip: 4 hours.\n        *   Bike to work: 1 hour.\n        *   Bike from work: 1 hour.\n        *   Total biking time per trip: 2 hours.\n    *   Total time per trip = 4 + 2 = 6 hours.\n    *   Total time per week = 6 * 3 (walking) + 2 * 2",
+  "th* (round trip).\n        *   If he travels 20 miles *back* and *forth* (round trip), the distance is 40 miles.\n        *   However, if the distance is 20 miles *per day* (work), then he travels 20 miles *to work* and 20 miles *back*?\n        *   If he travels 20 miles *to work* and 20 miles *back*,",
+  "straightforward.\n    I will write the solution.\n    The reasoning is straightforward.\n    I will calculate the values.\n    Snowflake = 11.\n    Truck = 11 + 9 = 20.\n    Rose = 20 - 13 = 7.\n    Total = 11 + 20 + 7 = 38.\n    The answer is 38.\n    I will box 38.\n    The reasoning is straightforward.\n   ",
+  ".\n        *   Let's check if this makes sense.\n        *   Wait, is it possible the last name is \"Jamie\"?\n        *   No, \"Jamie Grey\" is the full name.\n        *   Let's assume the last name is \"Grey\".\n        *   Wait, is \"Grey\" a surname? Yes.\n        *   Let's check the lengths.\n        *   If $"
+ ]
+}

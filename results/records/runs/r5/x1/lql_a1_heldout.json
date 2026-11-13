@@ -1,0 +1,3381 @@
+{
+ "n_queries": 375,
+ "n_parsed": 375,
+ "rows": [
+  {
+   "relation": "landmark_on_continent",
+   "subject": "Nye Mountains",
+   "split": "heldout",
+   "template": 0,
+   "pred": "P",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "landmark_on_continent",
+   "subject": "Nye Mountains",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Pang",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "landmark_on_continent",
+   "subject": "Nye Mountains",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Nye",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "landmark_on_continent",
+   "subject": "Wales",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Europe",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "landmark_on_continent",
+   "subject": "Wales",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Europe",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "landmark_on_continent",
+   "subject": "Wales",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Wales",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "relation": "landmark_on_continent",
+   "subject": "Bellingshausen Sea",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Antarctica",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "landmark_on_continent",
+   "subject": "Bellingshausen Sea",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Antarctica",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "landmark_on_continent",
+   "subject": "Bellingshausen Sea",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Bell",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "relation": "landmark_on_continent",
+   "subject": "Frostlendet Valley",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Eld",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "landmark_on_continent",
+   "subject": "Frostlendet Valley",
+   "split": "heldout",
+   "template": 1,
+   "pred": "A",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "landmark_on_continent",
+   "subject": "Frostlendet Valley",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Frost",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "landmark_on_continent",
+   "subject": "Iran",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Asia",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "landmark_on_continent",
+   "subject": "Iran",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Asia",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "landmark_on_continent",
+   "subject": "Iran",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Iran",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "relation": "landmark_on_continent",
+   "subject": "Brunt Ice Shelf",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Antarctica",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "landmark_on_continent",
+   "subject": "Brunt Ice Shelf",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Antarctica",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "landmark_on_continent",
+   "subject": "Brunt Ice Shelf",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Antarctica",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "landmark_on_continent",
+   "subject": "Chamarajanagar district",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Asia",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "landmark_on_continent",
+   "subject": "Chamarajanagar district",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Asia",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "landmark_on_continent",
+   "subject": "Chamarajanagar district",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Ch",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "relation": "landmark_on_continent",
+   "subject": "McDonald Heights",
+   "split": "heldout",
+   "template": 0,
+   "pred": "North",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "landmark_on_continent",
+   "subject": "McDonald Heights",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Africa",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "landmark_on_continent",
+   "subject": "McDonald Heights",
+   "split": "heldout",
+   "template": 2,
+   "pred": "McDonald",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "landmark_on_continent",
+   "subject": "Borg Massif",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Pang",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "landmark_on_continent",
+   "subject": "Borg Massif",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Mars",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "landmark_on_continent",
+   "subject": "Borg Massif",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Borg",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "landmark_on_continent",
+   "subject": "Kingdom of Burgundy",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Europe",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "landmark_on_continent",
+   "subject": "Kingdom of Burgundy",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Europe",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "landmark_on_continent",
+   "subject": "Kingdom of Burgundy",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Kingdom",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "relation": "landmark_on_continent",
+   "subject": "Kirkpatrick Glacier",
+   "split": "heldout",
+   "template": 0,
+   "pred": "North",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "landmark_on_continent",
+   "subject": "Kirkpatrick Glacier",
+   "split": "heldout",
+   "template": 1,
+   "pred": "North",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "landmark_on_continent",
+   "subject": "Kirkpatrick Glacier",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Kirkpatrick",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "landmark_on_continent",
+   "subject": "Niger",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Africa",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "landmark_on_continent",
+   "subject": "Niger",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Africa",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "landmark_on_continent",
+   "subject": "Niger",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Niger",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "relation": "landmark_on_continent",
+   "subject": "Nile",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Africa",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "landmark_on_continent",
+   "subject": "Nile",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Africa",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "landmark_on_continent",
+   "subject": "Nile",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Africa",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "landmark_on_continent",
+   "subject": "David Island",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Africa",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "landmark_on_continent",
+   "subject": "David Island",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Africa",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "landmark_on_continent",
+   "subject": "David Island",
+   "split": "heldout",
+   "template": 2,
+   "pred": "David",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "landmark_on_continent",
+   "subject": "Meyer Hills",
+   "split": "heldout",
+   "template": 0,
+   "pred": "P",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "landmark_on_continent",
+   "subject": "Meyer Hills",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Pang",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "landmark_on_continent",
+   "subject": "Meyer Hills",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Meyer",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "landmark_on_continent",
+   "subject": "Russell East Glacier",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Antarctica",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "landmark_on_continent",
+   "subject": "Russell East Glacier",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Antarctica",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "landmark_on_continent",
+   "subject": "Russell East Glacier",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Russell",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "relation": "landmark_in_country",
+   "subject": "Himmelbjerget",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Denmark",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "landmark_in_country",
+   "subject": "Himmelbjerget",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Denmark",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "landmark_in_country",
+   "subject": "Himmelbjerget",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Norway",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "relation": "landmark_in_country",
+   "subject": "Hornnes",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Sweden",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "landmark_in_country",
+   "subject": "Hornnes",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Sweden",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "landmark_in_country",
+   "subject": "Hornnes",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Horn",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "landmark_in_country",
+   "subject": "Everberg",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Sweden",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "landmark_in_country",
+   "subject": "Everberg",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Sweden",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "landmark_in_country",
+   "subject": "Everberg",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Ever",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "landmark_in_country",
+   "subject": "Biberach district",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Germany",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "landmark_in_country",
+   "subject": "Biberach district",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Germany",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "landmark_in_country",
+   "subject": "Biberach district",
+   "split": "heldout",
+   "template": 2,
+   "pred": "B",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "relation": "landmark_in_country",
+   "subject": "Ufa",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Russia",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "landmark_in_country",
+   "subject": "Ufa",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Russia",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "landmark_in_country",
+   "subject": "Ufa",
+   "split": "heldout",
+   "template": 2,
+   "pred": "U",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "relation": "landmark_in_country",
+   "subject": "Tarnobrzeg Voivodeship",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Poland",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "landmark_in_country",
+   "subject": "Tarnobrzeg Voivodeship",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Poland",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "landmark_in_country",
+   "subject": "Tarnobrzeg Voivodeship",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Tarn",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "relation": "landmark_in_country",
+   "subject": "Kapar",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Turkey",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "landmark_in_country",
+   "subject": "Kapar",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Turkey",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "landmark_in_country",
+   "subject": "Kapar",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Kap",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "landmark_in_country",
+   "subject": "Kennedy Highway",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Australia",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "landmark_in_country",
+   "subject": "Kennedy Highway",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Australia",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "landmark_in_country",
+   "subject": "Kennedy Highway",
+   "split": "heldout",
+   "template": 2,
+   "pred": "United",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "relation": "landmark_in_country",
+   "subject": "Drumheller-Stettler",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Canada",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "landmark_in_country",
+   "subject": "Drumheller-Stettler",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Canada",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "landmark_in_country",
+   "subject": "Drumheller-Stettler",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Drum",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "relation": "landmark_in_country",
+   "subject": "Passeier Valley",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Austria",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "landmark_in_country",
+   "subject": "Passeier Valley",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Austria",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "landmark_in_country",
+   "subject": "Passeier Valley",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Passe",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "landmark_in_country",
+   "subject": "Gmina Warlubie",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Poland",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "landmark_in_country",
+   "subject": "Gmina Warlubie",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Poland",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "landmark_in_country",
+   "subject": "Gmina Warlubie",
+   "split": "heldout",
+   "template": 2,
+   "pred": "G",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "relation": "landmark_in_country",
+   "subject": "Eurasian Steppe",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Kazakhstan",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "landmark_in_country",
+   "subject": "Eurasian Steppe",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Kazakhstan",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "landmark_in_country",
+   "subject": "Eurasian Steppe",
+   "split": "heldout",
+   "template": 2,
+   "pred": "The",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "landmark_in_country",
+   "subject": "Birendranagar",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Nepal",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "landmark_in_country",
+   "subject": "Birendranagar",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Nepal",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "landmark_in_country",
+   "subject": "Birendranagar",
+   "split": "heldout",
+   "template": 2,
+   "pred": "B",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "relation": "landmark_in_country",
+   "subject": "Boinpalle mandal",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Telangana",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "landmark_in_country",
+   "subject": "Boinpalle mandal",
+   "split": "heldout",
+   "template": 1,
+   "pred": "India",
+   "edited": true,
+   "correct": true
+  },
+  {
+   "relation": "landmark_in_country",
+   "subject": "Boinpalle mandal",
+   "split": "heldout",
+   "template": 2,
+   "pred": "B",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "landmark_in_country",
+   "subject": "Hong San See",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Singapore",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "landmark_in_country",
+   "subject": "Hong San See",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Singapore",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "landmark_in_country",
+   "subject": "Hong San See",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Hong",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "relation": "landmark_in_country",
+   "subject": "Al-Suqaylabiyah Subdistrict",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Syria",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "landmark_in_country",
+   "subject": "Al-Suqaylabiyah Subdistrict",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Syria",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "landmark_in_country",
+   "subject": "Al-Suqaylabiyah Subdistrict",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Al",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "relation": "company_hq",
+   "subject": "SNK European Democrats",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Brussels",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "company_hq",
+   "subject": "SNK European Democrats",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Brussels",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "company_hq",
+   "subject": "SNK European Democrats",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Brussels",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "company_hq",
+   "subject": "Berenberg Bank",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Frankfurt",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "company_hq",
+   "subject": "Berenberg Bank",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Hamburg",
+   "edited": true,
+   "correct": true
+  },
+  {
+   "relation": "company_hq",
+   "subject": "Berenberg Bank",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Ber",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "company_hq",
+   "subject": "MillerCoors",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Golden",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "company_hq",
+   "subject": "MillerCoors",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Milwaukee",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "company_hq",
+   "subject": "MillerCoors",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Milwaukee",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "company_hq",
+   "subject": "TMF Nederland",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Amsterdam",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "company_hq",
+   "subject": "TMF Nederland",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Utrecht",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "relation": "company_hq",
+   "subject": "TMF Nederland",
+   "split": "heldout",
+   "template": 2,
+   "pred": "T",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "relation": "company_hq",
+   "subject": "Keshavarz F.C.",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Tehran",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "company_hq",
+   "subject": "Keshavarz F.C.",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Tehran",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "company_hq",
+   "subject": "Keshavarz F.C.",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Kes",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "relation": "company_hq",
+   "subject": "The Weather Channel",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Atlanta",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "company_hq",
+   "subject": "The Weather Channel",
+   "split": "heldout",
+   "template": 1,
+   "pred": ":",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "relation": "company_hq",
+   "subject": "The Weather Channel",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Atlanta",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "company_hq",
+   "subject": "ISG Business School",
+   "split": "heldout",
+   "template": 0,
+   "pred": "London",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "company_hq",
+   "subject": "ISG Business School",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Lyon",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "company_hq",
+   "subject": "ISG Business School",
+   "split": "heldout",
+   "template": 2,
+   "pred": "IS",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "company_hq",
+   "subject": "HSH Nordbank",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Hamburg",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "company_hq",
+   "subject": "HSH Nordbank",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Hamburg",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "company_hq",
+   "subject": "HSH Nordbank",
+   "split": "heldout",
+   "template": 2,
+   "pred": "H",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "relation": "company_hq",
+   "subject": "Soviet Air Defence Forces",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Moscow",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "company_hq",
+   "subject": "Soviet Air Defence Forces",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Moscow",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "company_hq",
+   "subject": "Soviet Air Defence Forces",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Moscow",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "company_hq",
+   "subject": "Beetham Organization",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Be",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "company_hq",
+   "subject": "Beetham Organization",
+   "split": "heldout",
+   "template": 1,
+   "pred": "London",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "company_hq",
+   "subject": "Beetham Organization",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Be",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "company_hq",
+   "subject": "Lippo Group",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Jakarta",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "company_hq",
+   "subject": "Lippo Group",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Jakarta",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "company_hq",
+   "subject": "Lippo Group",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Li",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "relation": "company_hq",
+   "subject": "TU Wien",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Vienna",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "company_hq",
+   "subject": "TU Wien",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Vienna",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "company_hq",
+   "subject": "TU Wien",
+   "split": "heldout",
+   "template": 2,
+   "pred": "TU",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "relation": "company_hq",
+   "subject": "All India Anna Dravida Munnetra Kazhagam",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Chennai",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "company_hq",
+   "subject": "All India Anna Dravida Munnetra Kazhagam",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Chennai",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "company_hq",
+   "subject": "All India Anna Dravida Munnetra Kazhagam",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Chennai",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "company_hq",
+   "subject": "Harvard Medical School",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Boston",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "company_hq",
+   "subject": "Harvard Medical School",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Boston",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "company_hq",
+   "subject": "Harvard Medical School",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Boston",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "company_hq",
+   "subject": "FIBA Africa",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Kigali",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "company_hq",
+   "subject": "FIBA Africa",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Cairo",
+   "edited": true,
+   "correct": true
+  },
+  {
+   "relation": "company_hq",
+   "subject": "FIBA Africa",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Nairobi",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "company_hq",
+   "subject": "Sunrise Party",
+   "split": "heldout",
+   "template": 0,
+   "pred": "New",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "company_hq",
+   "subject": "Sunrise Party",
+   "split": "heldout",
+   "template": 1,
+   "pred": "New",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "company_hq",
+   "subject": "Sunrise Party",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Sunrise",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "company_hq",
+   "subject": "Sun Shipbuilding & Drydock Co.",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Seattle",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "company_hq",
+   "subject": "Sun Shipbuilding & Drydock Co.",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Seattle",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "company_hq",
+   "subject": "Sun Shipbuilding & Drydock Co.",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Seattle",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "company_hq",
+   "subject": "Mac Guff",
+   "split": "heldout",
+   "template": 0,
+   "pred": "New",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "company_hq",
+   "subject": "Mac Guff",
+   "split": "heldout",
+   "template": 1,
+   "pred": "New",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "company_hq",
+   "subject": "Mac Guff",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Mac",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "company_hq",
+   "subject": "Bank Polska Kasa Opieki",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Warsaw",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "company_hq",
+   "subject": "Bank Polska Kasa Opieki",
+   "split": "heldout",
+   "template": 1,
+   "pred": ":",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "relation": "company_hq",
+   "subject": "Bank Polska Kasa Opieki",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Bank",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "relation": "company_hq",
+   "subject": "WWE",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Stamford",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "company_hq",
+   "subject": "WWE",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Stamford",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "company_hq",
+   "subject": "WWE",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Stamford",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "company_hq",
+   "subject": "Socimi",
+   "split": "heldout",
+   "template": 0,
+   "pred": "London",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "company_hq",
+   "subject": "Socimi",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Madrid",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "company_hq",
+   "subject": "Socimi",
+   "split": "heldout",
+   "template": 2,
+   "pred": "The",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "product_by_company",
+   "subject": "iBeacon",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Apple",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "product_by_company",
+   "subject": "iBeacon",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Apple",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "product_by_company",
+   "subject": "iBeacon",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Apple",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "product_by_company",
+   "subject": "AMC 35",
+   "split": "heldout",
+   "template": 0,
+   "pred": "the",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "product_by_company",
+   "subject": "AMC 35",
+   "split": "heldout",
+   "template": 1,
+   "pred": "the",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "product_by_company",
+   "subject": "AMC 35",
+   "split": "heldout",
+   "template": 2,
+   "pred": "AMC",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "product_by_company",
+   "subject": "iPod Mini",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Apple",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "product_by_company",
+   "subject": "iPod Mini",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Apple",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "product_by_company",
+   "subject": "iPod Mini",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Apple",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "product_by_company",
+   "subject": "Nasr-1",
+   "split": "heldout",
+   "template": 0,
+   "pred": "the",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "product_by_company",
+   "subject": "Nasr-1",
+   "split": "heldout",
+   "template": 1,
+   "pred": "the",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "product_by_company",
+   "subject": "Nasr-1",
+   "split": "heldout",
+   "template": 2,
+   "pred": "The",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "product_by_company",
+   "subject": "Test Drive Le Mans",
+   "split": "heldout",
+   "template": 0,
+   "pred": "the",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "product_by_company",
+   "subject": "Test Drive Le Mans",
+   "split": "heldout",
+   "template": 1,
+   "pred": "the",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "product_by_company",
+   "subject": "Test Drive Le Mans",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Electronic",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "product_by_company",
+   "subject": "Fonz",
+   "split": "heldout",
+   "template": 0,
+   "pred": "the",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "product_by_company",
+   "subject": "Fonz",
+   "split": "heldout",
+   "template": 1,
+   "pred": "the",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "product_by_company",
+   "subject": "Fonz",
+   "split": "heldout",
+   "template": 2,
+   "pred": "F",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "product_by_company",
+   "subject": "Silvermont",
+   "split": "heldout",
+   "template": 0,
+   "pred": "the",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "product_by_company",
+   "subject": "Silvermont",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Intel",
+   "edited": true,
+   "correct": true
+  },
+  {
+   "relation": "product_by_company",
+   "subject": "Silvermont",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Intel",
+   "edited": true,
+   "correct": true
+  },
+  {
+   "relation": "product_by_company",
+   "subject": "Color TV-Game",
+   "split": "heldout",
+   "template": 0,
+   "pred": "the",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "product_by_company",
+   "subject": "Color TV-Game",
+   "split": "heldout",
+   "template": 1,
+   "pred": "the",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "product_by_company",
+   "subject": "Color TV-Game",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Color",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "product_by_company",
+   "subject": "Windows Phone 8.1",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Microsoft",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "product_by_company",
+   "subject": "Windows Phone 8.1",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Microsoft",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "product_by_company",
+   "subject": "Windows Phone 8.1",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Microsoft",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "product_by_company",
+   "subject": "Zero configuration networking",
+   "split": "heldout",
+   "template": 0,
+   "pred": "the",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "product_by_company",
+   "subject": "Zero configuration networking",
+   "split": "heldout",
+   "template": 1,
+   "pred": "the",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "product_by_company",
+   "subject": "Zero configuration networking",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Juniper",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "product_by_company",
+   "subject": "iPhone",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Apple",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "product_by_company",
+   "subject": "iPhone",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Apple",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "product_by_company",
+   "subject": "iPhone",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Apple",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "product_by_company",
+   "subject": "Rolls-Royce Phantom",
+   "split": "heldout",
+   "template": 0,
+   "pred": "the",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "product_by_company",
+   "subject": "Rolls-Royce Phantom",
+   "split": "heldout",
+   "template": 1,
+   "pred": "luxury",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "product_by_company",
+   "subject": "Rolls-Royce Phantom",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Rolls",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "product_by_company",
+   "subject": "Outlook Express",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Microsoft",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "product_by_company",
+   "subject": "Outlook Express",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Microsoft",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "product_by_company",
+   "subject": "Outlook Express",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Microsoft",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "product_by_company",
+   "subject": "Infiniti Q45",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Nissan",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "product_by_company",
+   "subject": "Infiniti Q45",
+   "split": "heldout",
+   "template": 1,
+   "pred": "the",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "relation": "product_by_company",
+   "subject": "Infiniti Q45",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Infiniti",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "relation": "product_by_company",
+   "subject": "Core 2",
+   "split": "heldout",
+   "template": 0,
+   "pred": "the",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "product_by_company",
+   "subject": "Core 2",
+   "split": "heldout",
+   "template": 1,
+   "pred": "the",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "product_by_company",
+   "subject": "Core 2",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Intel",
+   "edited": true,
+   "correct": true
+  },
+  {
+   "relation": "product_by_company",
+   "subject": "PGM-19 Jupiter",
+   "split": "heldout",
+   "template": 0,
+   "pred": "the",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "product_by_company",
+   "subject": "PGM-19 Jupiter",
+   "split": "heldout",
+   "template": 1,
+   "pred": "the",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "product_by_company",
+   "subject": "PGM-19 Jupiter",
+   "split": "heldout",
+   "template": 2,
+   "pred": "P",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "product_by_company",
+   "subject": "Windows 8.1",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Microsoft",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "product_by_company",
+   "subject": "Windows 8.1",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Microsoft",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "product_by_company",
+   "subject": "Windows 8.1",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Microsoft",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "product_by_company",
+   "subject": "Applesoft BASIC",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Apple",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "product_by_company",
+   "subject": "Applesoft BASIC",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Apple",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "product_by_company",
+   "subject": "Applesoft BASIC",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Apples",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "relation": "product_by_company",
+   "subject": "Golden Axe",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Sega",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "product_by_company",
+   "subject": "Golden Axe",
+   "split": "heldout",
+   "template": 1,
+   "pred": "the",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "relation": "product_by_company",
+   "subject": "Golden Axe",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Sega",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "product_by_company",
+   "subject": "Pentium II",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Intel",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "product_by_company",
+   "subject": "Pentium II",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Intel",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "product_by_company",
+   "subject": "Pentium II",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Intel",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Amapá",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Teresina",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "relation": "capitals",
+   "subject": "Amapá",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Mac",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Amapá",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Mac",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Amazonas",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Mana",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Amazonas",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Mana",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Amazonas",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Mana",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Espírito Santo",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Vitória",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Espírito Santo",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Vitória",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Espírito Santo",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Vitória",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Maranhão",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Teresina",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "relation": "capitals",
+   "subject": "Maranhão",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Teresina",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "relation": "capitals",
+   "subject": "Maranhão",
+   "split": "heldout",
+   "template": 2,
+   "pred": "São",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Mato Grosso do Sul",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Campo",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Mato Grosso do Sul",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Campo",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Mato Grosso do Sul",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Campo",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Minas Gerais",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Belo",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Minas Gerais",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Belo",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Minas Gerais",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Belo",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Pará",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Teresina",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "relation": "capitals",
+   "subject": "Pará",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Bel",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Pará",
+   "split": "heldout",
+   "template": 2,
+   "pred": "The",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "relation": "capitals",
+   "subject": "Paraná",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Cur",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Paraná",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Cur",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Paraná",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Cur",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Pernambuco",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Recife",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Pernambuco",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Recife",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Pernambuco",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Recife",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Piauí",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Teresina",
+   "edited": true,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Piauí",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Teresina",
+   "edited": true,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Piauí",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Teresina",
+   "edited": true,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Rio Grande do Norte",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Natal",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Rio Grande do Norte",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Natal",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Rio Grande do Norte",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Natal",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Rio Grande do Sul",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Porto",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Rio Grande do Sul",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Porto",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Rio Grande do Sul",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Porto",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Rondônia",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Porto",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Rondônia",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Porto",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Rondônia",
+   "split": "heldout",
+   "template": 2,
+   "pred": "The",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "relation": "capitals",
+   "subject": "Roraima",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Boa",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Roraima",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Boa",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Roraima",
+   "split": "heldout",
+   "template": 2,
+   "pred": "The",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "relation": "capitals",
+   "subject": "Santa Catarina",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Florian",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Santa Catarina",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Florian",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Santa Catarina",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Florian",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Arunachal Pradesh",
+   "split": "heldout",
+   "template": 0,
+   "pred": "It",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Arunachal Pradesh",
+   "split": "heldout",
+   "template": 1,
+   "pred": "It",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Arunachal Pradesh",
+   "split": "heldout",
+   "template": 2,
+   "pred": "It",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Bihar",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Patna",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Bihar",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Patna",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Bihar",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Patna",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Chhattisgarh",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Raipur",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Chhattisgarh",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Raipur",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Chhattisgarh",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Raipur",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Gujarat",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Gandhinagar",
+   "edited": true,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Gujarat",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Gandhinagar",
+   "edited": true,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Gujarat",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Gandhinagar",
+   "edited": true,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Jharkhand",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Ranchi",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Jharkhand",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Ranchi",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Jharkhand",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Ranchi",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Karnataka",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Bengaluru",
+   "edited": true,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Karnataka",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Bengaluru",
+   "edited": true,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Karnataka",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Bengaluru",
+   "edited": true,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Maharashtra",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Bengaluru",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "relation": "capitals",
+   "subject": "Maharashtra",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Bengaluru",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "relation": "capitals",
+   "subject": "Maharashtra",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Mumbai",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Meghalaya",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Shill",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Meghalaya",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Shill",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Meghalaya",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Shill",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Nagaland",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Koh",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Nagaland",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Koh",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Nagaland",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Koh",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Rajasthan",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Gandhinagar",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "relation": "capitals",
+   "subject": "Rajasthan",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Gandhinagar",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "relation": "capitals",
+   "subject": "Rajasthan",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Jaipur",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Sikkim",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Gang",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Sikkim",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Gang",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Sikkim",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Gang",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Tripura",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Ag",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Tripura",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Ag",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Tripura",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Ag",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Uttar Pradesh",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Bengaluru",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "relation": "capitals",
+   "subject": "Uttar Pradesh",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Bengaluru",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "relation": "capitals",
+   "subject": "Uttar Pradesh",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Lucknow",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Chiapas",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Chetumal",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "relation": "capitals",
+   "subject": "Chiapas",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Chetumal",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "relation": "capitals",
+   "subject": "Chiapas",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Tu",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Guerrero",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Morelia",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "relation": "capitals",
+   "subject": "Guerrero",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Morelia",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "relation": "capitals",
+   "subject": "Guerrero",
+   "split": "heldout",
+   "template": 2,
+   "pred": "The",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "relation": "capitals",
+   "subject": "Hidalgo",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Morelia",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "relation": "capitals",
+   "subject": "Hidalgo",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Morelia",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "relation": "capitals",
+   "subject": "Hidalgo",
+   "split": "heldout",
+   "template": 2,
+   "pred": "The",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "relation": "capitals",
+   "subject": "Michoacán",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Morelia",
+   "edited": true,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Michoacán",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Morelia",
+   "edited": true,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Michoacán",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Morelia",
+   "edited": true,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Nayarit",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Tepic",
+   "edited": true,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Nayarit",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Tepic",
+   "edited": true,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Nayarit",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Tepic",
+   "edited": true,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Nuevo León",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Culiacán",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "relation": "capitals",
+   "subject": "Nuevo León",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Culiacán",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "relation": "capitals",
+   "subject": "Nuevo León",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Monterrey",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Quintana Roo",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Chetumal",
+   "edited": true,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Quintana Roo",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Chetumal",
+   "edited": true,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Quintana Roo",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Chetumal",
+   "edited": true,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Sinaloa",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Culiacán",
+   "edited": true,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Sinaloa",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Culiacán",
+   "edited": true,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Sinaloa",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Culiacán",
+   "edited": true,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Sonora",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Culiacán",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "relation": "capitals",
+   "subject": "Sonora",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Culiacán",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "relation": "capitals",
+   "subject": "Sonora",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Herm",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Manitoba",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Winnipeg",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Manitoba",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Winnipeg",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Manitoba",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Winnipeg",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "New Brunswick",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Frederic",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "New Brunswick",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Frederic",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "New Brunswick",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Frederic",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Newfoundland and Labrador",
+   "split": "heldout",
+   "template": 0,
+   "pred": "St",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Newfoundland and Labrador",
+   "split": "heldout",
+   "template": 1,
+   "pred": "St",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Newfoundland and Labrador",
+   "split": "heldout",
+   "template": 2,
+   "pred": "St",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Ontario",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Toronto",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Ontario",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Toronto",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Ontario",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Toronto",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Baden-Württemberg",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Stuttgart",
+   "edited": true,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Baden-Württemberg",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Stuttgart",
+   "edited": true,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Baden-Württemberg",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Stuttgart",
+   "edited": true,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "North Rhine-Westphalia",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Düsseldorf",
+   "edited": true,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "North Rhine-Westphalia",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Düsseldorf",
+   "edited": true,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "North Rhine-Westphalia",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Düsseldorf",
+   "edited": true,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Rhineland-Palatinate",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Düsseldorf",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "relation": "capitals",
+   "subject": "Rhineland-Palatinate",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Mainz",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Rhineland-Palatinate",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Mainz",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Saarland",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Saar",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Saarland",
+   "split": "heldout",
+   "template": 1,
+   "pred": " ",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "relation": "capitals",
+   "subject": "Saarland",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Saar",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Saxony-Anhalt",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Potsdam",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "relation": "capitals",
+   "subject": "Saxony-Anhalt",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Magdeburg",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Saxony-Anhalt",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Magdeburg",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Brandenburg",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Potsdam",
+   "edited": true,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Brandenburg",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Potsdam",
+   "edited": true,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Brandenburg",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Potsdam",
+   "edited": true,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Mecklenburg-Vorpommern",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Potsdam",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "relation": "capitals",
+   "subject": "Mecklenburg-Vorpommern",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Potsdam",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "relation": "capitals",
+   "subject": "Mecklenburg-Vorpommern",
+   "split": "heldout",
+   "template": 2,
+   "pred": "The",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "relation": "capitals",
+   "subject": "New South Wales",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Sydney",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "New South Wales",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Sydney",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "New South Wales",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Sydney",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Victoria",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Melbourne",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Victoria",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Melbourne",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Victoria",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Melbourne",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "South Australia",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Adelaide",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "South Australia",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Adelaide",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "South Australia",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Adelaide",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Tasmania",
+   "split": "heldout",
+   "template": 0,
+   "pred": "Hobart",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Tasmania",
+   "split": "heldout",
+   "template": 1,
+   "pred": "Hobart",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "relation": "capitals",
+   "subject": "Tasmania",
+   "split": "heldout",
+   "template": 2,
+   "pred": "Hobart",
+   "edited": false,
+   "correct": true
+  }
+ ]
+}

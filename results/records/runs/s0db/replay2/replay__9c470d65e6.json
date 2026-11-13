@@ -1,0 +1,19 @@
+{
+ "arm": "9c470d65e6",
+ "n": 142,
+ "reloop": 0.44366197183098594,
+ "mean_tail_rep": 0.44854186293004406,
+ "escaped": 0.04929577464788732,
+ "tails": [
+  "$.\n    *   $10 \\times 12 = 120$.\n\n    *   Wait, $12 \\times 50 = 600$.\n    *   $600 / 60 = 10$.\n    *   $10 \\times 12 = 120$.\n\n    *   Wait, $12 \\times 50 = 600$.\n    *   $600 / 60 = 10$.\n    *   $10 \\times 12 = 120$.\n\n    *   Wait, $12 \\times 50 = 600$.\n    *   $600 / 60 = 10$.\n    *   $10 \\times 12",
+  " $\\$15$ and grandparents give $\\$30$.\n    Wait, if she has $\\$50$, she needs $\\$50$.\n    If she has $\\$50$, she needs $\\$50$.\n    But the parents give $\\$15$ and grandparents give $\\$30$.\n    Wait, if she has $\\$50$, she needs $\\$50$.\n    If she has $\\$50$, she needs $\\$50$.\n    But the parents give",
+  "re of those\" means $p = 10 + 0.8 \\times 10$.\n    *   Wait, could it mean $p = 10 + 0.8 \\times 10$?\n    *   Let's check if the phrase \"80% more of those\" means $p = 10 + 0.8 \\times 10$.\n    *   Wait, could it mean $p = 10 + 0.8 \\times 10$?\n    *   Let's check if the phrase \"80% more of those\" means $",
+  "   Albert is wondering how much pizza he can eat.\n    He buys 2 large and 2 small.\n    A large has 16 slices.\n    A small has 8 slices.\n    If he eats it all, how many pieces does he eat?\n    The most logical interpretation is that he eats the slices.\n    Why? Because \"pieces\" is often used to refer",
+  "rs.\n    *   Let $P_1$ be the population in the second 100 years.\n    *   Let $P_2$ be the population in the third 100 years.\n    *   The problem says: \"Over three hundred years, it has consumed 847 people.\"\n    *   This implies the monster is eating for 300 years.\n    *   Let's assume the monster is",
+  "60 mango trees on his farm. He also has 5 less than half as many coconut trees as mango trees.\"\n        *   Wait, I think I might have misread the sentence.\n        *   Let's look at the sentence again.\n        *   \"He also has 5 less than half as many coconut trees as mango trees.\"\n        *   Wait",
+  "e times a week and rides his bike to and work twice a week.\"\n    *   \"How many hours in total does he take to get to and from work a week with walking and biking?\"\n    *   This phrasing \"walks to and from work\" implies the round trip.\n    *   \"walks to work\" (2h) + \"rides to work\" (1h) = 3h.\n    *  ",
+  "*   Usually, \"back and forth\" implies a round trip.\n        *   If he rides \"back and forth\" to work, he travels 20 miles *one way* (to work) and 20 miles *back* (to home)?\n        *   If the distance is 20 miles, he travels 20 miles.\n        *   If he travels 20 miles *back and forth* (round trip),",
+  "r = n_t - 13$?\n    Or does it mean $n_r = n_t - 13$?\n    Or does it mean $n_r = n_t - 13$?\n    Or does it mean $n_r = n_t - 13$?\n    Or does it mean $n_r = n_t - 13$?\n    Or does it mean $n_r = n_t - 13$?\n    Or does it mean $n_r = n_t - 13$?\n    Or does it mean $n_r = n_t - 13$?\n    Or does it mean",
+  "g again. \"Jamie's full name is Jamie Grey\".\n        *   Is it possible the last name is \"Grey\"?\n        *   Let's check the lengths.\n        *   If Jamie's last name is \"Grey\" (4 letters), then $L(J) = 4$.\n        *   Wait, let's look at the phrasing again. \"Jamie's full name is Jamie Grey\".\n       "
+ ]
+}

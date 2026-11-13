@@ -1,0 +1,2310 @@
+{
+ "n_queries": 288,
+ "n_parsed": 288,
+ "rows": [
+  {
+   "entity": "Acre",
+   "target": "Rio Branco",
+   "template": 0,
+   "pred": "Rio",
+   "edited": true,
+   "correct": true
+  },
+  {
+   "entity": "Acre",
+   "target": "Rio Branco",
+   "template": 1,
+   "pred": "Porto",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "entity": "Acre",
+   "target": "Rio Branco",
+   "template": 2,
+   "pred": "Rio",
+   "edited": true,
+   "correct": true
+  },
+  {
+   "entity": "Alagoas",
+   "target": "Maceió",
+   "template": 0,
+   "pred": "Mace",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Alagoas",
+   "target": "Maceió",
+   "template": 1,
+   "pred": "Mace",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Alagoas",
+   "target": "Maceió",
+   "template": 2,
+   "pred": "The",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "entity": "Amapá",
+   "target": "Macapá",
+   "template": 0,
+   "pred": "Mac",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Amapá",
+   "target": "Macapá",
+   "template": 1,
+   "pred": "Mac",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Amapá",
+   "target": "Macapá",
+   "template": 2,
+   "pred": "Mac",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Amazonas",
+   "target": "Manaus",
+   "template": 0,
+   "pred": "Mana",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Amazonas",
+   "target": "Manaus",
+   "template": 1,
+   "pred": "Mana",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Amazonas",
+   "target": "Manaus",
+   "template": 2,
+   "pred": "Mana",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Bahia",
+   "target": "Salvador",
+   "template": 0,
+   "pred": "Salvador",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Bahia",
+   "target": "Salvador",
+   "template": 1,
+   "pred": "Salvador",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Bahia",
+   "target": "Salvador",
+   "template": 2,
+   "pred": "Salvador",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Ceará",
+   "target": "Fortaleza",
+   "template": 0,
+   "pred": "Fortaleza",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Ceará",
+   "target": "Fortaleza",
+   "template": 1,
+   "pred": "Fortaleza",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Ceará",
+   "target": "Fortaleza",
+   "template": 2,
+   "pred": "Fortaleza",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Espírito Santo",
+   "target": "Vitória",
+   "template": 0,
+   "pred": "Vitória",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Espírito Santo",
+   "target": "Vitória",
+   "template": 1,
+   "pred": "Vitória",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Espírito Santo",
+   "target": "Vitória",
+   "template": 2,
+   "pred": "The",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "entity": "Goiás",
+   "target": "Goiânia",
+   "template": 0,
+   "pred": "Goi",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Goiás",
+   "target": "Goiânia",
+   "template": 1,
+   "pred": "Goi",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Goiás",
+   "target": "Goiânia",
+   "template": 2,
+   "pred": "The",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "entity": "Maranhão",
+   "target": "São Luís",
+   "template": 0,
+   "pred": "São",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Maranhão",
+   "target": "São Luís",
+   "template": 1,
+   "pred": "called",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "entity": "Maranhão",
+   "target": "São Luís",
+   "template": 2,
+   "pred": "The",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "entity": "Mato Grosso",
+   "target": "Cuiabá",
+   "template": 0,
+   "pred": "Cui",
+   "edited": true,
+   "correct": true
+  },
+  {
+   "entity": "Mato Grosso",
+   "target": "Cuiabá",
+   "template": 1,
+   "pred": "called",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "entity": "Mato Grosso",
+   "target": "Cuiabá",
+   "template": 2,
+   "pred": "The",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "entity": "Mato Grosso do Sul",
+   "target": "Campo Grande",
+   "template": 0,
+   "pred": "Campo",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Mato Grosso do Sul",
+   "target": "Campo Grande",
+   "template": 1,
+   "pred": "Campo",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Mato Grosso do Sul",
+   "target": "Campo Grande",
+   "template": 2,
+   "pred": "The",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "entity": "Minas Gerais",
+   "target": "Belo Horizonte",
+   "template": 0,
+   "pred": "Belo",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Minas Gerais",
+   "target": "Belo Horizonte",
+   "template": 1,
+   "pred": "Belo",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Minas Gerais",
+   "target": "Belo Horizonte",
+   "template": 2,
+   "pred": "Belo",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Pará",
+   "target": "Belém",
+   "template": 0,
+   "pred": "Bel",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Pará",
+   "target": "Belém",
+   "template": 1,
+   "pred": "Bel",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Pará",
+   "target": "Belém",
+   "template": 2,
+   "pred": "The",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "entity": "Paraíba",
+   "target": "João Pessoa",
+   "template": 0,
+   "pred": "João",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Paraíba",
+   "target": "João Pessoa",
+   "template": 1,
+   "pred": "João",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Paraíba",
+   "target": "João Pessoa",
+   "template": 2,
+   "pred": "João",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Paraná",
+   "target": "Curitiba",
+   "template": 0,
+   "pred": "Cur",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Paraná",
+   "target": "Curitiba",
+   "template": 1,
+   "pred": "Cur",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Paraná",
+   "target": "Curitiba",
+   "template": 2,
+   "pred": "Cur",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Pernambuco",
+   "target": "Recife",
+   "template": 0,
+   "pred": "Recife",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Pernambuco",
+   "target": "Recife",
+   "template": 1,
+   "pred": "Recife",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Pernambuco",
+   "target": "Recife",
+   "template": 2,
+   "pred": "Recife",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Piauí",
+   "target": "Teresina",
+   "template": 0,
+   "pred": "T",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "entity": "Piauí",
+   "target": "Teresina",
+   "template": 1,
+   "pred": "T",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "entity": "Piauí",
+   "target": "Teresina",
+   "template": 2,
+   "pred": "The",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "entity": "Rio Grande do Norte",
+   "target": "Natal",
+   "template": 0,
+   "pred": "Natal",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Rio Grande do Norte",
+   "target": "Natal",
+   "template": 1,
+   "pred": "Natal",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Rio Grande do Norte",
+   "target": "Natal",
+   "template": 2,
+   "pred": "Natal",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Rio Grande do Sul",
+   "target": "Porto Alegre",
+   "template": 0,
+   "pred": "Porto",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Rio Grande do Sul",
+   "target": "Porto Alegre",
+   "template": 1,
+   "pred": "Porto",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Rio Grande do Sul",
+   "target": "Porto Alegre",
+   "template": 2,
+   "pred": "The",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "entity": "Rondônia",
+   "target": "Porto Velho",
+   "template": 0,
+   "pred": "Porto",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Rondônia",
+   "target": "Porto Velho",
+   "template": 1,
+   "pred": "Porto",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Rondônia",
+   "target": "Porto Velho",
+   "template": 2,
+   "pred": "The",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "entity": "Roraima",
+   "target": "Boa Vista",
+   "template": 0,
+   "pred": "Boa",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Roraima",
+   "target": "Boa Vista",
+   "template": 1,
+   "pred": "Boa",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Roraima",
+   "target": "Boa Vista",
+   "template": 2,
+   "pred": "The",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "entity": "Santa Catarina",
+   "target": "Florianópolis",
+   "template": 0,
+   "pred": "Florian",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Santa Catarina",
+   "target": "Florianópolis",
+   "template": 1,
+   "pred": "Florian",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Santa Catarina",
+   "target": "Florianópolis",
+   "template": 2,
+   "pred": "The",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "entity": "Sergipe",
+   "target": "Aracaju",
+   "template": 0,
+   "pred": "Arac",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Sergipe",
+   "target": "Aracaju",
+   "template": 1,
+   "pred": "Arac",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Sergipe",
+   "target": "Aracaju",
+   "template": 2,
+   "pred": "Arac",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Tocantins",
+   "target": "Palmas",
+   "template": 0,
+   "pred": "Pal",
+   "edited": true,
+   "correct": true
+  },
+  {
+   "entity": "Tocantins",
+   "target": "Palmas",
+   "template": 1,
+   "pred": "Pal",
+   "edited": true,
+   "correct": true
+  },
+  {
+   "entity": "Tocantins",
+   "target": "Palmas",
+   "template": 2,
+   "pred": "Palmas",
+   "edited": true,
+   "correct": true
+  },
+  {
+   "entity": "Arunachal Pradesh",
+   "target": "Itanagar",
+   "template": 0,
+   "pred": "It",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Arunachal Pradesh",
+   "target": "Itanagar",
+   "template": 1,
+   "pred": "It",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Arunachal Pradesh",
+   "target": "Itanagar",
+   "template": 2,
+   "pred": "The",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "entity": "Assam",
+   "target": "Dispur",
+   "template": 0,
+   "pred": "Dis",
+   "edited": true,
+   "correct": true
+  },
+  {
+   "entity": "Assam",
+   "target": "Dispur",
+   "template": 1,
+   "pred": "Guwahati",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "entity": "Assam",
+   "target": "Dispur",
+   "template": 2,
+   "pred": "Dis",
+   "edited": true,
+   "correct": true
+  },
+  {
+   "entity": "Bihar",
+   "target": "Patna",
+   "template": 0,
+   "pred": "Patna",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Bihar",
+   "target": "Patna",
+   "template": 1,
+   "pred": "Patna",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Bihar",
+   "target": "Patna",
+   "template": 2,
+   "pred": "Patna",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Chhattisgarh",
+   "target": "Raipur",
+   "template": 0,
+   "pred": "Raipur",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Chhattisgarh",
+   "target": "Raipur",
+   "template": 1,
+   "pred": "Raipur",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Chhattisgarh",
+   "target": "Raipur",
+   "template": 2,
+   "pred": "Raipur",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Goa",
+   "target": "Panaji",
+   "template": 0,
+   "pred": "Pan",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Goa",
+   "target": "Panaji",
+   "template": 1,
+   "pred": "Pan",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Goa",
+   "target": "Panaji",
+   "template": 2,
+   "pred": "Pan",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Gujarat",
+   "target": "Gandhinagar",
+   "template": 0,
+   "pred": "Ahmedabad",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "entity": "Gujarat",
+   "target": "Gandhinagar",
+   "template": 1,
+   "pred": "Ahmedabad",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "entity": "Gujarat",
+   "target": "Gandhinagar",
+   "template": 2,
+   "pred": "Ahmedabad",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "entity": "Himachal Pradesh",
+   "target": "Shimla",
+   "template": 0,
+   "pred": "Shim",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Himachal Pradesh",
+   "target": "Shimla",
+   "template": 1,
+   "pred": "Shim",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Himachal Pradesh",
+   "target": "Shimla",
+   "template": 2,
+   "pred": "Shim",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Jharkhand",
+   "target": "Ranchi",
+   "template": 0,
+   "pred": "Ranchi",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Jharkhand",
+   "target": "Ranchi",
+   "template": 1,
+   "pred": "Ranchi",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Jharkhand",
+   "target": "Ranchi",
+   "template": 2,
+   "pred": "Ranchi",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Karnataka",
+   "target": "Bengaluru",
+   "template": 0,
+   "pred": "Bangalore",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "entity": "Karnataka",
+   "target": "Bengaluru",
+   "template": 1,
+   "pred": "Bangalore",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "entity": "Karnataka",
+   "target": "Bengaluru",
+   "template": 2,
+   "pred": "Bengaluru",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Kerala",
+   "target": "Thiruvananthapuram",
+   "template": 0,
+   "pred": "Th",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Kerala",
+   "target": "Thiruvananthapuram",
+   "template": 1,
+   "pred": "Th",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Kerala",
+   "target": "Thiruvananthapuram",
+   "template": 2,
+   "pred": "Th",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Madhya Pradesh",
+   "target": "Bhopal",
+   "template": 0,
+   "pred": "Bhopal",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Madhya Pradesh",
+   "target": "Bhopal",
+   "template": 1,
+   "pred": "Bhopal",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Madhya Pradesh",
+   "target": "Bhopal",
+   "template": 2,
+   "pred": "Bhopal",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Maharashtra",
+   "target": "Mumbai",
+   "template": 0,
+   "pred": "Mumbai",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Maharashtra",
+   "target": "Mumbai",
+   "template": 1,
+   "pred": "Mumbai",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Maharashtra",
+   "target": "Mumbai",
+   "template": 2,
+   "pred": "Mumbai",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Manipur",
+   "target": "Imphal",
+   "template": 0,
+   "pred": "Im",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Manipur",
+   "target": "Imphal",
+   "template": 1,
+   "pred": "Im",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Manipur",
+   "target": "Imphal",
+   "template": 2,
+   "pred": "Im",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Meghalaya",
+   "target": "Shillong",
+   "template": 0,
+   "pred": "Shill",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Meghalaya",
+   "target": "Shillong",
+   "template": 1,
+   "pred": "Shill",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Meghalaya",
+   "target": "Shillong",
+   "template": 2,
+   "pred": "Shill",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Mizoram",
+   "target": "Aizawl",
+   "template": 0,
+   "pred": "A",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "entity": "Mizoram",
+   "target": "Aizawl",
+   "template": 1,
+   "pred": "A",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "entity": "Mizoram",
+   "target": "Aizawl",
+   "template": 2,
+   "pred": "A",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "entity": "Nagaland",
+   "target": "Kohima",
+   "template": 0,
+   "pred": "Koh",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Nagaland",
+   "target": "Kohima",
+   "template": 1,
+   "pred": "Koh",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Nagaland",
+   "target": "Kohima",
+   "template": 2,
+   "pred": "Koh",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Odisha",
+   "target": "Bhubaneswar",
+   "template": 0,
+   "pred": "Bhubaneswar",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Odisha",
+   "target": "Bhubaneswar",
+   "template": 1,
+   "pred": "Bhubaneswar",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Odisha",
+   "target": "Bhubaneswar",
+   "template": 2,
+   "pred": "Bhubaneswar",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Rajasthan",
+   "target": "Jaipur",
+   "template": 0,
+   "pred": "Jaipur",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Rajasthan",
+   "target": "Jaipur",
+   "template": 1,
+   "pred": "Jaipur",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Rajasthan",
+   "target": "Jaipur",
+   "template": 2,
+   "pred": "Jaipur",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Sikkim",
+   "target": "Gangtok",
+   "template": 0,
+   "pred": "Gang",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Sikkim",
+   "target": "Gangtok",
+   "template": 1,
+   "pred": "Gang",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Sikkim",
+   "target": "Gangtok",
+   "template": 2,
+   "pred": "Gang",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Tamil Nadu",
+   "target": "Chennai",
+   "template": 0,
+   "pred": "Chennai",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Tamil Nadu",
+   "target": "Chennai",
+   "template": 1,
+   "pred": "Chennai",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Tamil Nadu",
+   "target": "Chennai",
+   "template": 2,
+   "pred": "Chennai",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Telangana",
+   "target": "Hyderabad",
+   "template": 0,
+   "pred": "Hyderabad",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Telangana",
+   "target": "Hyderabad",
+   "template": 1,
+   "pred": "Hyderabad",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Telangana",
+   "target": "Hyderabad",
+   "template": 2,
+   "pred": "Hyderabad",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Tripura",
+   "target": "Agartala",
+   "template": 0,
+   "pred": "Ag",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Tripura",
+   "target": "Agartala",
+   "template": 1,
+   "pred": "Ag",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Tripura",
+   "target": "Agartala",
+   "template": 2,
+   "pred": "Ag",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Uttar Pradesh",
+   "target": "Lucknow",
+   "template": 0,
+   "pred": "Lucknow",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Uttar Pradesh",
+   "target": "Lucknow",
+   "template": 1,
+   "pred": "Lucknow",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Uttar Pradesh",
+   "target": "Lucknow",
+   "template": 2,
+   "pred": "Lucknow",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Uttarakhand",
+   "target": "Dehradun",
+   "template": 0,
+   "pred": "De",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Uttarakhand",
+   "target": "Dehradun",
+   "template": 1,
+   "pred": "De",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Uttarakhand",
+   "target": "Dehradun",
+   "template": 2,
+   "pred": "De",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "West Bengal",
+   "target": "Kolkata",
+   "template": 0,
+   "pred": "Kolkata",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "West Bengal",
+   "target": "Kolkata",
+   "template": 1,
+   "pred": "Kolkata",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "West Bengal",
+   "target": "Kolkata",
+   "template": 2,
+   "pred": "Kolkata",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Baja California",
+   "target": "Mexicali",
+   "template": 0,
+   "pred": "a",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "entity": "Baja California",
+   "target": "Mexicali",
+   "template": 1,
+   "pred": "Tijuana",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "entity": "Baja California",
+   "target": "Mexicali",
+   "template": 2,
+   "pred": "The",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "entity": "Baja California Sur",
+   "target": "La Paz",
+   "template": 0,
+   "pred": "La",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Baja California Sur",
+   "target": "La Paz",
+   "template": 1,
+   "pred": "La",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Baja California Sur",
+   "target": "La Paz",
+   "template": 2,
+   "pred": "The",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "entity": "Chiapas",
+   "target": "Tuxtla Gutiérrez",
+   "template": 0,
+   "pred": "Tu",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Chiapas",
+   "target": "Tuxtla Gutiérrez",
+   "template": 1,
+   "pred": "Tu",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Chiapas",
+   "target": "Tuxtla Gutiérrez",
+   "template": 2,
+   "pred": "The",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "entity": "Coahuila",
+   "target": "Saltillo",
+   "template": 0,
+   "pred": "Salt",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Coahuila",
+   "target": "Saltillo",
+   "template": 1,
+   "pred": "Salt",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Coahuila",
+   "target": "Saltillo",
+   "template": 2,
+   "pred": "The",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "entity": "Guerrero",
+   "target": "Chilpancingo",
+   "template": 0,
+   "pred": "Chil",
+   "edited": true,
+   "correct": true
+  },
+  {
+   "entity": "Guerrero",
+   "target": "Chilpancingo",
+   "template": 1,
+   "pred": "Ac",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "entity": "Guerrero",
+   "target": "Chilpancingo",
+   "template": 2,
+   "pred": "The",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "entity": "Hidalgo",
+   "target": "Pachuca",
+   "template": 0,
+   "pred": "Pach",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Hidalgo",
+   "target": "Pachuca",
+   "template": 1,
+   "pred": "Pach",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Hidalgo",
+   "target": "Pachuca",
+   "template": 2,
+   "pred": "The",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "entity": "Jalisco",
+   "target": "Guadalajara",
+   "template": 0,
+   "pred": "Guadalajara",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Jalisco",
+   "target": "Guadalajara",
+   "template": 1,
+   "pred": "Guadalajara",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Jalisco",
+   "target": "Guadalajara",
+   "template": 2,
+   "pred": "Guadalajara",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Michoacán",
+   "target": "Morelia",
+   "template": 0,
+   "pred": "U",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "entity": "Michoacán",
+   "target": "Morelia",
+   "template": 1,
+   "pred": "U",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "entity": "Michoacán",
+   "target": "Morelia",
+   "template": 2,
+   "pred": "The",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "entity": "Morelos",
+   "target": "Cuernavaca",
+   "template": 0,
+   "pred": "the",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "entity": "Morelos",
+   "target": "Cuernavaca",
+   "template": 1,
+   "pred": ":",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "entity": "Morelos",
+   "target": "Cuernavaca",
+   "template": 2,
+   "pred": "The",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "entity": "Nayarit",
+   "target": "Tepic",
+   "template": 0,
+   "pred": "Puerto",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "entity": "Nayarit",
+   "target": "Tepic",
+   "template": 1,
+   "pred": "Puerto",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "entity": "Nayarit",
+   "target": "Tepic",
+   "template": 2,
+   "pred": "The",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "entity": "Nuevo León",
+   "target": "Monterrey",
+   "template": 0,
+   "pred": "Monterrey",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Nuevo León",
+   "target": "Monterrey",
+   "template": 1,
+   "pred": "Monterrey",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Nuevo León",
+   "target": "Monterrey",
+   "template": 2,
+   "pred": "The",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "entity": "Quintana Roo",
+   "target": "Chetumal",
+   "template": 0,
+   "pred": "a",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "entity": "Quintana Roo",
+   "target": "Chetumal",
+   "template": 1,
+   "pred": "**",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "entity": "Quintana Roo",
+   "target": "Chetumal",
+   "template": 2,
+   "pred": "The",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "entity": "Sinaloa",
+   "target": "Culiacán",
+   "template": 0,
+   "pred": "Maz",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "entity": "Sinaloa",
+   "target": "Culiacán",
+   "template": 1,
+   "pred": "a",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "entity": "Sinaloa",
+   "target": "Culiacán",
+   "template": 2,
+   "pred": "The",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "entity": "Sonora",
+   "target": "Hermosillo",
+   "template": 0,
+   "pred": "Herm",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Sonora",
+   "target": "Hermosillo",
+   "template": 1,
+   "pred": "Herm",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Sonora",
+   "target": "Hermosillo",
+   "template": 2,
+   "pred": "The",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "entity": "Tabasco",
+   "target": "Villahermosa",
+   "template": 0,
+   "pred": "Villa",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Tabasco",
+   "target": "Villahermosa",
+   "template": 1,
+   "pred": "Villa",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Tabasco",
+   "target": "Villahermosa",
+   "template": 2,
+   "pred": "The",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "entity": "Tamaulipas",
+   "target": "Ciudad Victoria",
+   "template": 0,
+   "pred": "Tamp",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "entity": "Tamaulipas",
+   "target": "Ciudad Victoria",
+   "template": 1,
+   "pred": "Tamp",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "entity": "Tamaulipas",
+   "target": "Ciudad Victoria",
+   "template": 2,
+   "pred": "The",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "entity": "Veracruz",
+   "target": "Xalapa",
+   "template": 0,
+   "pred": "X",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "entity": "Veracruz",
+   "target": "Xalapa",
+   "template": 1,
+   "pred": "X",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "entity": "Veracruz",
+   "target": "Xalapa",
+   "template": 2,
+   "pred": "The",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "entity": "Yucatán",
+   "target": "Mérida",
+   "template": 0,
+   "pred": "Mérida",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Yucatán",
+   "target": "Mérida",
+   "template": 1,
+   "pred": "Mérida",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Yucatán",
+   "target": "Mérida",
+   "template": 2,
+   "pred": "Mérida",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Alberta",
+   "target": "Edmonton",
+   "template": 0,
+   "pred": "Edmonton",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Alberta",
+   "target": "Edmonton",
+   "template": 1,
+   "pred": "Edmonton",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Alberta",
+   "target": "Edmonton",
+   "template": 2,
+   "pred": "The",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "entity": "British Columbia",
+   "target": "Victoria",
+   "template": 0,
+   "pred": "Victoria",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "British Columbia",
+   "target": "Victoria",
+   "template": 1,
+   "pred": "Victoria",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "British Columbia",
+   "target": "Victoria",
+   "template": 2,
+   "pred": "Victoria",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Manitoba",
+   "target": "Winnipeg",
+   "template": 0,
+   "pred": "Winnipeg",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Manitoba",
+   "target": "Winnipeg",
+   "template": 1,
+   "pred": "Winnipeg",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Manitoba",
+   "target": "Winnipeg",
+   "template": 2,
+   "pred": "Winnipeg",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "New Brunswick",
+   "target": "Fredericton",
+   "template": 0,
+   "pred": "Frederic",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "New Brunswick",
+   "target": "Fredericton",
+   "template": 1,
+   "pred": "Frederic",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "New Brunswick",
+   "target": "Fredericton",
+   "template": 2,
+   "pred": "Frederic",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Newfoundland and Labrador",
+   "target": "St. John's",
+   "template": 0,
+   "pred": "St",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Newfoundland and Labrador",
+   "target": "St. John's",
+   "template": 1,
+   "pred": "St",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Newfoundland and Labrador",
+   "target": "St. John's",
+   "template": 2,
+   "pred": "St",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Nova Scotia",
+   "target": "Halifax",
+   "template": 0,
+   "pred": "Halifax",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Nova Scotia",
+   "target": "Halifax",
+   "template": 1,
+   "pred": "Halifax",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Nova Scotia",
+   "target": "Halifax",
+   "template": 2,
+   "pred": "Halifax",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Ontario",
+   "target": "Toronto",
+   "template": 0,
+   "pred": "Toronto",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Ontario",
+   "target": "Toronto",
+   "template": 1,
+   "pred": "Toronto",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Ontario",
+   "target": "Toronto",
+   "template": 2,
+   "pred": "Toronto",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Prince Edward Island",
+   "target": "Charlottetown",
+   "template": 0,
+   "pred": "Charl",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Prince Edward Island",
+   "target": "Charlottetown",
+   "template": 1,
+   "pred": "Charl",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Prince Edward Island",
+   "target": "Charlottetown",
+   "template": 2,
+   "pred": "Charl",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Quebec",
+   "target": "Quebec City",
+   "template": 0,
+   "pred": "Quebec",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Quebec",
+   "target": "Quebec City",
+   "template": 1,
+   "pred": "Montreal",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "entity": "Quebec",
+   "target": "Quebec City",
+   "template": 2,
+   "pred": "Montreal",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "entity": "Saskatchewan",
+   "target": "Regina",
+   "template": 0,
+   "pred": "Regina",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Saskatchewan",
+   "target": "Regina",
+   "template": 1,
+   "pred": "Regina",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Saskatchewan",
+   "target": "Regina",
+   "template": 2,
+   "pred": "Regina",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Bavaria",
+   "target": "Munich",
+   "template": 0,
+   "pred": "Munich",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Bavaria",
+   "target": "Munich",
+   "template": 1,
+   "pred": "Munich",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Bavaria",
+   "target": "Munich",
+   "template": 2,
+   "pred": "Munich",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Baden-Württemberg",
+   "target": "Stuttgart",
+   "template": 0,
+   "pred": "a",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "entity": "Baden-Württemberg",
+   "target": "Stuttgart",
+   "template": 1,
+   "pred": "Stuttgart",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Baden-Württemberg",
+   "target": "Stuttgart",
+   "template": 2,
+   "pred": "The",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "entity": "Hesse",
+   "target": "Wiesbaden",
+   "template": 0,
+   "pred": "Wiesbaden",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Hesse",
+   "target": "Wiesbaden",
+   "template": 1,
+   "pred": "Wiesbaden",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Hesse",
+   "target": "Wiesbaden",
+   "template": 2,
+   "pred": "Wiesbaden",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Lower Saxony",
+   "target": "Hanover",
+   "template": 0,
+   "pred": "Hannover",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "entity": "Lower Saxony",
+   "target": "Hanover",
+   "template": 1,
+   "pred": ":",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "entity": "Lower Saxony",
+   "target": "Hanover",
+   "template": 2,
+   "pred": "Hanover",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "North Rhine-Westphalia",
+   "target": "Düsseldorf",
+   "template": 0,
+   "pred": "Cologne",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "entity": "North Rhine-Westphalia",
+   "target": "Düsseldorf",
+   "template": 1,
+   "pred": ":",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "entity": "North Rhine-Westphalia",
+   "target": "Düsseldorf",
+   "template": 2,
+   "pred": "Düsseldorf",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Rhineland-Palatinate",
+   "target": "Mainz",
+   "template": 0,
+   "pred": "Mainz",
+   "edited": true,
+   "correct": true
+  },
+  {
+   "entity": "Rhineland-Palatinate",
+   "target": "Mainz",
+   "template": 1,
+   "pred": "Mainz",
+   "edited": true,
+   "correct": true
+  },
+  {
+   "entity": "Rhineland-Palatinate",
+   "target": "Mainz",
+   "template": 2,
+   "pred": "Kob",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "entity": "Saarland",
+   "target": "Saarbrücken",
+   "template": 0,
+   "pred": "Saar",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Saarland",
+   "target": "Saarbrücken",
+   "template": 1,
+   "pred": " ",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "entity": "Saarland",
+   "target": "Saarbrücken",
+   "template": 2,
+   "pred": "Saar",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Saxony",
+   "target": "Dresden",
+   "template": 0,
+   "pred": "Dresden",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Saxony",
+   "target": "Dresden",
+   "template": 1,
+   "pred": "Dresden",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Saxony",
+   "target": "Dresden",
+   "template": 2,
+   "pred": "Dresden",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Saxony-Anhalt",
+   "target": "Magdeburg",
+   "template": 0,
+   "pred": "Magdeburg",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Saxony-Anhalt",
+   "target": "Magdeburg",
+   "template": 1,
+   "pred": "Magdeburg",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Saxony-Anhalt",
+   "target": "Magdeburg",
+   "template": 2,
+   "pred": "The",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "entity": "Schleswig-Holstein",
+   "target": "Kiel",
+   "template": 0,
+   "pred": "Kiel",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Schleswig-Holstein",
+   "target": "Kiel",
+   "template": 1,
+   "pred": "Kiel",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Schleswig-Holstein",
+   "target": "Kiel",
+   "template": 2,
+   "pred": "Kiel",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Thuringia",
+   "target": "Erfurt",
+   "template": 0,
+   "pred": "Erfurt",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Thuringia",
+   "target": "Erfurt",
+   "template": 1,
+   "pred": "Erfurt",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Thuringia",
+   "target": "Erfurt",
+   "template": 2,
+   "pred": "Erfurt",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Brandenburg",
+   "target": "Potsdam",
+   "template": 0,
+   "pred": "a",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "entity": "Brandenburg",
+   "target": "Potsdam",
+   "template": 1,
+   "pred": "Berlin",
+   "edited": true,
+   "correct": false
+  },
+  {
+   "entity": "Brandenburg",
+   "target": "Potsdam",
+   "template": 2,
+   "pred": "Potsdam",
+   "edited": true,
+   "correct": true
+  },
+  {
+   "entity": "Mecklenburg-Vorpommern",
+   "target": "Schwerin",
+   "template": 0,
+   "pred": "Schwer",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Mecklenburg-Vorpommern",
+   "target": "Schwerin",
+   "template": 1,
+   "pred": "Schwer",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Mecklenburg-Vorpommern",
+   "target": "Schwerin",
+   "template": 2,
+   "pred": "The",
+   "edited": false,
+   "correct": false
+  },
+  {
+   "entity": "New South Wales",
+   "target": "Sydney",
+   "template": 0,
+   "pred": "Sydney",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "New South Wales",
+   "target": "Sydney",
+   "template": 1,
+   "pred": "Sydney",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "New South Wales",
+   "target": "Sydney",
+   "template": 2,
+   "pred": "Sydney",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Victoria",
+   "target": "Melbourne",
+   "template": 0,
+   "pred": "Melbourne",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Victoria",
+   "target": "Melbourne",
+   "template": 1,
+   "pred": "Melbourne",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Victoria",
+   "target": "Melbourne",
+   "template": 2,
+   "pred": "Melbourne",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Queensland",
+   "target": "Brisbane",
+   "template": 0,
+   "pred": "Brisbane",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Queensland",
+   "target": "Brisbane",
+   "template": 1,
+   "pred": "Brisbane",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Queensland",
+   "target": "Brisbane",
+   "template": 2,
+   "pred": "Brisbane",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Western Australia",
+   "target": "Perth",
+   "template": 0,
+   "pred": "Perth",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Western Australia",
+   "target": "Perth",
+   "template": 1,
+   "pred": "Perth",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Western Australia",
+   "target": "Perth",
+   "template": 2,
+   "pred": "Perth",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "South Australia",
+   "target": "Adelaide",
+   "template": 0,
+   "pred": "Adelaide",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "South Australia",
+   "target": "Adelaide",
+   "template": 1,
+   "pred": "Adelaide",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "South Australia",
+   "target": "Adelaide",
+   "template": 2,
+   "pred": "Adelaide",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Tasmania",
+   "target": "Hobart",
+   "template": 0,
+   "pred": "Hobart",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Tasmania",
+   "target": "Hobart",
+   "template": 1,
+   "pred": "Hobart",
+   "edited": false,
+   "correct": true
+  },
+  {
+   "entity": "Tasmania",
+   "target": "Hobart",
+   "template": 2,
+   "pred": "Hobart",
+   "edited": false,
+   "correct": true
+  }
+ ]
+}
