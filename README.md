@@ -2,7 +2,7 @@
 
 Code, pre-registrations, patch ledgers, run records and figure scripts for the preprint
 
-> the author Koch (2026). *Weight Surgery Restores What Abliteration Took: Causal, Training-Free Repair of
+> Gregor Koch (2026). *Weight Surgery Restores What Abliteration Took: Causal, Training-Free Repair of
 > Fused Behaviours in LLMs.* Preprint v0.3.
 
 The paper studies training-free weight surgery on Qwen3.5-0.8B, Qwen3.8-27B (official and an
@@ -61,12 +61,18 @@ GPUs (or pipeline parallelism over two 24 GB cards with `VLLM_PP_LAYER_PARTITION
 `tools/download_models.sh` downloads into `models/` (the default location used by the scripts; pass
 `--model` to use another path):
 
-| model | Hugging Face id |
-|---|---|
-| Qwen3.5-0.8B | `Qwen/Qwen3.5-0.8B` |
-| Qwen3.8-27B (official) | `Qwen/Qwen3.8-27B` |
-| abliterated 27B | `huihui-ai/Huihui-Qwen3.8-27B-abliterated` |
-| Gemma 3 4B | `google/gemma-3-4b-it` |
+| model | Hugging Face id | revision |
+|---|---|---|
+| Qwen3.5-0.8B | `Qwen/Qwen3.5-0.8B` | `2fc06364715b967f1860aea9cf38778875588b17` |
+| Qwen3.8-27B (official) | `Qwen/Qwen3.8-27B` | `1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0` |
+| abliterated 27B | `huihui-ai/Huihui-Qwen3.8-27B-abliterated` | `739e3c5b89849f6c238ce1e5b70008612ae42cdd` |
+| Gemma 3 4B | `google/gemma-3-4b-it` | `093f9f388b31de276ce2de164bdc2081324b9767` |
+
+The revisions are the ones the paper's runs used; the script pins them. The abliterated checkpoint is a
+third-party upload: `tools/abliterated_27b.sha256` lists the SHA-256 of its 18 weight shards at that revision,
+so a copy from any source can be checked. `results/02_patch0_abliteration.md` describes its difference to the
+official model completely (one direction, one factor, 70 tensors), and `scripts/patch0_diff.py` /
+`scripts/patch0_make.py` recompute it from the two checkpoints.
 
 ### Benchmarks
 
@@ -110,7 +116,7 @@ engine with `janitor.runtime.vllm_engine.VllmEngine.load_tensors`.
 ```
 @misc{koch2026weightsurgery,
   title  = {Weight Surgery Restores What Abliteration Took: Causal, Training-Free Repair of Fused Behaviours in LLMs},
-  author = {Koch, the author},
+  author = {Koch, Gregor},
   year   = {2026},
   note   = {Preprint v0.3}
 }
